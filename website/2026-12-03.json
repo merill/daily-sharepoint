@@ -1,0 +1,177 @@
+{
+  "newFiles": [],
+  "modifiedFiles": [],
+  "deletedFiles": [],
+  "messageCenterItems": [
+    {
+      "id": "MC1454378",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-01",
+      "title": "Microsoft 365: The Next Generation of File & Folder Sharing",
+      "summary": "Microsoft 365 introduces a third-generation sharing experience with a single \"hero link\" per file or folder, simplifying access control and updates. Rolling out globally from October to December 2026, it applies to SharePoint, OneDrive, and Microsoft 365. Admins can set default link audiences per site, with no tenant-wide setting.",
+      "product": {
+        "slug": "sharepoint",
+        "name": "SharePoint Online",
+        "short": "SharePoint",
+        "learn": "https://learn.microsoft.com/en-us/sharepoint/introduction",
+        "icon": "sharepoint.svg"
+      },
+      "topic": {
+        "slug": "governance",
+        "name": "Permissions and governance",
+        "icon": "/assets/topics/governance.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1454378/",
+      "originalUrl": "https://mc.merill.net/message/MC1454378",
+      "body": "<p>Updated December 1, 2026: We have updated the timeline. Thank you for your patience.&nbsp;</p><p><b>What and why:</b></p><p>We're introducing the third-generation Microsoft 365 sharing experience to make collaboration simpler, smarter, and more secure by default. At the center of this update is a new <b>hero link</b>—a single sharing link that controls access to a file or folder.</p><p>Users will see one consistent sharing experience whether they copy a link, share through email, or use the browser URL. The hero link consolidates sharing controls into a single link that can be updated after it has been shared, reducing the need to create and resend new links when access requirements change.</p><p><b>Rollout schedule:</b></p><ul><li><b>General Availability (Worldwide, GCC, GCC High, DoD):</b> Rolling out early October 2026 (previously mid-September) through end of December 2026 (previously end of November 2026)</li></ul><p><b>Impact on your organization:</b></p><p><b>Who is affected:</b> All users who share or manage files and folders in Microsoft 365.</p><p><b>Platforms and services:</b> SharePoint, OneDrive, and Microsoft 365 file-sharing experiences.</p><p><b>What will happen:</b></p><ul><li>Every file and folder will have a single primary sharing link, called the <b>hero link</b>, displayed in the sharing dialog.</li><li>The hero link settings determine who can access the item beyond people who are explicitly granted access.</li><li>Adding people directly to a file or folder remains unchanged and continues to be the simplest way to share content.</li></ul><p>Screenshot - <i>Add people screen when sharing</i>&nbsp;</p><p></p><ul><li>By default, the hero link is set to <b>Only people added to the file</b>, meaning the link itself does not grant access to anyone.</li></ul><p>Screenshot - <i>Share file view with hero link</i></p><p></p><ul><li>Users can broaden access to people in the organization with the link or, where permitted by organizational policy, to anyone with the link.</li><li>Users can choose whether recipients can view, edit, or view without downloading, depending on available permissions.</li><li>Changing the audience for the hero link updates the existing link rather than creating a new one.</li><li>If recipients cannot open a previously shared file, the sender can expand access on the same hero link without redistributing a new URL.</li><li>Existing sharing links will continue to function and will appear under <b>Other links</b> in the sharing dialog.</li><li>Effective access remains the most permissive combination of direct permissions, inherited permissions, group-based permissions, and link-based permissions.</li><li>Users will see a tutorial experience upon opening the new share dialog for the first time.</li></ul><p><b>Action required/Recommendations:</b></p><p>No action is required before rollout.</p><p>Organizations should consider the following preparation activities:</p><ul><li>Review internal sharing guidance and end-user documentation to reflect the new single-link sharing model.</li><li>Communicate the updated sharing experience to users who regularly collaborate across teams and organizations.</li><li>Evaluate site-level default sharing settings where different sharing behaviors are required.</li></ul><p>Learn more:</p><ul><li>Walkthrough Video: <a href=\"https://www.youtube.com/watch?v=3RpE0KrQmcA&amp;t=4s\" rel=\"noopener noreferrer\">https://www.youtube.com/watch?v=3RpE0KrQmcA&amp;t=4s</a></li><li>Announcement Blog: <a href=\"https://techcommunity.microsoft.com/blog/onedriveblog/simple-smart-and-secure-the-next-step-in-sharing-files-in-microsoft-365/4411655\" rel=\"noopener noreferrer\">https://techcommunity.microsoft.com/blog/onedriveblog/simple-smart-and-secure-the-next-step-in-sharing-files-in-microsoft-365/4411655</a></li></ul><p><b>Admin controls</b></p><ul><li>Administrators can configure the default audience for the hero link at the SharePoint site collection or OneDrive level by using the <b>DefaultMainLinkScope</b> parameter in SharePoint PowerShell.</li><li>Supported values are:<ul><li><b>OnlyPeopleAdded</b> (default)</li><li><b>Organization</b></li></ul></li><li>There is currently no tenant-wide equivalent setting for the hero link audience.</li><li><b>DefaultMainLinkScope</b> controls only the default audience and does not prevent users from broadening access when allowed by policy.</li><li>Hero links start with view permissions by default.</li><li>Existing default sharing link settings and link expiration policies continue to apply to legacy links and do not govern hero links.</li></ul><p><b>Compliance considerations:</b></p><p>No compliance considerations identified, review as appropriate for your organization.</p>",
+      "category": "planForChange",
+      "services": [
+        "Microsoft 365 suite",
+        "SharePoint Online",
+        "Microsoft OneDrive",
+        "Microsoft 365 apps"
+      ],
+      "tags": [
+        "Updated message",
+        "New feature",
+        "User impact",
+        "Admin impact"
+      ],
+      "startDate": "2026-08-13T23:37:59Z",
+      "endDate": "2027-02-01T08:00:00Z",
+      "lastModifiedDateTime": "2026-12-01T22:26:39.33Z",
+      "version": "2026-12-01T22:26:39.33Z",
+      "eventId": "message-center:MC1454378:2026-12-01T22:26:39.33Z",
+      "firstSeenAt": "2026-12-03T10:25:06.809Z"
+    },
+    {
+      "id": "MC1261587",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-01",
+      "title": "Microsoft Purview | Data Lifecycle Management - Hard delete OneDrive and SharePoint files with priority cleanup workflow",
+      "summary": "Microsoft Purview introduces a priority cleanup workflow enabling admins to hard delete specific OneDrive and SharePoint content, overriding retention policies with required eDiscovery approval. Rolling out from mid-August 2026 to February 2027, it helps reduce data risk while maintaining compliance through admin-controlled review and approval.",
+      "product": {
+        "slug": "sharepoint",
+        "name": "SharePoint Online",
+        "short": "SharePoint",
+        "learn": "https://learn.microsoft.com/en-us/sharepoint/introduction",
+        "icon": "sharepoint.svg"
+      },
+      "topic": {
+        "slug": "general",
+        "name": "General",
+        "icon": "/assets/topics/general.svg"
+      },
+      "changeType": "Major update",
+      "url": "/message-center/MC1261587/",
+      "originalUrl": "https://mc.merill.net/message/MC1261587",
+      "body": "<p>Updated December 1, 2026: We have updated the timeline. Thank you for your patience.&nbsp;</p><p><b><b>Introduction</b></b></p><p>We are introducing a new <b>priority cleanup workflow</b> in Microsoft Purview Data Lifecycle Management that allows administrators to <b>permanently delete (hard delete) specific OneDrive and SharePoint content types</b>, even when retention policies or holds are in place. This capability helps reduce data exposure risk from rapidly growing Copilot-related content while maintaining compliance through required eDiscovery admin review and approval.</p><p>This change is associated with Microsoft 365 Roadmap ID <a href=\"https://www.microsoft.com/microsoft-365/roadmap?filters=&amp;searchterms=558343\" rel=\"noopener noreferrer\">558343</a>.</p><p><b><b>When this will happen:</b></b></p><p>Public Preview: We will begin rolling out <b>mid-August 2026</b> (previously mid-July) and expect to complete by <b>end of December 2026</b> (previously early December).</p><p>General Availability (Worldwide) Rollout begins <b>late January 2027</b> (previously early December 2026) and is expected to complete by<b> late February 2027 </b>(previously mid-January).</p><p><b><b>How this affects your organization:</b></b></p><p><b>Who is affected:</b></p><ul><li>Microsoft 365 administrators managing <b>Microsoft Purview Data Lifecycle Management</b></li><li>Organizations using <b>OneDrive for Business</b> and <b>SharePoint Online </b>with retention policies or holds</li></ul><p><b>What will happen:</b></p><ul><li>Admins can create a<b> priority cleanup policy</b> targeting specific content types in OneDrive and SharePoint.</li><li>A new <b>Delete data permanently </b>option enables <b>hard deletion</b> of targeted items.</li><li></li><li>Content deleted through this workflow is fully removed and is no longer discoverable in:<ul><li>SharePoint search</li><li>Copilot experiences</li><li>eDiscovery (after required approval)</li></ul></li><li>For content under hold, <b>eDiscovery admin review and approval</b> is required before deletion.</li><li>This capability is <b>not enabled by default</b> and requires explicit admin configuration.</li><li>There is <b>no change to user workflows</b> unless an admin configures and applies a priority cleanup policy.</li></ul><p><b><b>What you can do to prepare:</b></b></p><ul><li>Review your organization’s data risk and retention strategy, especially for Copilot-generated content such as Teams transcripts.</li><li>In Microsoft Purview, plan and configure a<b> priority cleanup policy</b> if permanent deletion is required for specific content types:<ul><li>Navigate to <b>Microsoft Purview portal</b> &gt;<b> Data Lifecycle Management</b> &gt;<b> Priority cleanup</b>.</li><li>Create a new policy and select <b>Delete data permanently</b> in the policy settings.</li></ul></li><li>Ensure appropriate <b>eDiscovery admin roles and approval processes</b> are in place for content under hold.</li><li>Update internal governance or compliance documentation to reflect this new deletion capability.</li></ul><p><b>Learn more: </b><a href=\"https://learn.microsoft.com/microsoft-365/admin/create-groups/compare-groups?view=o365-worldwide#microsoft-365-groups\" rel=\"noopener noreferrer\">Compare types of groups in Microsoft 365 - Microsoft 365 admin | Microsoft Learn</a></p><p><b><b>Compliance considerations:</b></b></p><table><tbody><tr><td><b>Compliance area</b></td><td><b>Explanation</b></td></tr><tr><td>Alteration of existing customer data processing</td><td>This change introduces a priority cleanup workflow that allows permanent deletion of specific OneDrive and SharePoint content types, even when retention policies or holds exist, subject to required approval.</td></tr><tr><td>eDiscovery or Content Search</td><td>Content deleted through the priority cleanup workflow is fully removed and no longer discoverable in eDiscovery or Content Search after eDiscovery admin review and approval for items under hold.</td></tr><tr><td>Retention policies, holds, or deletion workflows</td><td>Adds a new admin-controlled deletion workflow that can override standard retention outcomes through an approved hard-delete process.</td></tr><tr><td>Admin controls and compliance monitoring</td><td>The feature is managed by administrators in Microsoft Purview and includes review and approval steps that support compliance oversight and auditing.</td></tr></tbody></table>",
+      "category": "planForChange",
+      "services": [
+        "Microsoft Purview"
+      ],
+      "tags": [
+        "Updated message",
+        "New feature",
+        "Admin impact"
+      ],
+      "startDate": "2026-03-25T22:52:31Z",
+      "endDate": "2027-03-22T07:00:00Z",
+      "lastModifiedDateTime": "2026-12-01T18:50:58.967Z",
+      "version": "2026-12-01T18:50:58.967Z",
+      "eventId": "message-center:MC1261587:2026-12-01T18:50:58.967Z",
+      "firstSeenAt": "2026-12-03T10:25:06.809Z"
+    },
+    {
+      "id": "MC1523076",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-01",
+      "title": "Microsoft Teams: Loop meeting notes stored in the meeting organizer's OneDrive",
+      "summary": "Starting mid-November 2026, Loop meeting notes for non-channel Microsoft Teams meetings will be stored in the meeting organizer’s OneDrive for Business, ensuring consistent ownership. Existing notes remain unchanged. No configuration is needed, but organizations should update governance and review compliance policies accordingly.",
+      "product": {
+        "slug": "sharepoint",
+        "name": "SharePoint Online",
+        "short": "SharePoint",
+        "learn": "https://learn.microsoft.com/en-us/sharepoint/introduction",
+        "icon": "sharepoint.svg"
+      },
+      "topic": {
+        "slug": "general",
+        "name": "General",
+        "icon": "/assets/topics/general.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1523076/",
+      "originalUrl": "https://mc.merill.net/message/MC1523076",
+      "body": "<p>Updated December 1, 2026: We have updated the timeline. Thank you for your patience.&nbsp;</p><p><b><b>What and Why:</b></b></p><p>For non-channel Microsoft Teams meetings, collaborative meeting notes, including Loop-powered meeting notes and Facilitator notes, will be stored in the meeting organizer’s OneDrive for Business instead of the OneDrive of the person who starts notes. This update provides more consistent ownership and management of meeting content while preserving the existing note-taking and collaboration experience for meeting participants.</p><p><b><b>Rollout Schedule:</b></b></p><p>General Availability (Worldwide): We will begin rolling out in mid-November 2026 and expect to complete by late December 2026 (previously late November).</p><p><b><b>Impact on Your Organization:</b></b></p><p>For non-channel meetings, newly created collaborative meeting notes will be stored in the meeting organizer’s OneDrive for Business, in the Meetings folder. The organizer will own the notes file even when another participant starts notes or Facilitator. Participants can continue to open and collaborate on notes in Teams, subject to your organization’s existing sharing policies. Notes created before this change will remain in their current location; they will not be moved to the organizer’s OneDrive. Storage for channel meeting notes is not changing.</p><p><b><b>Action Required/Recommendations:</b></b></p><p>No configuration change is required for this storage update. Review any internal guidance or governance processes that assume meeting notes are stored in the OneDrive of the person who starts them, and update those processes to account for organizer-owned storage for newly created non-channel meeting notes.</p><p><b><b>Compliance considerations:</b></b></p><p>This update changes where newly created meeting notes are stored (from the note-starter’s OneDrive to the organizer’s OneDrive). Review your organization’s data location and retention policies as appropriate.</p>",
+      "category": "stayInformed",
+      "services": [
+        "Microsoft Teams"
+      ],
+      "tags": [
+        "Updated message",
+        "New feature",
+        "User impact"
+      ],
+      "startDate": "2026-10-23T23:03:53Z",
+      "endDate": "2027-02-01T08:00:00Z",
+      "lastModifiedDateTime": "2026-12-01T17:56:55.69Z",
+      "version": "2026-12-01T17:56:55.69Z",
+      "eventId": "message-center:MC1523076:2026-12-01T17:56:55.69Z",
+      "firstSeenAt": "2026-12-03T10:25:06.809Z"
+    },
+    {
+      "id": "MC1574655",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-01",
+      "title": "Microsoft Purview | Data Lifecycle Management - Support version trimming for retained data in OneDrive and SharePoint",
+      "summary": "Microsoft Purview will support version trimming for retained data in OneDrive and SharePoint, allowing admins to reduce storage bloat while maintaining compliance. Public preview starts January 2026, general availability by March 2027. Admins should review the version trimming guide to implement this feature.",
+      "product": {
+        "slug": "sharepoint",
+        "name": "SharePoint Online",
+        "short": "SharePoint",
+        "learn": "https://learn.microsoft.com/en-us/sharepoint/introduction",
+        "icon": "sharepoint.svg"
+      },
+      "topic": {
+        "slug": "general",
+        "name": "General",
+        "icon": "/assets/topics/general.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1574655/",
+      "originalUrl": "https://mc.merill.net/message/MC1574655",
+      "body": "<p><b><b>What and Why:</b></b></p><p>Let tenants trim file-version bloat created by retention, without breaking compliance promises. SharePoint/compliance admins at large, regulated enterprises must cap and reclaim storage consumed by retained file versions, while keeping legal-hold and records promises intact. Admins with appropriate Purview RBAC can enable version cleanup for ODB/SPO content even when retention policies are in effect. This would be a policy scoped setting that essentially overrides the default behavior where all versions are retained. When turned on, SharePoint's version management will be permitted to trim file versions per the defined limits except for specific protected cases.</p><p><b><b>Rollout Schedule:</b></b></p><p>Public Preview: We will begin rolling out early January 2026 and expect to complete by mid-February 2027.</p><p>General Availability (Global): We will begin rolling out mid-February 2027 and expect to complete by mid-March 2027.</p><p><b><b>Impact on Your Organization:</b></b></p><p>Save cost and clear space by deleting unwanted versions of files while compliant.</p><p><b><b>Action Required/Recommendations:</b></b></p><p>Admins may read the <a href=\"https://learn.microsoft.com/en-us/sharepoint/trim-versions#version-trim-modes\" rel=\"noopener noreferrer\">Trim existing versions - SharePoint in Microsoft 365 | Microsoft Learn</a> guide around Version Trimming in ODSP.</p><p><b><b>Compliance considerations:</b></b></p><p>No compliance considerations identified, review as appropriate for your organization.</p>",
+      "category": "planForChange",
+      "services": [
+        "Microsoft Purview"
+      ],
+      "tags": [
+        "New feature",
+        "Admin impact"
+      ],
+      "startDate": "2026-12-01T01:02:28Z",
+      "endDate": "2027-05-17T07:00:00Z",
+      "lastModifiedDateTime": "2026-12-01T17:34:52.753Z",
+      "version": "2026-12-01T17:34:52.753Z",
+      "eventId": "message-center:MC1574655:2026-12-01T17:34:52.753Z",
+      "firstSeenAt": "2026-12-03T10:25:06.809Z"
+    }
+  ],
+  "summary": {
+    "totalCommits": 0,
+    "totalFiles": 0,
+    "authors": []
+  },
+  "englishSummary": {
+    "overview": "No substantive SharePoint Online and OneDrive documentation changes were detected for this report.",
+    "groups": [],
+    "highlights": [],
+    "generatedBy": "fallback"
+  }
+}
