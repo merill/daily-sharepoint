@@ -1,0 +1,259 @@
+{
+  "newFiles": [
+    {
+      "filename": "SharePoint/SharePointOnline/organization-page-templates.md",
+      "status": "added",
+      "additions": 108,
+      "deletions": 0,
+      "changes": 108,
+      "patch": "diff --git a/SharePoint/SharePointOnline/organization-page-templates.md b/SharePoint/SharePointOnline/organization-page-templates.md\nnew file mode 100644\nindex 0000000..d7d95f1\n--- /dev/null\n+++ b/SharePoint/SharePointOnline/organization-page-templates.md\n@@ -0,0 +1,108 @@\n+---\n+layout: Conceptual\n+title: Create and manage organization page templates in SharePoint - SharePoint in Microsoft 365 | Microsoft Learn\n+canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/organization-page-templates\n+breadcrumb_path: /sharepoint/breadcrumb/toc.json\n+uhfHeaderId: MSDocsHeader-SharePoint\n+feedback_system: Standard\n+feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472\n+recommendations: true\n+ms.date: 2026-11-24T00:00:00.0000000Z\n+ms.reviewer: \n+ms.author: ruihu\n+author: maggierui\n+manager: jtremper\n+ai-usage: ai-assisted\n+audience: Admin\n+f1.keywords:\n+- NOCSH\n+ms.topic: how-to\n+ms.service: sharepoint-online\n+ms.subservice: sites-pages\n+ms.localizationpriority: medium\n+ms.collection:\n+- M365-collaboration\n+ms.custom:\n+- admindeeplinkSPO\n+- onedrive-toc\n+description: Learn how to create, publish, and manage organization page templates in the SharePoint brand center.\n+locale: en-us\n+document_id: 9a682f11-54ec-2cfc-ffe9-28c171bb2c30\n+document_version_independent_id: 3e1204e6-4135-25be-8274-eae85a4b9095\n+original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/organization-page-templates.md\n+site_name: Docs\n+depot_name: office.OfficeDocs-SharePoint\n+page_type: conceptual\n+toc_rel: toc.json\n+pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}\n+feedback_help_link_type: ''\n+feedback_help_link_url: ''\n+asset_id: organization-page-templates\n+moniker_range_name: \n+monikers: []\n+item_type: Content\n+source_path: SharePoint/SharePointOnline/organization-page-templates.md\n+cmProducts:\n+- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995\n+spProducts:\n+- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d\n+platformId: b9e2d5b5-cb04-b446-ff19-c183e836051d\n+---\n+\n+# Create and manage organization page templates in SharePoint - SharePoint in Microsoft 365 | Microsoft Learn\n+\n+Organization page templates provide reusable, approved starting points for page creation across sites in your organization.\r\n+\r\n+Brand center site editors create, manage, and publish organization page templates in the SharePoint site associated with your brand center. Published templates appear in the **From your organization** section of the SharePoint Templates gallery for authors who have access.\r\n+\r\n+[![Screenshot of published organization page templates in the From your organization section of the SharePoint Templates gallery.](sharepointonline/media/organization-page-templates/organization-template-gallery.png)](sharepointonline/media/organization-page-templates/organization-template-gallery.png#lightbox)\r\n+\r\n+Note\r\n+\r\n+Organization page templates are currently rolling out and might not yet be available for your organization.\r\n+\r\n+## Create and publish an organization page template\r\n+\r\n+Note\r\n+\r\n+To create organization page templates, your administrator must first [enable the SharePoint brand center](brand-center-overview#setting-up-the-brand-center).\r\n+\r\n+1. Open the SharePoint site associated with your brand center, and create or edit the page that you want to use as a template.\r\n+2. Add the layout, web parts, and reusable content that authors need.\r\n+3. Open the menu next to **Save and exit**, and select **Save as template**.\r\n+4. In the **Save this page as a template** dialog, select **Organization page template**, and then select **Save**. Choose **Site page template** instead if the template is intended only for the brand center site.\r\n+\r\n+    [![Screenshot of the Save as template menu option and the Organization page template option in the Save this page as a template dialog.](sharepointonline/media/organization-page-templates/organization-template-save.png)](sharepointonline/media/organization-page-templates/organization-template-save.png#lightbox)\r\n+5. Open the saved organization page template and review its content. **Publish** it when it's ready for use so authors with access can discover and use it in the Templates gallery.\r\n+\r\n+If your organization requires approval before publishing templates, configure page approval in the **Site Pages** library of the SharePoint site associated with your brand center. Approval is configured for the library, not for individual templates, and uses SharePoint's existing page approval process. Learn more in [Approval flow for modern pages](https://support.microsoft.com/sharepoint/sites-pages/approval-flow-for-modern-pages).\r\n+\r\n+## Manage organization page templates\r\n+\r\n+In the brand center app, open the SharePoint branding experience, and then go to the **Organization page templates** section:\r\n+\r\n+- Select **New template** to start creating a template in the associated brand center site.\r\n+- Select **See all templates** to open the template collection in the associated brand center site.\r\n+\r\n+[![Screenshot of the Organization page templates section in the brand center app, showing New template and See all templates.](sharepointonline/media/organization-page-templates/organization-template-management.png)](sharepointonline/media/organization-page-templates/organization-template-management.png#lightbox)\r\n+\r\n+Organization page templates are stored in the **Organization Templates** folder in the brand center site's **Site Pages** library.\r\n+\r\n+**Edit:** To edit an organization page template, open it from the **Organization Templates** folder and select **Edit**. Save your changes, and publish the updated template when it's ready. Updating a template doesn't change pages that authors previously created from it.\r\n+\r\n+**Delete:** To delete an organization page template, select it from the **Organization Templates** folder, right-click the template, and select **Delete**.\r\n+\r\n+## Use organization page templates across geographies\r\n+\r\n+Organization page templates support [Microsoft 365 Multi-Geo](/en-us/microsoft-365/enterprise/microsoft-365-multi-geo). Create and manage templates in the brand center in your tenant's primary geography. Authors with access can use published templates to create pages on sites in other geographies.\r\n+\r\n+### Web part compatibility and known limitations\r\n+\r\n+Some web parts might not display as expected in the preview or on pages created from a template in another geography. For custom web parts, make sure the required components are available in both the brand center site and the sites where authors use the templates.\r\n+\r\n+Before making a template broadly available, test its preview and create a page from it in the intended geographies. Review the resulting page's content and links, and update any site-specific configuration before publishing.\r\n+\r\n+## Related information\r\n+\r\n+- [SharePoint brand center](brand-center-overview)\r\n+- [Page templates in SharePoint](https://support.microsoft.com/en-us/sharepoint/sites-pages/page-templates-in-sharepoint#choose-a-template)\n\\ No newline at end of file\n",
+      "baseCommitSha": "e2cbc28e660fb358d64d38485c50a71ca493d9b9",
+      "commitSha": "97613f8cf9101bb175d9c53c2c6b2b4a8603bf20",
+      "commitMessage": "Mirror Learn: 2 changed, 2 added",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-03 12:54:43 +0000",
+      "githubUrl": "https://github.com/merill/sharepoint-docs-mirror/blob/main/SharePoint/SharePointOnline/organization-page-templates.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/sharepoint/organization-page-templates",
+      "eventId": "sharepoint-docs:97613f8cf9101bb175d9c53c2c6b2b4a8603bf20:added:SharePoint/SharePointOnline/organization-page-templates.md",
+      "firstSeenAt": "2026-12-04T08:39:55.540Z",
+      "englishSummary": {
+        "category": "New feature",
+        "headline": "Organization page templates are now documented",
+        "summary": "SharePoint brand center site editors can create, publish, and manage reusable organization page templates. Published templates appear in the “From your organization” section of the Templates gallery; the capability is currently rolling out.",
+        "adminImpact": "To use the capability, an administrator must enable the SharePoint brand center. Administrators can also configure page approval for templates in the brand center site’s Site Pages library.",
+        "actionRequired": true,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    },
+    {
+      "filename": "SharePoint/SharePointOnline/spo-tenant-admin-readonly.md",
+      "status": "added",
+      "additions": 79,
+      "deletions": 0,
+      "changes": 79,
+      "patch": "diff --git a/SharePoint/SharePointOnline/spo-tenant-admin-readonly.md b/SharePoint/SharePointOnline/spo-tenant-admin-readonly.md\nnew file mode 100644\nindex 0000000..8de7e63\n--- /dev/null\n+++ b/SharePoint/SharePointOnline/spo-tenant-admin-readonly.md\n@@ -0,0 +1,79 @@\n+---\n+layout: Conceptual\n+title: Prepare for transitioning classic pages in SharePoint admin center - SharePoint in Microsoft 365 | Microsoft Learn\n+canonicalUrl: https://learn.microsoft.com/en-us/sharepoint/spo-tenant-admin-readonly\n+breadcrumb_path: /sharepoint/breadcrumb/toc.json\n+uhfHeaderId: MSDocsHeader-SharePoint\n+feedback_system: Standard\n+feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472\n+recommendations: true\n+description: Classic pages in the SharePoint admin center tenant admin site are becoming read-only or retired. Learn what's changing and how to move to modern admin experiences.\n+author: shrutygupta0297-pm\n+ms.author: shrutgupta\n+ms.reviewer: stephkent\n+ms.service: sharepoint-online\n+ms.topic: retired\n+ms.date: 2026-12-02T00:00:00.0000000Z\n+ms.subservice: admin\n+ms.collection: bap-ai-copilot\n+locale: en-us\n+document_id: 7e4e05da-c336-ea0c-7a1a-5cf5e49f36b7\n+document_version_independent_id: f4cdc5f3-2ffc-6fad-9bd9-dc49d1becb0e\n+original_content_git_url: https://github.com/MicrosoftDocs/OfficeDocs-SharePoint-pr/blob/live/SharePoint/SharePointOnline/spo-tenant-admin-readonly.md\n+site_name: Docs\n+depot_name: office.OfficeDocs-SharePoint\n+page_type: conceptual\n+toc_rel: toc.json\n+pdf_url_template: https://learn.microsoft.com/pdfstore/en-us/office.OfficeDocs-SharePoint/{branchName}{pdfName}\n+feedback_help_link_type: ''\n+feedback_help_link_url: ''\n+asset_id: spo-tenant-admin-readonly\n+moniker_range_name: \n+monikers: []\n+item_type: Content\n+source_path: SharePoint/SharePointOnline/spo-tenant-admin-readonly.md\n+cmProducts:\n+- https://authoring-docs-microsoft.poolparty.biz/devrel/9d7be3ef-f27c-4c7f-9eba-67c3cd429995\n+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/68e4b2d8-b70c-4019-b49a-d1f8881e2aea\n+spProducts:\n+- https://authoring-docs-microsoft.poolparty.biz/devrel/feeb50f3-b677-44f9-b3a6-5f2f58182b0d\n+- https://microsoft-devrel.poolparty.biz/DevRelOfferingOntology/67b2ba1a-6f74-4044-a48a-f0f8ad076b8f\n+platformId: d019dd75-cb59-27e3-d559-dbc53ae9c5f0\n+---\n+\n+# Prepare for transitioning classic pages in SharePoint admin center - SharePoint in Microsoft 365 | Microsoft Learn\n+\n+As part of this effort of [modernizing](/en-us/sharepoint/classic-user-created-page-deprecation) administration experiences in SharePoint admin center, the classic pages in the tenant admin site will no longer support edits. Depending on the page, the page will either move to read-only mode or be retired.\r\n+\r\n+## Why this change is happening\r\n+\r\n+Classic pages and legacy customization models rely on server-side rendering and custom scripting. These technologies can increase security risk, administrative complexity, and maintenance costs. They also limit the consistency, manageability, and pace of innovation available with modern experiences.\r\n+\r\n+## What is changing\r\n+\r\n+Once rolled out, classic pages in the tenant admin site of the SharePoint admin center will become either read-only or retired.\r\n+\r\n+In-app banners on classic SharePoint admin site pages indicate the intended outcome for that page:\r\n+\r\n+- **This page is becoming read-only**: You will still be able to open and view the page, but you can't save or edit it.\r\n+- **This page is being retired**: The page will be removed from active use and will no longer be available.\r\n+\r\n+Note\r\n+\r\n+Banner messaging is the authoritative indicator per page.\r\n+\r\n+## Take action\r\n+\r\n+- If the banner indicates **read-only**, use that page for reference only.\r\n+- If the banner indicates **retired**, use the modern admin experience.\r\n+\r\n+## Impact to admins\r\n+\r\n+- Existing operational workflows that depend on classic page edits might be interrupted after rollout.\r\n+- Read-only pages might remain useful for historical/reference visibility where applicable.\r\n+- Editing tasks must move to current supported [modern admin experiences](guide-to-sharepoint-modern-experience).\r\n+\r\n+## More information\r\n+\r\n+- [Upcoming changes to classic publishing sites, classic pages, and custom scripting in SharePoint Online](/en-us/sharepoint/classic-user-created-page-deprecation)\r\n+- [Guide to the modern experience in SharePoint](guide-to-sharepoint-modern-experience)\n\\ No newline at end of file\n",
+      "baseCommitSha": "e2cbc28e660fb358d64d38485c50a71ca493d9b9",
+      "commitSha": "97613f8cf9101bb175d9c53c2c6b2b4a8603bf20",
+      "commitMessage": "Mirror Learn: 2 changed, 2 added",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-03 12:54:43 +0000",
+      "githubUrl": "https://github.com/merill/sharepoint-docs-mirror/blob/main/SharePoint/SharePointOnline/spo-tenant-admin-readonly.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/sharepoint/spo-tenant-admin-readonly",
+      "eventId": "sharepoint-docs:97613f8cf9101bb175d9c53c2c6b2b4a8603bf20:added:SharePoint/SharePointOnline/spo-tenant-admin-readonly.md",
+      "firstSeenAt": "2026-12-04T08:39:55.550Z",
+      "englishSummary": {
+        "category": "Retirement",
+        "headline": "Classic SharePoint admin pages will lose editing access",
+        "summary": "Classic pages in the SharePoint admin center tenant admin site will become read-only or be removed. In-page banners identify the outcome for each page.",
+        "adminImpact": "Review workflows that depend on editing these pages and move those tasks to modern admin experiences before rollout.",
+        "actionRequired": true,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    }
+  ],
+  "modifiedFiles": [
+    {
+      "filename": "SharePoint/SharePointOnline/brand-center-overview.md",
+      "status": "modified",
+      "additions": 7,
+      "deletions": 1,
+      "changes": 8,
+      "patch": "diff --git a/SharePoint/SharePointOnline/brand-center-overview.md b/SharePoint/SharePointOnline/brand-center-overview.md\nindex 7193c2f..87db51f 100644\n--- a/SharePoint/SharePointOnline/brand-center-overview.md\n+++ b/SharePoint/SharePointOnline/brand-center-overview.md\n@@ -172,4 +172,10 @@ Learn more about [brand fonts in the SharePoint brand center](/en-us/sharepoint/\n \r\n Organization font support for PowerPoint for the web is also available utilizing the organization assets infrastructure. Customers with E3 or E5 licenses can take advantage of Organization Font Support in PowerPoint for the web to edit and display their fonts.\r\n \r\n-Learn more about [brand organization fonts for PowerPoint for the web](/en-us/sharepoint/support-for-organization-fonts-in-powerpoint-for-the-web).\n\\ No newline at end of file\n+Learn more about [brand organization fonts for PowerPoint for the web](/en-us/sharepoint/support-for-organization-fonts-in-powerpoint-for-the-web).\r\n+\r\n+### Organization page templates\r\n+\r\n+Create, manage, and publish reusable page templates from your brand center site. Authors with access can find published templates in the **From your organization** section of the SharePoint Templates gallery and use them to create pages on their sites.\r\n+\r\n+Learn more about [organization page templates](organization-page-templates).\n\\ No newline at end of file\n",
+      "baseCommitSha": "e2cbc28e660fb358d64d38485c50a71ca493d9b9",
+      "commitSha": "97613f8cf9101bb175d9c53c2c6b2b4a8603bf20",
+      "commitMessage": "Mirror Learn: 2 changed, 2 added",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-03 12:54:43 +0000",
+      "githubUrl": "https://github.com/merill/sharepoint-docs-mirror/blob/main/SharePoint/SharePointOnline/brand-center-overview.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/sharepoint/brand-center-overview",
+      "eventId": "sharepoint-docs:97613f8cf9101bb175d9c53c2c6b2b4a8603bf20:modified:SharePoint/SharePointOnline/brand-center-overview.md",
+      "firstSeenAt": "2026-12-04T08:39:55.537Z",
+      "englishSummary": {
+        "category": "New feature",
+        "headline": "Brand Center documentation adds organization page templates",
+        "summary": "The Brand Center overview now explains how to create, manage, and publish reusable page templates. Authors with access can find published templates under “From your organization” in the SharePoint Templates gallery.",
+        "adminImpact": "Administrators can use published templates to help standardize page creation. No administrator action is required.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    },
+    {
+      "filename": "SharePoint/SharePointOnline/upgrade-sharepoint-agents.md",
+      "status": "modified",
+      "additions": 13,
+      "deletions": 13,
+      "changes": 26,
+      "patch": "diff --git a/SharePoint/SharePointOnline/upgrade-sharepoint-agents.md b/SharePoint/SharePointOnline/upgrade-sharepoint-agents.md\nindex 1cca653..e3630de 100644\n--- a/SharePoint/SharePointOnline/upgrade-sharepoint-agents.md\n+++ b/SharePoint/SharePointOnline/upgrade-sharepoint-agents.md\n@@ -7,7 +7,7 @@ uhfHeaderId: MSDocsHeader-SharePoint\n feedback_system: Standard\n feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472\n recommendations: true\n-ms.date: 2026-11-16T00:00:00.0000000Z\n+ms.date: 2026-12-01T00:00:00.0000000Z\n ms.update-cycle: 180-days\n ms.reviewer: corywink\n ms.author: cjtan\n@@ -74,7 +74,7 @@ Starting in mid-November 2026, you'll use [Microsoft Copilot Agent Builder](/en-\n \r\n No, only the .agent file format is being retired. You can continue to deliver named conversational experiences and focused site tasks grounded in SharePoint content through [Copilot in SharePoint](copilot-in-sharepoint-get-started) and [Microsoft Copilot Agent Builder](/en-us/microsoft-365/copilot/extensibility/agent-builder-build-agents).\r\n \r\n-How these agents are incorporated back into SharePoint will change with the [Agent Chat web part](https://www.microsoft.com/microsoft-365/roadmap?id=575298) (coming soon) as the primary experience. Agents saved as .agent files will stop working after March 2027.\r\n+How these agents are incorporated back into SharePoint will change with the [Agent Chat web part](https://support.microsoft.com/sharepoint/pages-in-sharepoint/use-agent-chat-web-part) as the primary experience. Agents saved as .agent files will stop working after March 2027.\r\n \r\n ### Why is Microsoft making this change?\r\n \r\n@@ -84,7 +84,7 @@ Copilot in SharePoint and the Copilot extensibility ecosystem provide a consiste\n \r\n This change applies to agents stored as .agent files in SharePoint or OneDrive. You might currently use these agents in the SharePoint chat pane, through the Agent Link web part, in the agent immersive viewer, in a Microsoft Teams chat or channel, or in the Copilot app.\r\n \r\n-You don't need to recreate Copilot Studio agents published to SharePoint because of this change. Review their publishing configuration and publish them to Microsoft Copilot app to make them available to the [Agent Chat web part](https://www.microsoft.com/microsoft-365/roadmap?id=575298) for display.\r\n+You don't need to recreate Copilot Studio agents published to SharePoint because of this change. Review their publishing configuration and publish them to Microsoft Copilot app to make them available to the [Agent Chat web part](https://support.microsoft.com/sharepoint/pages-in-sharepoint/use-agent-chat-web-part) for display.\r\n \r\n ### Do I need to take action immediately?\r\n \r\n@@ -115,7 +115,7 @@ If your existing .agent file provides a named Q&A, retrieval, or analysis experi\n \r\n Agents created through Microsoft Copilot Agent Builder can be used across supported Microsoft 365 experiences, including Copilot app, Teams, and SharePoint. Users can [monitor agents](/en-us/microsoft-365/copilot/extensibility/agent-builder-monitor-agents) in this builder, and administrators can govern, analyze, and manage agents through [Microsoft Agent 365](/en-us/microsoft-agent-365/overview).\r\n \r\n-In SharePoint, site owners can bring agents directly to their audience by adding them to the pages where people need them using the [Agent Chat web part](https://www.microsoft.com/microsoft-365/roadmap?id=575298). Site owners control where these agents appear as part of the overall site experience. Usage by unlicensed users is consolidated under Copilot app pay-as-you-go (PAYG).\r\n+In SharePoint, site owners can bring agents directly to their audience by adding them to the pages where people need them using the [Agent Chat web part](https://support.microsoft.com/sharepoint/pages-in-sharepoint/use-agent-chat-web-part). Site owners control where these agents appear as part of the overall site experience. Usage by unlicensed users is consolidated under Copilot app pay-as-you-go (PAYG).\r\n \r\n Note\r\n \r\n@@ -138,7 +138,7 @@ Before you start, confirm you have the following access:\n - Edit permissions to the .agent file\r\n - [User access to agents and plugins](/en-us/microsoft-365/admin/manage/agent-settings#user-access)\r\n - Ability to [share that agent](/en-us/microsoft-365/admin/manage/agent-settings#sharing)\r\n-- Permission to edit pages so an [Agent chat web part](https://www.microsoft.com/microsoft-365/roadmap?id=575298) can be added to the page\r\n+- Permission to edit pages so an [Agent chat web part](https://support.microsoft.com/sharepoint/pages-in-sharepoint/use-agent-chat-web-part) can be added to the page\r\n \r\n To upgrade:\r\n \r\n@@ -156,7 +156,7 @@ The upgrade experience described here begins rolling out mid-November 2026.\n \r\n 1. Select **Upgrade to Microsoft 365 agent** to confirm. Teams and Copilot app automatically use the upgraded agent.\r\n \r\n-    - If you plan to add the agent to a page [Agent Chat web part](https://www.microsoft.com/microsoft-365/roadmap?id=575298), select **Move file to Recycle bin**.\r\n+    - If you plan to add the agent to a page [Agent Chat web part](https://support.microsoft.com/sharepoint/pages-in-sharepoint/use-agent-chat-web-part), select **Move file to Recycle bin**.\r\n     - If you want to continue using the .agent file configuration as the main agent for the site until March 2027, through an Agent Link web part open in the SharePoint chat pane, don't select **Move file to Recycle bin**.\r\n 2. On a successful upgrade, the agent uses Microsoft Copilot Agent Builder for all future updates. You can no longer edit the original .agent file and it won't be changed by Microsoft Copilot Agent Builder.\r\n 3. If you shared the original agent with everyone in the organization, this access continues in the upgraded agent. Otherwise, the agent is private to you and you can share it to the necessary Microsoft 365 groups. Verify that users who need the agent can access both the agent and the selected knowledge sources.\r\n@@ -171,8 +171,8 @@ You control the agent your audience uses during the transition period:\n \r\n     To direct users to the upgraded agent instead:\r\n \r\n-- If the original agent is on a SharePoint page through a link or the Agent Link web part, update the page to use [Agent Chat web part](https://www.microsoft.com/microsoft-365/roadmap?id=575298), instead.\r\n-- Upgraded agents can't be used in the site's chat pane, so you won't be able to set one as the main agent for the site. Instead, add the [Agent Chat web part](https://www.microsoft.com/microsoft-365/roadmap?id=575298) to a page, so it's prominent on the site and set the main agent as **Copilot**.\r\n+- If the original agent is on a SharePoint page through a link or the Agent Link web part, update the page to use [Agent Chat web part](https://support.microsoft.com/sharepoint/pages-in-sharepoint/use-agent-chat-web-part), instead.\r\n+- Upgraded agents can't be used in the site's chat pane, so you won't be able to set one as the main agent for the site. Instead, add the [Agent Chat web part](https://support.microsoft.com/sharepoint/pages-in-sharepoint/use-agent-chat-web-part) to a page, so it's prominent on the site and set the main agent as **Copilot**.\r\n \r\n 1. In the Copilot app, the upgraded agent automatically loads when requested.\r\n 2. In a Teams chat or channel, the agent is upgraded but needs to be re-added to the chat or channel. Remove the agent that's in the chat or channel now, then add the agent again by [copying the sharing link](https://support.microsoft.com/microsoft-365-copilot/share-an-agent-in-the-microsoft-365-copilot-app) and posting it to the chat or channel.\r\n@@ -186,9 +186,9 @@ Here are some important differences between the .agent file and the Microsoft 36\n \r\n If you have a .agent file that resulted from publishing a [custom engine agent created in Copilot Studio](/en-us/microsoft-365/copilot/extensibility/custom-engine-agent-architecture) to the SharePoint channel, you don't need to rebuild it as a Microsoft Copilot Agent Builder agent.\r\n \r\n-To add these agents to the [Agent Chat web part](https://www.microsoft.com/microsoft-365/roadmap?id=575298), you need to make them available to the Microsoft Copilot app and Teams channel. For more information about publishing, see [Key concepts - Publish and deploy your agent - Microsoft Copilot Studio](/en-us/microsoft-copilot-studio/publication-fundamentals-publish-channels).\r\n+To add these agents to the [Agent Chat web part](https://support.microsoft.com/sharepoint/pages-in-sharepoint/use-agent-chat-web-part), you need to make them available to the Microsoft Copilot app and Teams channel. For more information about publishing, see [Key concepts - Publish and deploy your agent - Microsoft Copilot Studio](/en-us/microsoft-copilot-studio/publication-fundamentals-publish-channels).\r\n \r\n-You can delete the .agent file after you add it to a SharePoint page by using the [Agent Chat web part](https://www.microsoft.com/microsoft-365/roadmap?id=575298).\r\n+You can delete the .agent file after you add it to a SharePoint page by using the [Agent Chat web part](https://support.microsoft.com/sharepoint/pages-in-sharepoint/use-agent-chat-web-part).\r\n \r\n ### Copilot in SharePoint\r\n \r\n@@ -260,7 +260,7 @@ To upgrade the agent, you need:\n - Edit permissions to the .agent file\r\n - [User access to agents and plugins](/en-us/microsoft-365/admin/manage/agent-settings#user-access)\r\n - Ability to [share that agent](/en-us/microsoft-365/admin/manage/agent-settings#sharing)\r\n-- Permission to edit pages so the [Agent chat web part](https://www.microsoft.com/microsoft-365/roadmap?id=575298) can be added to the page\r\n+- Permission to edit pages so the [Agent chat web part](https://support.microsoft.com/sharepoint/pages-in-sharepoint/use-agent-chat-web-part) can be added to the page\r\n \r\n To convert to a skill, you need [Copilot in SharePoint](copilot-in-sharepoint-get-started) available on the site.\r\n \r\n@@ -302,7 +302,7 @@ Existing .agent usage history doesn't transfer to the replacement. Analytics for\n \r\n ### What happens to existing links and placements?\r\n \r\n-In SharePoint, update the page to use [Agent Chat web part](https://www.microsoft.com/microsoft-365/roadmap?id=575298). Note that the upgraded agent can't be used in the site's chat pane, so you won't be able to set it as the Main agent for the site. Set the Main agent to be **Copilot** after adding the upgraded agent to a page.\r\n+In SharePoint, update the page to use [Agent Chat web part](https://support.microsoft.com/sharepoint/pages-in-sharepoint/use-agent-chat-web-part). Note that the upgraded agent can't be used in the site's chat pane, so you won't be able to set it as the Main agent for the site. Set the Main agent to be **Copilot** after adding the upgraded agent to a page.\r\n \r\n In Copilot app, the upgraded agent automatically loads when requested. OneDrive users should use Copilot app to use their agents.\r\n \r\n@@ -378,7 +378,7 @@ Learn about [Microsoft Agent 365](/en-us/microsoft-agent-365).\n \r\n Users can discover declarative agents and Copilot Studio agents through supported Microsoft 365 experiences, including the plugin store, Microsoft Copilot app, and Teams.\r\n \r\n-SharePoint site owners can place relevant agents directly on pages through the [Agent Chat web part](https://www.microsoft.com/microsoft-365/roadmap?id=575298) (coming soon).\r\n+SharePoint site owners can place relevant agents directly on pages through the [Agent Chat web part](https://support.microsoft.com/sharepoint/pages-in-sharepoint/use-agent-chat-web-part) (coming soon).\r\n \r\n Users discover and use skills through [Copilot in SharePoint](copilot-in-sharepoint-get-started) and can highlight them with [Quick Steps](https://support.microsoft.com/sharepoint/data-and-lists/create-a-quick-step-for-your-list-or-library), [Button web part](https://support.microsoft.com/sharepoint/sites-pages/use-the-button-web-part), or other site entry points.\r\n \r\n",
+      "baseCommitSha": "e2cbc28e660fb358d64d38485c50a71ca493d9b9",
+      "commitSha": "97613f8cf9101bb175d9c53c2c6b2b4a8603bf20",
+      "commitMessage": "Mirror Learn: 2 changed, 2 added",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-03 12:54:43 +0000",
+      "githubUrl": "https://github.com/merill/sharepoint-docs-mirror/blob/main/SharePoint/SharePointOnline/upgrade-sharepoint-agents.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/sharepoint/upgrade-sharepoint-agents",
+      "eventId": "sharepoint-docs:97613f8cf9101bb175d9c53c2c6b2b4a8603bf20:modified:SharePoint/SharePointOnline/upgrade-sharepoint-agents.md",
+      "firstSeenAt": "2026-12-04T08:39:55.559Z",
+      "englishSummary": {
+        "category": "Doc update",
+        "headline": "Agent Chat web part links updated",
+        "summary": "The documentation now links Agent Chat web part references to the Microsoft Support article instead of the roadmap entry. It continues to state that .agent files stop working after March 2027.",
+        "adminImpact": "Review .agent-based agents before March 2027; update affected SharePoint pages and publishing configurations as documented.",
+        "actionRequired": true,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    }
+  ],
+  "deletedFiles": [],
+  "messageCenterItems": [
+    {
+      "id": "MC1577171",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-02",
+      "title": "SharePoint: Agent Access Heatmap for SharePoint and OneDrive sites",
+      "summary": "The Agent Access Heatmap for SharePoint and OneDrive provides a visual tool for admins to detect agent activity patterns and unusual behavior. Rolling out from mid-November to late December 2026, it requires Microsoft 365 E7 or A365 licenses and allows governance actions via the SharePoint Admin Center.",
+      "product": {
+        "slug": "sharepoint",
+        "name": "SharePoint Online",
+        "short": "SharePoint",
+        "learn": "https://learn.microsoft.com/en-us/sharepoint/introduction",
+        "icon": "sharepoint.svg"
+      },
+      "topic": {
+        "slug": "ai",
+        "name": "AI and Copilot",
+        "icon": "/assets/topics/ai.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1577171/",
+      "originalUrl": "https://mc.merill.net/message/MC1577171",
+      "body": "<p><b><b>What and Why:</b></b></p><p>Provides a visual heatmap of agent activity to help admins quickly detect patterns, hotspots, and unusual access behavior.</p><p><b><b>Rollout Schedule:</b></b></p><p>Public Preview (Worldwide): We will begin rolling out on mid-November 2026 and expect to complete by mid-December 2026.</p><p>General Availability (Worldwide, GCC, GCC High, DoD): We will begin rolling out early December 2026 and expect to complete by late December 2026.</p><p><b><b>Impact on Your Organization:</b></b></p><p>SharePoint &amp; Global Admins can view Agent Access heatmap on SharePoint Admin Center to detect patterns, hotspots, and unusual agent behavior while interacting with SharePoint sites and OneDrive accounts. Admins can take governance actions - Restricted Site Access and Restricted Content Discovery.</p><p><b><b>Action Required/Recommendations:</b></b></p><p>This feature requires a Microsoft 365 E7 license or an A365 license.</p><p><b>Learn more:</b> <a href=\"https://learn.microsoft.com/sharepoint/agent-access-heatmap-overview\" rel=\"noopener noreferrer\">Agent access heatmap overview (preview) - SharePoint in Microsoft 365 | Microsoft Learn</a></p><p><b><b>Compliance considerations:</b></b></p><p>No compliance considerations identified, review as appropriate for your organization.</p>",
+      "category": "stayInformed",
+      "services": [
+        "SharePoint Online",
+        "Microsoft OneDrive"
+      ],
+      "tags": [
+        "New feature",
+        "Admin impact"
+      ],
+      "startDate": "2026-12-02T21:16:02Z",
+      "endDate": "2027-01-30T08:00:00Z",
+      "lastModifiedDateTime": "2026-12-02T21:16:14.983Z",
+      "version": "2026-12-02T21:16:14.983Z",
+      "eventId": "message-center:MC1577171:2026-12-02T21:16:14.983Z",
+      "firstSeenAt": "2026-12-04T08:40:07.017Z"
+    },
+    {
+      "id": "MC1577162",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-02",
+      "title": "Microsoft SharePoint: Organization-wide page templates",
+      "summary": "SharePoint introduces organization-wide page templates managed centrally in the brand center site, enabling consistent, reusable page creation across tenant sites. Available worldwide from January to February 2027, templates appear in the Template Gallery for authors to customize. Setup requires brand center activation and permission review.",
+      "product": {
+        "slug": "sharepoint",
+        "name": "SharePoint Online",
+        "short": "SharePoint",
+        "learn": "https://learn.microsoft.com/en-us/sharepoint/introduction",
+        "icon": "sharepoint.svg"
+      },
+      "topic": {
+        "slug": "general",
+        "name": "General",
+        "icon": "/assets/topics/general.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1577162/",
+      "originalUrl": "https://mc.merill.net/message/MC1577162",
+      "body": "<p><b><b>What and Why:</b></b></p><p>We are introducing organization-wide page templates in SharePoint, enabling organizations to provide reusable, approved starting points for page creation across sites within a tenant. Managed centrally in the SharePoint site associated with your organization's brand center, these templates help authors reduce repetitive setup and create pages with consistent content.</p><p>Brand center site editors can create, manage, and publish page templates for reuse across the organization. Published templates appear in the “From your organization” section of the Template Gallery for authors with access. Authors can preview an organization-wide page template and use it to create a new, editable page on their own site, then customize and publish it through the site’s existing authoring process.</p><p><b><b>Rollout Schedule:</b></b></p><p>General Availability (Worldwide): We will begin rolling out on early January 2027 and expect to complete by early February 2027.</p><p><b><b>Impact on Your Organization:</b></b></p><p><b>Centralized organization-wide page template management in SharePoint brand center</b></p><p>Organizations using SharePoint brand center will have a central place to manage organization-wide page templates. Brand center site editors can create a page and save it as an organization page template from brand center site, then publish it for reuse across the organization.</p><p><b><i>Save a page as organization page template:</i></b></p><p></p><p><b><i>Organization-wide page template management in SharePoint brand center app:</i></b></p><p></p><p><b>Template discovery and use for page authors</b></p><p>Published organization-wide page templates appear in the “From your organization” section of the SharePoint Template Gallery, subject to access permissions. Authors can preview a template and use it to create a new, editable page in their site's Site Pages library, then customize and publish it through the site's existing authoring and publishing process.</p><p><b><i>Published organization-wide page templates in the “From your organization” section of the Template Gallery:</i></b></p><p></p><p></p><p><b><b>Action Required/Recommendations:</b></b></p><p>If your organization plans to use organization-wide page templates in SharePoint:</p><ul><li>If the brand center is not already configured, a Global Administrator must create or activate the brand center app through the Microsoft 365 admin center. To set it up, see <a href=\"https://learn.microsoft.com/en-us/sharepoint/brand-center-overview\" rel=\"noopener noreferrer\">SharePoint Brand Center</a>.</li><li>Inform your brand team and designated content owners about this feature so they can identify common page scenarios and prepare reusable content for organization-wide templates.</li><li>Review permissions on the SharePoint site associated with the brand center and identify who will create and publish templates.</li><li>Optional governance: Organizations requiring additional review before publication can configure SharePoint’s existing page approval process in the associated Site Pages library. See <a href=\"https://support.microsoft.com/en-us/sharepoint/sites-pages/approval-flow-for-modern-pages\" rel=\"noopener noreferrer\">Approval flow for modern pages</a>. This is a library-level configuration, not a new approval feature introduced by this release.</li></ul><p><b><b>Compliance considerations:</b></b></p><p>No compliance considerations identified, review as appropriate for your organization.</p>",
+      "category": "planForChange",
+      "services": [
+        "SharePoint Online"
+      ],
+      "tags": [
+        "New feature",
+        "Admin impact"
+      ],
+      "startDate": "2026-12-02T21:07:56Z",
+      "endDate": "2027-04-05T07:00:00Z",
+      "lastModifiedDateTime": "2026-12-02T21:08:13.083Z",
+      "version": "2026-12-02T21:08:13.083Z",
+      "eventId": "message-center:MC1577162:2026-12-02T21:08:13.083Z",
+      "firstSeenAt": "2026-12-04T08:40:07.017Z"
+    },
+    {
+      "id": "MC1577145",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-02",
+      "title": "Access denied reporting for SharePoint security policies",
+      "summary": "SharePoint Advanced Management expands access denied reporting beyond Restricted Access Control, enabling admins to identify denied actions, affected sites, users, and policies via the SharePoint admin center or PowerShell. Reports cover multiple policies, update daily, span 28 days, and roll out from December 2026 to February 2027.",
+      "product": {
+        "slug": "sharepoint",
+        "name": "SharePoint Online",
+        "short": "SharePoint",
+        "learn": "https://learn.microsoft.com/en-us/sharepoint/introduction",
+        "icon": "sharepoint.svg"
+      },
+      "topic": {
+        "slug": "reporting",
+        "name": "Reports and usage",
+        "icon": "/assets/topics/reporting.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1577145/",
+      "originalUrl": "https://mc.merill.net/message/MC1577145",
+      "body": "<p><b><b>What and Why:</b></b></p><p>We are expanding access denied reporting in SharePoint Advanced Management/Copilot tenants beyond Restricted Access Control (RAC). The enhanced Actions Blocked by Policy report helps administrators identify SharePoint and OneDrive access denials, the affected sites and users, and the policy responsible for each blocked action.</p><p>Administrators can generate reports in the SharePoint admin center under <b>Reports &gt; Content policy analytics</b>, or by using the SharePoint Online Management Shell.</p><p>These reports are available to customers with SharePoint Advanced Management (SAM). SAM is also included with Microsoft 365 Copilot, so customers with a Microsoft 365 Copilot license can use these reports without purchasing a separate SAM license.</p><p><b><b>Rollout Schedule:</b></b></p><p>General Availability (Worldwide): We will begin rolling out on mid January 2027 and expect to complete by mid February 2027.</p><p>Public Preview (Worldwide): We will begin rolling out on early December 2026 and expect to complete by mid January 2027.</p><p><b><b>Impact on Your Organization:</b></b></p><p>SharePoint administrators will be able to:</p><ul><li>Review the sites with the highest access-denial activity, including site name, URL, sensitivity, site type, denial count, unique users denied access, and Policy.</li><li>Generate a report across all supported policies, or use the optional <code>-PolicyName</code> PowerShell parameter to filter to a specific policy.</li><li>Run a new report and download detailed CSV reports for further analysis, including the new Policy column.</li></ul><p>Supported policies include Restricted access control, Unmanaged device, Information barrier, Restricted domain, Restricted access for OneDrive sites, IP, Authentication context, Sensitive by default, Block download for Microsoft 365 groups, Data loss prevention with device restrictions, Block download file type, Block access from everyone, and Data loss prevention.</p><p>Omitting <code>-PolicyName</code> generates an all-policy report. To generate a RAC-only report, specify <code>-PolicyName \"Restricted access control\"</code>.</p><p>This update only concerns reporting, not changes to your configured access policies.</p><p><b><b>Action Required/Recommendations:</b></b></p><h3>How to run the access denied report in the SharePoint admin center</h3><ol><li>Open the <b>SharePoint admin center</b> and navigate to <b>Reports &gt; Content policy analytics</b>.</li><li>Use the option to run a new report.</li><li>Once the report is available, review the sites with the highest access-denial activity. The report includes site name, URL, sensitivity, site type, denial count, unique users denied access, and Policy.</li><li>Download the detailed report for further analysis of the affected sites, users, and policies responsible for blocked actions.</li></ol><p></p><h3>How to run the access denied report via SharePoint PowerShell</h3><p>For PowerShell reporting, use a supported SharePoint Online Management Shell version and connect to your tenant administration endpoint. If you use scripts or downstream tools to process reports, review their handling of the <i>Policy </i>column and choose whether to generate all-policy or policy-filtered reports.</p><p>Generate an all-policy report:</p><pre><code>Connect-SPOService `\n    -Url \"https://&lt;tenant&gt;-admin.sharepoint.com\"\n\nStart-SPORestrictedAccessForSitesInsights `\n    -ActionsBlockedByPolicy `\n    -Force\n</code></pre><p>Generate a report for Restricted access for OneDrive sites:</p><pre><code>Start-SPORestrictedAccessForSitesInsights `\n    -ActionsBlockedByPolicy `\n    -PolicyName \"Restricted access for OneDrive sites\" `\n    -Force\n</code></pre><p>Generate a report for Restricted access control:</p><pre><code>Start-SPORestrictedAccessForSitesInsights `\n    -ActionsBlockedByPolicy `\n    -PolicyName \"Restricted access control\" `\n    -Force\n</code></pre><p>List generated reports and their status:</p><pre><code>Get-SPORestrictedAccessForSitesInsights `\n    -ActionsBlockedByPolicy |\n    Format-Table Id,CreatedDateTimeInUtc,Status\n</code></pre><p>After the report completes, substitute its ID to view or download detailed denials:</p><pre><code>$reportId = <b>guid</b>\"&lt;report ID&gt;\"\nGet-SPORestrictedAccessForSitesInsights `\n    -ActionsBlockedByPolicy `\n    -ReportId $reportId `\n    -Content AllDenials\n\nGet-SPORestrictedAccessForSitesInsights `\n    -ActionsBlockedByPolicy `\n    -ReportId $reportId `\n    -Content AllDenials `\n    -Action Download\n</code></pre><p><code>-PolicyName</code> matching is case-insensitive. Use the supported policy names without leading or trailing spaces.</p><h3>Things to note</h3><ul><li><b>Report frequency:</b> A new report can be generated at most once every 24 hours through the SharePoint admin center or PowerShell.</li><li><b>Reporting period:</b> Reports cover the last 28 days. Custom reporting periods are not supported.</li><li><b>Policy filtering:</b> The admin center reports across all supported policies. Filtering to a specific policy is available only through PowerShell using <code>-PolicyName</code>.</li><li><b>Report history:</b> The admin center displays only the latest completed report. Earlier completed reports can be listed, viewed, and downloaded through PowerShell using their report IDs.</li></ul><p><b><b>Compliance considerations:</b></b></p><p>No compliance considerations identified, review as appropriate for your organization.</p>",
+      "category": "planForChange",
+      "services": [
+        "SharePoint Online"
+      ],
+      "tags": [
+        "Feature update",
+        "Admin impact"
+      ],
+      "startDate": "2026-12-02T20:44:59Z",
+      "endDate": "2027-04-14T07:00:00Z",
+      "lastModifiedDateTime": "2026-12-02T20:45:50.677Z",
+      "version": "2026-12-02T20:45:50.677Z",
+      "eventId": "message-center:MC1577145:2026-12-02T20:45:50.677Z",
+      "firstSeenAt": "2026-12-04T08:40:07.017Z"
+    }
+  ],
+  "summary": {
+    "totalCommits": 1,
+    "totalFiles": 4,
+    "authors": [
+      "github-actions[bot]"
+    ]
+  },
+  "englishSummary": {
+    "overview": "Today's report includes 2 new, 2 updated, and 0 removed SharePoint Online and OneDrive documentation files across 1 documentation area.",
+    "groups": [
+      {
+        "category": "New feature",
+        "title": "SharePoint Online",
+        "summary": "SharePoint brand center site editors can create, publish, and manage reusable organization page templates. Published templates appear in the “From your organization” section of the Templates gallery; the capability is currently rolling out. Classic pages in the SharePoint admin center tenant admin site will become read-only or be removed. In-page banners identify the outcome for each page. The Brand Center overview now explains how to create, manage, and publish reusable page templates. Authors with access can find published templates under “From your organization” in the SharePoint Templates gallery. The documentation now links Agent Chat web part references to the Microsoft Support article",
+        "sourceFiles": [
+          "SharePoint/SharePointOnline/organization-page-templates.md",
+          "SharePoint/SharePointOnline/spo-tenant-admin-readonly.md",
+          "SharePoint/SharePointOnline/brand-center-overview.md",
+          "SharePoint/SharePointOnline/upgrade-sharepoint-agents.md"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "category": "New feature",
+        "headline": "SharePoint Online",
+        "detail": "SharePoint brand center site editors can create, publish, and manage reusable organization page templates. Published templates appear in the “From your organization” section of the Templates gallery; the capability is currently rolling out. Classic pages in the SharePoint admin center tenant admin site will become read-only or be removed. In-page banners identify the outcome for each page. The Brand Center overview now explains how to create, manage, and publish reusable page templates. Authors with access can find published templates under “From your organization” in the SharePoint Templates gallery. The documentation now links Agent Chat web part references to the Microsoft Support article"
+      }
+    ],
+    "generatedBy": "fallback"
+  }
+}
