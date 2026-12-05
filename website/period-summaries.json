@@ -511,6 +511,28 @@
         "outputTokens": 2050,
         "costUsd": 0.002755
       }
+    },
+    "2026-12-05": {
+      "headline": "Purview eDiscovery will add user-owned SharePoint Embedded containers in mid-December",
+      "overview": "Microsoft Purview eDiscovery is scheduled to support user-owned SharePoint Embedded containers as data sources for cases, searches, and holds starting in mid-December 2026. The capability will extend discovery to content from Microsoft Loop, Copilot Pages, and Notebooks without requiring extra permissions.",
+      "adminImpact": "No administrator action is required before the rollout.",
+      "keyChanges": [
+        {
+          "title": "User-owned SharePoint Embedded containers become eDiscovery data sources",
+          "detail": "Starting in mid-December 2026, Purview eDiscovery will allow administrators to select user-owned SharePoint Embedded containers for cases, searches, and holds, including containers holding Microsoft Loop, Copilot Pages, and Notebooks content.",
+          "product": "SharePoint",
+          "sourceId": "MC1470884"
+        }
+      ],
+      "generatedBy": "openai",
+      "model": "gpt-5.6-luna",
+      "reasoningEffort": "xhigh",
+      "generatedAt": "2026-12-05T10:56:58.020Z",
+      "usage": {
+        "inputTokens": 1041,
+        "outputTokens": 485,
+        "costUsd": 0.00079
+      }
     }
   },
   "weeks": {
@@ -687,49 +709,49 @@
       }
     },
     "2026-11-30": {
-      "headline": "Purview expands SharePoint and OneDrive cleanup and retention controls as access reporting rolls out",
-      "overview": "Microsoft Purview is adding a priority cleanup workflow for selected OneDrive and SharePoint content, allowing hard deletion that overrides retention policies after required eDiscovery approval. SharePoint Advanced Management is expanding access-denied reporting, while Microsoft 365 is introducing a single “hero link” for each file or folder and site-level default link audiences. Purview is also adding version trimming for retained data and retention based on Office files’ last-accessed date.",
-      "adminImpact": "Priority cleanup is an approval-controlled operation because eDiscovery approval is required. For the sharing rollout, administrators can set default link audiences at the site level; there is no tenant-wide setting. Access-denied reports will be available through the SharePoint admin center or PowerShell, update daily, and cover 28 days. No action is required before the last-accessed retention rollout; administrators implementing version trimming should review the version-trimming guide.",
+      "headline": "Purview adds priority hard-delete workflow as SharePoint expands policy-denial reporting",
+      "overview": "The period’s most consequential changes strengthen SharePoint and OneDrive governance: Purview is adding approval-gated hard deletion and last-accessed retention, while SharePoint is broadening denial reporting, extending eDiscovery to user-owned SharePoint Embedded containers, and consolidating sharing around a single hero link. Rollouts run from December 2026 into March 2027.",
+      "adminImpact": "Administrators should account for required eDiscovery approval in the hard-delete workflow, use the expanded daily denial reports for policy investigations, and prepare discovery processes for Loop, Copilot Pages, and Notebooks stored in user-owned SharePoint Embedded containers. The sharing change provides default-audience controls per site, not a tenant-wide setting.",
       "keyChanges": [
         {
-          "title": "Priority cleanup can hard-delete selected content despite retention policies",
-          "detail": "Purview Data Lifecycle Management is rolling out a workflow for administrators to hard-delete specific OneDrive and SharePoint content while overriding retention policies. Each deletion requires eDiscovery approval; rollout runs from mid-August 2026 through February 2027.",
+          "title": "Priority cleanup can hard-delete retained OneDrive and SharePoint files",
+          "detail": "Microsoft Purview’s priority cleanup workflow allows administrators to hard-delete specific OneDrive and SharePoint content even when retention policies apply, subject to required eDiscovery approval. The rollout runs from mid-August 2026 through February 2027.",
           "product": "SharePoint",
           "sourceId": "MC1261587"
         },
         {
-          "title": "A single hero link changes file and folder sharing",
-          "detail": "The third-generation sharing experience uses one “hero link” per file or folder to simplify access control and updates. Global rollout runs from October through December 2026; administrators can set default link audiences per site, with no tenant-wide setting.",
-          "product": "SharePoint",
-          "sourceId": "MC1454378"
-        },
-        {
-          "title": "Access-denied reports expand across SharePoint security policies",
-          "detail": "SharePoint Advanced Management reports denied actions plus affected sites, users, and policies across multiple security policies, through the SharePoint admin center or PowerShell. Reports update daily, cover 28 days, and roll out from December 2026 through February 2027.",
+          "title": "Access-denied reporting expands beyond Restricted Access Control",
+          "detail": "SharePoint security-policy reports will identify denied actions, affected sites, users, and policies across multiple policy types. Reports are available through the SharePoint admin center or PowerShell, update daily, retain 28 days of data, and roll out from December 2026 through February 2027.",
           "product": "SharePoint",
           "sourceId": "MC1577145"
         },
         {
-          "title": "Version trimming is coming for retained OneDrive and SharePoint data",
-          "detail": "Purview will let administrators trim versions of retained data to reduce storage bloat while maintaining compliance. Microsoft lists public preview starting January 2026 and general availability by March 2027, and directs administrators to the version-trimming guide for implementation.",
+          "title": "eDiscovery adds user-owned SharePoint Embedded containers as sources",
+          "detail": "Starting in mid-December 2026, Purview eDiscovery cases, searches, and holds can select user-owned SharePoint Embedded containers, bringing content from Microsoft Loop, Copilot Pages, and Notebooks into investigations without extra permissions.",
           "product": "SharePoint",
-          "sourceId": "MC1574655"
+          "sourceId": "MC1470884"
         },
         {
-          "title": "Retention policies will be able to use Office files’ last-accessed date",
-          "detail": "Purview will add a “last accessed” basis for retention policies covering Office files in OneDrive and SharePoint. Preview starts in late January 2027 and general availability is planned for early March 2027; Microsoft says no admin action is needed before rollout.",
+          "title": "Retention policies gain a last-accessed option for Office files",
+          "detail": "Purview will support retention based on the last-accessed date for Office files in OneDrive and SharePoint. Preview is scheduled for late January 2027, with general availability in early March 2027; the capability is intended to help remove obsolete data and improve Microsoft 365 Copilot responses.",
           "product": "SharePoint",
           "sourceId": "MC999442"
+        },
+        {
+          "title": "A single hero link changes file and folder sharing controls",
+          "detail": "The next-generation sharing experience uses one hero link per file or folder to simplify access control and updates. During the global October–December 2026 rollout, administrators can set default link audiences per site, but no tenant-wide setting is provided.",
+          "product": "SharePoint",
+          "sourceId": "MC1454378"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-04T08:40:07.170Z",
+      "generatedAt": "2026-12-05T10:56:58.020Z",
       "usage": {
-        "inputTokens": 2403,
-        "outputTokens": 8605,
-        "costUsd": 0.010807
+        "inputTokens": 2532,
+        "outputTokens": 2653,
+        "costUsd": 0.00369
       }
     }
   },
@@ -781,54 +803,54 @@
       }
     },
     "2026-12": {
-      "headline": "Purview rollout brings approval-controlled hard deletion for SharePoint and OneDrive content",
-      "overview": "December’s most consequential change is a Microsoft Purview priority-cleanup workflow that can hard-delete selected OneDrive and SharePoint content despite retention policies, subject to required eDiscovery approval. SharePoint is also rolling out broader access-denied reporting and an Agent Access Heatmap, while a single-link sharing model and centrally managed organization page templates move through rollout. An updated Agents page reiterates that .agent files stop working after March 2027.",
-      "adminImpact": "Treat priority cleanup as an approval-controlled operation because eDiscovery approval is required before retention policies can be overridden. Use the expanded access-denied reports through the SharePoint admin center or PowerShell; they update daily and cover 28 days. Review site-level default link audiences because sharing has no tenant-wide setting. To deploy organization page templates, activate the SharePoint brand center and review permissions. The Agent Access Heatmap requires Microsoft 365 E7 or A365 licensing. Review .agent-based agents before March 2027.",
+      "headline": "Purview adds approval-gated hard deletion as SharePoint and OneDrive governance expands",
+      "overview": "December’s consequential changes concentrate on governance: Purview adds an approval-gated priority cleanup workflow that can override retention policies for hard deletion, while SharePoint broadens denial reporting and eDiscovery source coverage. A single hero link is becoming the sharing model for files and folders, and retention by Office-file last access is slated for preview in late January 2027.",
+      "adminImpact": "Use the required eDiscovery approval as the control point for hard-delete requests. Denial reports are available through the SharePoint admin center and PowerShell, update daily, and cover 28 days. Compliance teams can select user-owned SharePoint Embedded containers for cases, searches, and holds without extra permissions. Sharing defaults are configured per site, not tenant-wide; the last-access retention notice says no action is needed before its rollout.",
       "keyChanges": [
         {
-          "title": "Priority cleanup permits approved hard deletion despite retention policies",
-          "detail": "Microsoft Purview’s priority cleanup workflow enables administrators to hard-delete specific OneDrive and SharePoint content while overriding retention policies, provided the required eDiscovery approval is obtained. Rollout continues through February 2027.",
-          "product": "SharePoint and OneDrive",
+          "title": "Purview introduces approval-gated priority cleanup",
+          "detail": "The priority cleanup workflow can hard-delete specific OneDrive and SharePoint content while overriding retention policies, subject to required eDiscovery approval. The rollout runs from mid-August 2026 through February 2027.",
+          "product": "Microsoft Purview Data Lifecycle Management",
           "sourceId": "MC1261587"
         },
         {
           "title": "Access-denied reporting expands beyond Restricted Access Control",
-          "detail": "SharePoint Advanced Management reporting now covers multiple security policies and identifies denied actions, affected sites, users, and policies through the SharePoint admin center or PowerShell. Reports update daily, cover 28 days, and roll out from December 2026 through February 2027.",
-          "product": "SharePoint",
+          "detail": "SharePoint Advanced Management will identify denied actions, affected sites, users, and policies across multiple security policies through the SharePoint admin center or PowerShell. Reports update daily, cover 28 days, and roll out from December 2026 through February 2027.",
+          "product": "SharePoint Advanced Management",
           "sourceId": "MC1577145"
         },
         {
-          "title": "Sharing adopts one hero link per file or folder",
-          "detail": "The next-generation sharing experience uses a single “hero link” for each file or folder to simplify access-control changes. Administrators can set default link audiences per site, but there is no tenant-wide setting; global rollout runs through December 2026.",
-          "product": "SharePoint and OneDrive",
+          "title": "eDiscovery adds user-owned SharePoint Embedded containers",
+          "detail": "Starting in mid-December 2026, Purview eDiscovery can select user-owned SharePoint Embedded containers for cases, searches, and holds. The change brings Microsoft Loop, Copilot Pages, and Notebooks into discovery without requiring extra permissions.",
+          "product": "Microsoft Purview eDiscovery",
+          "sourceId": "MC1470884"
+        },
+        {
+          "title": "A single hero link consolidates file and folder sharing",
+          "detail": "The next-generation sharing experience uses one “hero link” per file or folder. Administrators can set default link audiences per site, but there is no tenant-wide setting; global rollout runs through December 2026.",
+          "product": "SharePoint and OneDrive sharing",
           "sourceId": "MC1454378"
         },
         {
-          "title": "Brand Center brings organization-wide page templates to tenant sites",
-          "detail": "SharePoint introduces centrally managed page templates through the brand center site, allowing authors across tenant sites to use reusable templates from the Template Gallery. Worldwide availability is scheduled for January through February 2027, with setup requiring brand center activation and permission review.",
-          "product": "SharePoint — Sites and intranet",
-          "sourceId": "MC1577162"
-        },
-        {
-          "title": "Agent Access Heatmap exposes SharePoint and OneDrive agent activity",
-          "detail": "The Agent Access Heatmap provides a visual way to detect agent activity patterns and unusual behavior, with governance actions available through the SharePoint Admin Center. It rolls out from mid-November through late December 2026 and requires Microsoft 365 E7 or A365 licenses.",
-          "product": "SharePoint — Agents and Copilot",
-          "sourceId": "MC1577171"
+          "title": "Retention policies will use Office files’ last-accessed date",
+          "detail": "Purview will support retention policies in OneDrive and SharePoint based on the “last accessed” date for Office files. Public preview is scheduled for late January 2027, with general availability expected in early March 2027.",
+          "product": "Microsoft Purview Data Lifecycle Management",
+          "sourceId": "MC999442"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-04T08:40:07.170Z",
+      "generatedAt": "2026-12-05T10:56:58.020Z",
       "usage": {
-        "inputTokens": 2613,
-        "outputTokens": 5298,
-        "costUsd": 0.00688
+        "inputTokens": 2703,
+        "outputTokens": 5896,
+        "costUsd": 0.007616
       }
     }
   },
   "version": 3,
-  "generatedAt": "2026-12-04T08:40:07.170Z",
+  "generatedAt": "2026-12-05T10:56:58.020Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
@@ -941,18 +963,24 @@
       "outputTokens": 15953,
       "requests": 3,
       "costUsd": 0.020442
+    },
+    "2026-12-05": {
+      "inputTokens": 6276,
+      "outputTokens": 9034,
+      "requests": 3,
+      "costUsd": 0.012096
     }
   },
   "lastRun": {
-    "inputTokens": 6492,
-    "outputTokens": 15953,
+    "inputTokens": 6276,
+    "outputTokens": 9034,
     "requests": 3,
-    "costUsd": 0.020442
+    "costUsd": 0.012096
   },
   "totalUsage": {
-    "inputTokens": 170710,
-    "outputTokens": 262621,
-    "requests": 69,
-    "costUsd": 0.349287
+    "inputTokens": 176986,
+    "outputTokens": 271655,
+    "requests": 72,
+    "costUsd": 0.361383
   }
 }
