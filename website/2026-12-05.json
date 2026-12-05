@@ -1,6 +1,33 @@
 {
   "newFiles": [],
-  "modifiedFiles": [],
+  "modifiedFiles": [
+    {
+      "filename": "SharePoint/SharePointOnline/sync-release-notes.md",
+      "status": "modified",
+      "additions": 31,
+      "deletions": 3,
+      "changes": 34,
+      "patch": "diff --git a/SharePoint/SharePointOnline/sync-release-notes.md b/SharePoint/SharePointOnline/sync-release-notes.md\nindex 7a226fb..ef5d31d 100644\n--- a/SharePoint/SharePointOnline/sync-release-notes.md\n+++ b/SharePoint/SharePointOnline/sync-release-notes.md\n@@ -13,7 +13,7 @@ ms.author: kangan\n manager: gacarini\n ms.service: onedrive\n ms.topic: release-notes\n-ms.date: 2026-11-18T00:00:00.0000000Z\n+ms.date: 2026-12-03T00:00:00.0000000Z\n locale: en-us\n document_id: dfd91433-e4bc-7aa9-a32e-edca3183815c\n document_version_independent_id: 9865c764-d912-b7db-cf91-299ad8e2a71f\n@@ -56,7 +56,7 @@ The OneDrive sync app requires Windows 10 22H2 or Windows 11 to receive updates.\n \r\n | Ring | Released | Rolling Out |\r\n | --- | --- | --- |\r\n-| Production | 26.204.1019.0009 ([amd64](https://go.microsoft.com/fwlink/?linkid=844652) | [arm64](https://go.microsoft.com/fwlink/?linkid=2359340)) | 26.212.1029.0006 ([amd64](https://go.microsoft.com/fwlink/?linkid=860984) | [arm64](https://go.microsoft.com/fwlink/?linkid=2359137)) |\r\n+| Production | 26.212.1029.0006 ([amd64](https://go.microsoft.com/fwlink/?linkid=844652) | [arm64](https://go.microsoft.com/fwlink/?linkid=2359340)) | 26.213.1101.0009 ([amd64](https://go.microsoft.com/fwlink/?linkid=860984) | [arm64](https://go.microsoft.com/fwlink/?linkid=2359137)) |\r\n | Deferred | 26.189.0928.0011 ([amd64](https://oneclient.sfx.ms/Win/Installers/26.189.0928.0011/amd64/OneDriveSetup.exe) | [arm64](https://oneclient.sfx.ms/Win/Installers/26.189.0928.0011/arm64/OneDriveSetup.exe)) | 26.204.1019.0009 ([amd64](https://oneclient.sfx.ms/Win/Installers/26.204.1019.0009/amd64/OneDriveSetup.exe) | [arm64](https://oneclient.sfx.ms/Win/Installers/26.204.1019.0009/arm64/OneDriveSetup.exe)) *Target Date: Jan 18, 2027 (candidate, not yet rolling out)* |\r\n \r\n **What's New**\r\n@@ -69,6 +69,18 @@ The OneDrive sync app requires Windows 10 22H2 or Windows 11 to receive updates.\n \r\n ## Windows Production Ring\r\n \r\n+#### 26.213.1101.0009 (December 2, 2026)\r\n+\r\n+- We resolved product issues to improve the reliability and performance of the OneDrive sync app.\r\n+\r\n+#### 26.213.1101.0008 (November 21, 2026)\r\n+\r\n+- We resolved product issues to improve the reliability and performance of the OneDrive sync app.\r\n+\r\n+#### 26.213.1101.0007 (November 21, 2026)\r\n+\r\n+- We resolved product issues to improve the reliability and performance of the OneDrive sync app.\r\n+\r\n #### 26.212.1029.0006 (November 13, 2026)\r\n \r\n - We resolved product issues to improve the reliability and performance of the OneDrive sync app.\r\n@@ -537,7 +549,7 @@ The OneDrive sync app requires Windows 10 22H2 or Windows 11 to receive updates.\n \r\n | Ring | Released | Rolling Out |\r\n | --- | --- | --- |\r\n-| Production | 26.204.1019.0009 ([universal](https://go.microsoft.com/fwlink/?linkid=823060)) | 26.212.1029.0006 ([universal](https://go.microsoft.com/fwlink/?linkid=861011)) |\r\n+| Production | 26.213.1101.0006 ([universal](https://go.microsoft.com/fwlink/?linkid=823060)) | 26.213.1101.0009 ([universal](https://go.microsoft.com/fwlink/?linkid=861011)) |\r\n | Deferred | 26.189.0928.0011 ([universal](https://oneclient.sfx.ms/Mac/Installers/26.189.0928.0011/universal/OneDrive.pkg)) | 26.204.1019.0009 ([universal](https://oneclient.sfx.ms/Mac/Installers/26.204.1019.0009/universal/OneDrive.pkg)) *Target Date: Jan 18, 2027 (candidate, not yet rolling out)* |\r\n \r\n **Download:**[Standalone](https://go.microsoft.com/fwlink/?linkid=823060) | [Mac App Store](https://go.microsoft.com/fwlink/p/?LinkId=248255)\r\n@@ -550,6 +562,22 @@ The OneDrive sync app requires Windows 10 22H2 or Windows 11 to receive updates.\n \r\n ## macOS Production Ring\r\n \r\n+#### 26.213.1101.0009 (December 2, 2026)\r\n+\r\n+- We resolved product issues to improve the reliability and performance of the OneDrive sync app.\r\n+\r\n+#### 26.213.1101.0008 (November 21, 2026)\r\n+\r\n+- We resolved product issues to improve the reliability and performance of the OneDrive sync app.\r\n+\r\n+#### 26.213.1101.0007 (November 20, 2026)\r\n+\r\n+- We resolved product issues to improve the reliability and performance of the OneDrive sync app.\r\n+\r\n+#### 26.213.1101.0006 (November 20, 2026)\r\n+\r\n+- We resolved product issues to improve the reliability and performance of the OneDrive sync app.\r\n+\r\n #### 26.212.1029.0006 (November 13, 2026)\r\n \r\n - We resolved product issues to improve the reliability and performance of the OneDrive sync app.\r\n",
+      "baseCommitSha": "977badf406d6884f183cdd2835dd1179aa33c16e",
+      "commitSha": "402873bc7e29e7ec10869ced8ca94785ceb2ef89",
+      "commitMessage": "Mirror Learn: 1 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-05 13:46:18 +0000",
+      "githubUrl": "https://github.com/merill/sharepoint-docs-mirror/blob/main/SharePoint/SharePointOnline/sync-release-notes.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/sharepoint/sync-release-notes",
+      "eventId": "sharepoint-docs:402873bc7e29e7ec10869ced8ca94785ceb2ef89:modified:SharePoint/SharePointOnline/sync-release-notes.md",
+      "firstSeenAt": "2026-12-05T21:57:42.020Z",
+      "englishSummary": {
+        "category": "Doc update",
+        "headline": "OneDrive sync release notes updated with new production builds",
+        "summary": "The documentation now lists production builds through 26.213.1101.0009 for amd64, arm64, and universal clients, with entries describing reliability and performance issue fixes from November and December 2026.",
+        "adminImpact": "Administrators can use the updated version information to track OneDrive sync app deployments and fixes. No action is stated as required.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    }
+  ],
   "deletedFiles": [],
   "messageCenterItems": [
     {
@@ -45,14 +72,31 @@
     }
   ],
   "summary": {
-    "totalCommits": 0,
-    "totalFiles": 0,
-    "authors": []
+    "totalCommits": 1,
+    "totalFiles": 1,
+    "authors": [
+      "github-actions[bot]"
+    ]
   },
   "englishSummary": {
-    "overview": "No substantive SharePoint Online and OneDrive documentation changes were detected for this report.",
-    "groups": [],
-    "highlights": [],
+    "overview": "Today's report includes 0 new, 1 updated, and 0 removed SharePoint Online and OneDrive documentation files across 1 documentation area.",
+    "groups": [
+      {
+        "category": "Doc update",
+        "title": "SharePoint Online",
+        "summary": "The documentation now lists production builds through 26.213.1101.0009 for amd64, arm64, and universal clients, with entries describing reliability and performance issue fixes from November and December 2026.",
+        "sourceFiles": [
+          "SharePoint/SharePointOnline/sync-release-notes.md"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "category": "Doc update",
+        "headline": "SharePoint Online",
+        "detail": "The documentation now lists production builds through 26.213.1101.0009 for amd64, arm64, and universal clients, with entries describing reliability and performance issue fixes from November and December 2026."
+      }
+    ],
     "generatedBy": "fallback"
   }
 }
