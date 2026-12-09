@@ -1,0 +1,99 @@
+{
+  "newFiles": [],
+  "modifiedFiles": [],
+  "deletedFiles": [],
+  "messageCenterItems": [
+    {
+      "id": "MC1584665",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-08",
+      "title": "Microsoft 365 Archive: Archive Teams shared and private channel sites with automatic channel archival",
+      "summary": "Microsoft 365 Archive now supports archiving Teams shared and private channel SharePoint sites with PowerShell and automatic channel archival. Rollout starts late 2026. Admins with proper roles can archive/reactivate sites and channels, reducing storage costs while keeping content discoverable and protected. Users see archive messages when accessing archived content.",
+      "product": {
+        "slug": "sharepoint",
+        "name": "SharePoint Online",
+        "short": "SharePoint",
+        "learn": "https://learn.microsoft.com/en-us/sharepoint/introduction",
+        "icon": "sharepoint.svg"
+      },
+      "topic": {
+        "slug": "general",
+        "name": "General",
+        "icon": "/assets/topics/general.svg"
+      },
+      "changeType": "Message",
+      "url": "/message-center/MC1584665/",
+      "originalUrl": "https://mc.merill.net/message/MC1584665",
+      "body": "<p><b><b>What and why</b></b></p><p>We are extending Microsoft 365 Archive support to Microsoft Teams shared and private channel SharePoint sites. This update helps organizations reduce active storage costs and meet compliance requirements for inactive channel content while keeping it discoverable and protected from unauthorized access.</p><p>With this update:</p><ul><li><b>PowerShell support:</b> SharePoint admins can archive and reactivate shared and private channel sites using the <code>Set-SPOSiteArchiveState</code> cmdlet.</li><li><b>Automatic channel archival:</b> When a Global admin, or an admin with both the Teams admin and SharePoint admin roles, archives or reactivates a channel SharePoint site, Teams automatically archives or reactivates the connected channel.</li></ul><p><b><b>Rollout schedule</b></b></p><ul><li><b>Public Preview (Worldwide):</b> Rollout began in late November 2026 and is expected to complete by mid-December 2026.</li><li><b>General Availability (Worldwide):</b> Rollout will begin in late January 2027 and is expected to complete by mid-February 2027.</li></ul><p><b><b>Impact on your organization</b></b></p><p><i>Who is affected</i></p><ul><li>Organizations using Microsoft 365 Archive to manage Microsoft Teams shared and private channel SharePoint sites.</li><li>SharePoint admins who manage site archival and reactivation.</li><li>Global admins and admins with both the Teams admin and SharePoint admin roles who manage channel archival.</li><li>Users who access archived channel sites or their associated channels in Teams.</li></ul><p><i>Platforms and services</i></p><ul><li>Microsoft 365 Archive</li><li>Microsoft Teams</li><li>SharePoint Online</li><li>SharePoint Online Management Shell (PowerShell)</li></ul><p><i>What will happen</i></p><p><b>Archive and reactivate channel sites using PowerShell</b></p><ul><li>SharePoint admins can archive shared and private channel sites using the <code>Set-SPOSiteArchiveState -Identity &lt;Channel's SharePoint site URL&gt; -ArchiveState Archived</code> command.</li><li>To reactivate a channel site, use <code>Set-SPOSiteArchiveState -Identity &lt;Channel's SharePoint site URL&gt; -ArchiveState Active</code>.</li><li>Teams and their associated channel sites are archived individually.</li><li>To archive a team and its channels, archive the channel sites first, followed by the team site.</li><li>To reactivate a team and its channels, reactivate the team site first, followed by the channel sites.</li><li>You can archive a team site that has shared or private channels using PowerShell, but not through the SharePoint admin center.</li><li>Users cannot open archived sites until an admin reactivates them. Reactivation is immediate within seven days of archival. After seven days, reactivation can take up to 24 hours.</li></ul><p><b>Automatic channel archival in Teams</b></p><ul><li>When an administrator with the required roles archives or reactivates a shared or private channel SharePoint site, Teams automatically archives or reactivates the connected channel.</li><li>If an admin with only the SharePoint admin role archives a channel site, Teams does not automatically archive the connected channel.</li><li>When an admin with the required roles reactivates an archived channel site, Teams automatically reactivates the connected channel.</li></ul><p><b>User experience</b></p><ul><li>When users open an archived channel site in a browser or access the channel's Shared tab in Teams, they will see a message indicating that the content is archived.</li></ul><p><b>Billing</b></p><ul><li>Archived storage is billed at Microsoft 365 Archive pay-as-you-go rates.</li><li>Archive storage charges apply only when tenant storage exceeds the licensed storage quota.</li></ul><p><b><b>Action required and recommendations</b></b></p><p>We recommend that you:</p><ul><li>Ensure Microsoft 365 Archive is configured for your tenant with a pay-as-you-go billing subscription.</li><li>Review which administrators have the Global admin role or both the Teams admin and SharePoint admin roles. When these administrators archive channel sites in SharePoint, Teams will automatically archive the connected channels.</li><li>Update your internal documentation to reflect the new archival and reactivation capabilities.</li><li>Inform your helpdesk about the changes to channel archival, reactivation, and the user experience.</li></ul><p><b><b>Learn more</b></b></p><p>We will update this post with new documentation.</p><p><b><b>Compliance considerations</b></b></p><p>No compliance considerations identified. Review as appropriate for your organization.</p>",
+      "category": "stayInformed",
+      "services": [
+        "Microsoft 365 suite",
+        "SharePoint Online"
+      ],
+      "tags": [
+        "Feature update",
+        "User impact",
+        "Admin impact"
+      ],
+      "startDate": "2026-12-08T23:29:07Z",
+      "endDate": "2027-03-19T07:00:00Z",
+      "lastModifiedDateTime": "2026-12-08T23:29:10.187Z",
+      "version": "2026-12-08T23:29:10.187Z",
+      "eventId": "message-center:MC1584665:2026-12-08T23:29:10.187Z",
+      "firstSeenAt": "2026-12-09T15:08:00.348Z"
+    },
+    {
+      "id": "MC1506734",
+      "source": "mc",
+      "sourceLabel": "Message Center",
+      "date": "2026-12-08",
+      "title": "Microsoft Teams: Video sharing from OneDrive in Teams events",
+      "summary": "Microsoft Teams will enable organizers and producers to share videos directly from OneDrive during large-scale Teams events using \"Manage what attendees see,\" improving video quality and simplifying production. Rollout starts mid-November 2026, with no action required but recommendations to inform users and update event guidance.",
+      "product": {
+        "slug": "sharepoint",
+        "name": "SharePoint Online",
+        "short": "SharePoint",
+        "learn": "https://learn.microsoft.com/en-us/sharepoint/introduction",
+        "icon": "sharepoint.svg"
+      },
+      "topic": {
+        "slug": "governance",
+        "name": "Permissions and governance",
+        "icon": "/assets/topics/governance.svg"
+      },
+      "changeType": "Major update",
+      "url": "/message-center/MC1506734/",
+      "originalUrl": "https://mc.merill.net/message/MC1506734",
+      "body": "<p>Updated December 8, 2026: We have updated the timeline and content. If you are a tenant in a GCCH or DoD environment, you can safely ignore this message as you are not impacted. Thank you for your patience.&nbsp;</p><p><b><b>What and why</b></b></p><p>Microsoft Teams will soon support sharing video directly from OneDrive during Teams events that are optimized for scale (previously called town halls). Organizers and producers using <i>Manage what attendees see</i> can load videos from OneDrive and present them on stage without screen sharing a local media player or embedding videos in PowerPoint. This improvement provides smoother, higher-quality video playback for attendees and simplifies event production through built-in video playback controls.</p><p><b><b>Rollout schedule</b></b></p><ul><li><b>Targeted Release (Worldwide):</b> Rollout will begin in mid-November 2026 (previously early November) and end in early December 2026.</li><li><b>General Availability (Worldwide, GCC):</b> Rollout will begin in early December 2026 and is expected to complete by end December 2026 (previously early December).</li></ul><p><b><b>Impact on your organization</b></b></p><p><i>Who is affected</i></p><ul><li>Teams event organizers and producers using events configured with <i>Manage what attendees see</i>.</li></ul><p><i>Platforms and services</i></p><ul><li>Microsoft Teams</li><li>OneDrive</li><li>Teams events</li></ul><p><i>What will happen</i></p><ul><li>Organizers and producers will be able to select and share videos stored in OneDrive directly within Teams events configured with <i>Manage what attendees see and</i> will have access to built-in controls to start and pause video playback during events.</li><li>Videos can be presented on stage without screen sharing a local media player or embedding videos into a PowerPoint presentation.</li><li>Attendees will experience smoother and higher-quality video playback.</li></ul><p><b><b>Action required and recommendations</b></b></p><p>No action is required. We recommend that you:</p><ul><li>Inform Teams event organizers and producers that they can share videos directly from OneDrive in Teams events configured with <i>Manage what attendees see</i>.</li><li>Ensure that organizers and producers store videos in OneDrive with the appropriate permissions before using them in events.</li><li>Review and update internal event production guidance that recommends screen sharing locally played videos or embedding videos in PowerPoint.</li></ul><p><b><b>Learn more</b></b></p><p>We will update this post with new documentation.</p><p><b><b>Compliance considerations</b></b></p><p>No compliance considerations identified. Review as appropriate for your organization.</p>",
+      "category": "planForChange",
+      "services": [
+        "Microsoft Teams"
+      ],
+      "tags": [
+        "Updated message",
+        "New feature",
+        "Feature update",
+        "User impact",
+        "Admin impact"
+      ],
+      "startDate": "2026-10-13T22:14:57Z",
+      "endDate": "2027-02-01T08:00:00Z",
+      "lastModifiedDateTime": "2026-12-08T18:07:06.963Z",
+      "version": "2026-12-08T18:07:06.963Z",
+      "eventId": "message-center:MC1506734:2026-12-08T18:07:06.963Z",
+      "firstSeenAt": "2026-12-09T15:08:00.348Z"
+    }
+  ],
+  "summary": {
+    "totalCommits": 0,
+    "totalFiles": 0,
+    "authors": []
+  },
+  "englishSummary": {
+    "overview": "No substantive SharePoint Online and OneDrive documentation changes were detected for this report.",
+    "groups": [],
+    "highlights": [],
+    "generatedBy": "fallback"
+  }
+}
