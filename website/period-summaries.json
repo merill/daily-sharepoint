@@ -567,6 +567,34 @@
         "outputTokens": 837,
         "costUsd": 0.001236
       }
+    },
+    "2026-12-09": {
+      "headline": "Purview version trimming arrives as SharePoint .agent files face March 2027 cutoff",
+      "overview": "Two consequential SharePoint and OneDrive notices set a 2027 compliance-storage rollout and an agent migration deadline. Microsoft Purview will support version trimming for retained data, while agents using the .agent file format will stop working after March 2027.",
+      "adminImpact": "Administrators should review the version trimming guidance ahead of the January 2027 public preview and March 2027 general availability milestone. Teams responsible for SharePoint and OneDrive agents should identify .agent-format agents and plan to move them to Copilot Agent Builder, upgrade them, or convert them to skills before the March 2027 cutoff.",
+      "keyChanges": [
+        {
+          "title": "Purview will trim versions in retained SharePoint and OneDrive data",
+          "detail": "Microsoft Purview Data Lifecycle Management is scheduled to support version trimming for retained data, helping reduce storage bloat while maintaining compliance. Public preview starts in January 2027, with general availability planned by March 2027.",
+          "product": "Microsoft Purview Data Lifecycle Management for SharePoint and OneDrive",
+          "sourceId": "MC1574655"
+        },
+        {
+          "title": "SharePoint and OneDrive .agent-format agents will stop working after March 2027",
+          "detail": "Agents using the .agent file format will require migration: users can move them to Microsoft Copilot Agent Builder, upgrade them, or convert them to skills. New agent creation and management will integrate with the Copilot ecosystem, Plugin store, and Agent 365 governance tools.",
+          "product": "SharePoint and OneDrive agents",
+          "sourceId": "MC1511052"
+        }
+      ],
+      "generatedBy": "openai",
+      "model": "gpt-5.6-luna",
+      "reasoningEffort": "xhigh",
+      "generatedAt": "2026-12-10T08:55:32.728Z",
+      "usage": {
+        "inputTokens": 1156,
+        "outputTokens": 855,
+        "costUsd": 0.001257
+      }
     }
   },
   "weeks": {
@@ -789,31 +817,43 @@
       }
     },
     "2026-12-07": {
-      "headline": "Microsoft 365 Archive adds Teams channel-site archiving with automatic channel archival",
-      "overview": "Microsoft 365 Archive now supports archiving SharePoint sites associated with Teams shared and private channels, while OneDrive video sharing is being added to large-scale Teams events. The period’s updates are capability rollouts rather than documentation changes, with the archive feature starting in late 2026 and video sharing rollout starting in mid-November 2026.",
-      "adminImpact": "For Teams event production, Microsoft says no action is required, but administrators should inform users and update event guidance around sharing OneDrive videos through “Manage what attendees see.” Administrators with the proper roles can use PowerShell and automatic channel archival to archive or reactivate Teams channel sites and channels; users will see archive messages when accessing archived content.",
+      "headline": "SharePoint and OneDrive .agent files stop working after March 2027",
+      "overview": "The most consequential change is the retirement of SharePoint and OneDrive agents that use the .agent file format after March 2027. Microsoft also announced Purview version trimming for retained data, broader Microsoft 365 Archive coverage for Teams channel sites, and OneDrive video sharing in large-scale Teams events.",
+      "adminImpact": "Administrators should inventory .agent-based agents and plan migration to Copilot Agent Builder, agent upgrades, or skills before the March 2027 cutoff. For Purview, review the version trimming guide ahead of the January 2027 public preview. Archive administrators with the required roles can use PowerShell to archive or reactivate Teams shared and private channel sites. The Teams event video-sharing rollout requires no action, although Microsoft recommends informing users and updating event guidance.",
       "keyChanges": [
         {
-          "title": "Teams channel SharePoint sites gain Microsoft 365 Archive support",
-          "detail": "Microsoft 365 Archive now supports archiving Teams shared and private channel SharePoint sites through PowerShell and automatic channel archival. Authorized administrators can archive or reactivate sites and channels, while archived content remains discoverable and protected and users see archive messages when accessing it. Rollout starts in late 2026.",
-          "product": "SharePoint — Microsoft 365 Archive; Teams shared and private channel sites",
+          "title": "SharePoint and OneDrive agents require a new implementation path",
+          "detail": "Agents using the .agent file format will stop working after March 2027. Users must transition to Microsoft Copilot Agent Builder, upgrade their agents, or convert them to skills. New agent creation and management will integrate with the Copilot ecosystem, Plugin store, and Agent 365 governance tools.",
+          "product": "SharePoint and OneDrive agents",
+          "sourceId": "MC1511052"
+        },
+        {
+          "title": "Purview adds version trimming for retained SharePoint and OneDrive data",
+          "detail": "Microsoft Purview Data Lifecycle Management will support version trimming for retained data, allowing administrators to reduce storage bloat while maintaining compliance. Public preview starts in January 2027, with general availability planned by March 2027.",
+          "product": "Microsoft Purview Data Lifecycle Management",
+          "sourceId": "MC1574655"
+        },
+        {
+          "title": "Microsoft 365 Archive expands to Teams shared and private channel sites",
+          "detail": "Microsoft 365 Archive supports archiving the SharePoint sites behind Teams shared and private channels through PowerShell, together with automatic channel archival. The rollout starts in late 2026; users will see archive messages when accessing archived content, while properly authorized administrators can archive or reactivate sites and channels.",
+          "product": "Microsoft 365 Archive",
           "sourceId": "MC1584665"
         },
         {
-          "title": "OneDrive videos can be shared directly during large-scale Teams events",
-          "detail": "Teams event organizers and producers will be able to share videos directly from OneDrive using “Manage what attendees see,” with the stated benefits of improved video quality and simpler production. Microsoft says no action is required, while recommending that administrators inform users and update event guidance.",
-          "product": "OneDrive and Microsoft Teams events",
+          "title": "OneDrive videos can be shared directly in large-scale Teams events",
+          "detail": "Organizers and producers can share videos directly from OneDrive during large-scale Teams events through “Manage what attendees see.” The rollout starts in mid-November 2026, and Microsoft says no action is required, while recommending user communications and updated event guidance.",
+          "product": "Microsoft Teams events and OneDrive",
           "sourceId": "MC1506734"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-09T15:08:00.566Z",
+      "generatedAt": "2026-12-10T08:55:32.728Z",
       "usage": {
-        "inputTokens": 972,
-        "outputTokens": 1241,
-        "costUsd": 0.001684
+        "inputTokens": 1221,
+        "outputTokens": 1573,
+        "costUsd": 0.002132
       }
     }
   },
@@ -865,54 +905,54 @@
       }
     },
     "2026-12": {
-      "headline": "Purview hard-delete workflow and denied-action reports reshape SharePoint governance",
-      "overview": "December’s most consequential SharePoint and OneDrive changes center on controlled deletion, security visibility, and site-level governance. Purview’s priority cleanup workflow enables approved hard deletion despite retention policies, while SharePoint Advanced Management broadens denied-action reporting. Brand Center templates, per-site sharing defaults, and Microsoft 365 Archive extend centralized control across publishing, access, and Teams channel sites. Additional updates expand eDiscovery to user-owned SharePoint Embedded containers and document a post-March 2027 cutoff for .agent files.",
-      "adminImpact": "Route priority cleanup through the required eDiscovery approval process and account for its ability to override retention policies. Use the daily, 28-day denied-action reports through the SharePoint admin center or PowerShell. Deploy organization templates by activating the SharePoint Brand Center and reviewing permissions. Set sharing defaults at the site level because no tenant-wide setting is provided. Archive Teams channel sites through PowerShell or automatic channel archival using the required administrative roles.",
+      "headline": "SharePoint’s March 2027 agent cutoff arrives alongside Purview hard-delete controls",
+      "overview": "December’s most consequential change is the retirement of SharePoint and OneDrive agents using the .agent file format after March 2027, requiring migration before the cutoff. Microsoft Purview is also adding a priority cleanup workflow that can hard-delete selected content despite retention policies, subject to required eDiscovery approval. SharePoint is expanding access-denied reporting and introducing centrally managed page templates, while version trimming for retained data is scheduled for public preview in January 2027.",
+      "adminImpact": "Inventory .agent-based agents and plan migration to Copilot Agent Builder, upgraded agents, or skills before March 2027. Establish the required eDiscovery approval path for priority hard deletes. As access-denied reporting rolls out, use the SharePoint admin center or PowerShell to investigate denied actions across policies; reports update daily and cover 28 days. Activate SharePoint Brand Center and review permissions before adopting organization-wide templates. Review the version-trimming guidance ahead of the January 2027 public preview.",
       "keyChanges": [
         {
-          "title": "Purview adds priority cleanup for approved hard deletion",
-          "detail": "Microsoft Purview Data Lifecycle Management can hard-delete specific OneDrive and SharePoint content through a priority cleanup workflow, overriding retention policies when the required eDiscovery approval is obtained. Rollout runs from mid-August 2026 through February 2027.",
+          "title": "SharePoint and OneDrive .agent files will stop working after March 2027",
+          "detail": "This is a retirement of the .agent format: affected agents must be moved to Copilot Agent Builder, upgraded, or converted to skills. New agent creation and management will integrate with the Copilot ecosystem, Plugin store, and Agent 365 governance tools.",
+          "product": "Agents and Copilot",
+          "sourceId": "MC1511052"
+        },
+        {
+          "title": "Purview priority cleanup enables approved hard deletion across SharePoint and OneDrive",
+          "detail": "The priority cleanup workflow lets administrators hard-delete specific OneDrive and SharePoint content, overriding retention policies only with required eDiscovery approval. Rollout runs from mid-August 2026 through February 2027.",
           "product": "Microsoft Purview Data Lifecycle Management",
           "sourceId": "MC1261587"
         },
         {
-          "title": "SharePoint expands denied-action reporting across security policies",
-          "detail": "SharePoint Advanced Management now reports denied actions, affected sites, users, and policies beyond Restricted Access Control. Reports cover multiple policies, update daily, retain 28 days of data, and are available in the SharePoint admin center or through PowerShell during the December 2026–February 2027 rollout.",
+          "title": "SharePoint expands access-denied reporting beyond Restricted Access Control",
+          "detail": "SharePoint Advanced Management reports now identify denied actions, affected sites, users, and policies across multiple security policies. Reports are available through the SharePoint admin center or PowerShell, update daily, cover 28 days, and roll out from December 2026 through February 2027.",
           "product": "SharePoint Advanced Management",
           "sourceId": "MC1577145"
         },
         {
-          "title": "Brand Center brings organization-wide page templates to SharePoint",
-          "detail": "Brand Center site administrators can centrally create, publish, and manage reusable page templates. Published templates appear in the Templates gallery under “From your organization”; worldwide availability is scheduled for January–February 2027, with Brand Center activation and permission review required for setup.",
+          "title": "Organization-wide page templates centralize reusable publishing in Brand Center",
+          "detail": "The new capability is managed through the Brand Center site, with published templates appearing in the Template Gallery for authors to customize. Worldwide availability is planned for January through February 2027; setup requires Brand Center activation and permission review.",
           "product": "SharePoint Brand Center",
           "sourceId": "MC1577162"
         },
         {
-          "title": "Microsoft 365 Archive adds Teams channel-site archiving",
-          "detail": "Microsoft 365 Archive supports archiving the SharePoint sites behind Teams shared and private channels through PowerShell, alongside automatic channel archival. Administrators with the appropriate roles can archive or reactivate sites and channels, and users see archive messages when accessing archived content.",
-          "product": "Microsoft 365 Archive and Teams channel SharePoint sites",
-          "sourceId": "MC1584665"
-        },
-        {
-          "title": "Third-generation sharing uses one hero link per file or folder",
-          "detail": "The new SharePoint and OneDrive sharing experience uses a single “hero link” for each file or folder and lets administrators set default link audiences per site. The global rollout runs from October through December 2026; Microsoft provides no tenant-wide default-audience setting.",
-          "product": "SharePoint and OneDrive sharing",
-          "sourceId": "MC1454378"
+          "title": "Purview version trimming targets retained-data storage bloat",
+          "detail": "Microsoft Purview will support version trimming for retained OneDrive and SharePoint data, allowing storage reduction while maintaining compliance. Public preview is scheduled for January 2027, with general availability by March 2027.",
+          "product": "Microsoft Purview Data Lifecycle Management",
+          "sourceId": "MC1574655"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-09T15:08:00.566Z",
+      "generatedAt": "2026-12-10T08:55:32.728Z",
       "usage": {
-        "inputTokens": 3250,
-        "outputTokens": 3902,
-        "costUsd": 0.005332
+        "inputTokens": 3389,
+        "outputTokens": 3225,
+        "costUsd": 0.004548
       }
     }
   },
   "version": 3,
-  "generatedAt": "2026-12-09T15:08:00.566Z",
+  "generatedAt": "2026-12-10T08:55:32.728Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
@@ -1037,18 +1077,24 @@
       "outputTokens": 5980,
       "requests": 3,
       "costUsd": 0.008252
+    },
+    "2026-12-10": {
+      "inputTokens": 5766,
+      "outputTokens": 5653,
+      "requests": 3,
+      "costUsd": 0.007937
     }
   },
   "lastRun": {
-    "inputTokens": 5382,
-    "outputTokens": 5980,
+    "inputTokens": 5766,
+    "outputTokens": 5653,
     "requests": 3,
-    "costUsd": 0.008252
+    "costUsd": 0.007937
   },
   "totalUsage": {
-    "inputTokens": 189046,
-    "outputTokens": 289213,
-    "requests": 78,
-    "costUsd": 0.384864
+    "inputTokens": 194812,
+    "outputTokens": 294866,
+    "requests": 81,
+    "costUsd": 0.392801
   }
 }
