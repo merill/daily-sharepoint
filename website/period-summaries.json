@@ -595,6 +595,28 @@
         "outputTokens": 855,
         "costUsd": 0.001257
       }
+    },
+    "2026-12-12": {
+      "headline": "SharePoint Site Builder with Copilot moves from preview toward general availability",
+      "overview": "SharePoint is rolling out Site Builder with Copilot, allowing users to describe their site needs, review AI-generated plans, and confirm site creation. The public preview began in mid-October 2026, with general availability scheduled to complete in late December 2026.",
+      "adminImpact": "No administrator action is required. Existing site creation settings apply to sites created through Site Builder.",
+      "keyChanges": [
+        {
+          "title": "Copilot-assisted site creation",
+          "detail": "Users can create SharePoint sites by describing their requirements and confirming a Copilot-generated plan. The rollout is progressing from public preview to general availability between mid-October and late December 2026.",
+          "product": "SharePoint",
+          "sourceId": "MC1588807"
+        }
+      ],
+      "generatedBy": "openai",
+      "model": "gpt-5.6-luna",
+      "reasoningEffort": "xhigh",
+      "generatedAt": "2026-12-12T17:03:54.985Z",
+      "usage": {
+        "inputTokens": 1034,
+        "outputTokens": 566,
+        "costUsd": 0.000886
+      }
     }
   },
   "weeks": {
@@ -818,30 +840,36 @@
     },
     "2026-12-07": {
       "headline": "SharePoint and OneDrive .agent files stop working after March 2027",
-      "overview": "The most consequential change is the retirement of SharePoint and OneDrive agents that use the .agent file format after March 2027. Microsoft also announced Purview version trimming for retained data, broader Microsoft 365 Archive coverage for Teams channel sites, and OneDrive video sharing in large-scale Teams events.",
-      "adminImpact": "Administrators should inventory .agent-based agents and plan migration to Copilot Agent Builder, agent upgrades, or skills before the March 2027 cutoff. For Purview, review the version trimming guide ahead of the January 2027 public preview. Archive administrators with the required roles can use PowerShell to archive or reactivate Teams shared and private channel sites. The Teams event video-sharing rollout requires no action, although Microsoft recommends informing users and updating event guidance.",
+      "overview": "The most consequential change is a migration deadline: SharePoint and OneDrive agents using the .agent format will stop working after March 2027. The week also brings SharePoint Site Builder with Copilot toward general availability, upcoming Purview version trimming for retained data, expanded Microsoft 365 Archive support for Teams channel sites, and OneDrive video sharing in large-scale Teams events.",
+      "adminImpact": "Inventory .agent-based agents and plan a transition to Copilot Agent Builder, an upgraded agent, or a skill before the March 2027 cutoff. No admin action is required for Site Builder or OneDrive video sharing, while admins with the appropriate roles can use PowerShell to archive or reactivate supported channel sites. Review the version-trimming guidance ahead of its January 2027 public preview.",
       "keyChanges": [
         {
-          "title": "SharePoint and OneDrive agents require a new implementation path",
-          "detail": "Agents using the .agent file format will stop working after March 2027. Users must transition to Microsoft Copilot Agent Builder, upgrade their agents, or convert them to skills. New agent creation and management will integrate with the Copilot ecosystem, Plugin store, and Agent 365 governance tools.",
+          "title": "SharePoint and OneDrive agents require migration from the .agent format",
+          "detail": "Agents using the .agent file format will stop working after March 2027. Users must transition to Microsoft Copilot Agent Builder, upgrade their agents, or convert them to skills; new agent management will integrate with the Copilot ecosystem, Plugin store, and Agent 365 governance tools.",
           "product": "SharePoint and OneDrive agents",
           "sourceId": "MC1511052"
         },
         {
+          "title": "Site Builder with Copilot moves from preview toward general availability",
+          "detail": "Users can create SharePoint sites by describing their needs and confirming AI-generated plans. The public preview began rolling out in mid-October 2026, with general availability expected to complete in late December 2026; existing site creation settings continue to apply.",
+          "product": "SharePoint Site Builder with Copilot",
+          "sourceId": "MC1588807"
+        },
+        {
           "title": "Purview adds version trimming for retained SharePoint and OneDrive data",
-          "detail": "Microsoft Purview Data Lifecycle Management will support version trimming for retained data, allowing administrators to reduce storage bloat while maintaining compliance. Public preview starts in January 2027, with general availability planned by March 2027.",
+          "detail": "Microsoft Purview will support trimming versions of retained data to reduce storage bloat while maintaining compliance. Public preview is scheduled for January 2027, with general availability by March 2027.",
           "product": "Microsoft Purview Data Lifecycle Management",
           "sourceId": "MC1574655"
         },
         {
           "title": "Microsoft 365 Archive expands to Teams shared and private channel sites",
-          "detail": "Microsoft 365 Archive supports archiving the SharePoint sites behind Teams shared and private channels through PowerShell, together with automatic channel archival. The rollout starts in late 2026; users will see archive messages when accessing archived content, while properly authorized administrators can archive or reactivate sites and channels.",
+          "detail": "Microsoft 365 Archive supports archiving the SharePoint sites behind Teams shared and private channels through PowerShell, alongside automatic channel archival. Admins with the appropriate roles can archive or reactivate sites and channels, while users see archive messages when accessing archived content.",
           "product": "Microsoft 365 Archive",
           "sourceId": "MC1584665"
         },
         {
-          "title": "OneDrive videos can be shared directly in large-scale Teams events",
-          "detail": "Organizers and producers can share videos directly from OneDrive during large-scale Teams events through “Manage what attendees see.” The rollout starts in mid-November 2026, and Microsoft says no action is required, while recommending user communications and updated event guidance.",
+          "title": "Teams events can share OneDrive videos directly with attendees",
+          "detail": "Organizers and producers can share videos directly from OneDrive during large-scale Teams events by using “Manage what attendees see.” The capability is intended to improve video quality and simplify production; Microsoft recommends informing users and updating event guidance.",
           "product": "Microsoft Teams events and OneDrive",
           "sourceId": "MC1506734"
         }
@@ -849,11 +877,11 @@
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-10T08:55:32.728Z",
+      "generatedAt": "2026-12-12T17:03:54.985Z",
       "usage": {
-        "inputTokens": 1221,
-        "outputTokens": 1573,
-        "costUsd": 0.002132
+        "inputTokens": 1345,
+        "outputTokens": 1639,
+        "costUsd": 0.002236
       }
     }
   },
@@ -905,54 +933,54 @@
       }
     },
     "2026-12": {
-      "headline": "SharePoint’s March 2027 agent cutoff arrives alongside Purview hard-delete controls",
-      "overview": "December’s most consequential change is the retirement of SharePoint and OneDrive agents using the .agent file format after March 2027, requiring migration before the cutoff. Microsoft Purview is also adding a priority cleanup workflow that can hard-delete selected content despite retention policies, subject to required eDiscovery approval. SharePoint is expanding access-denied reporting and introducing centrally managed page templates, while version trimming for retained data is scheduled for public preview in January 2027.",
-      "adminImpact": "Inventory .agent-based agents and plan migration to Copilot Agent Builder, upgraded agents, or skills before March 2027. Establish the required eDiscovery approval path for priority hard deletes. As access-denied reporting rolls out, use the SharePoint admin center or PowerShell to investigate denied actions across policies; reports update daily and cover 28 days. Activate SharePoint Brand Center and review permissions before adopting organization-wide templates. Review the version-trimming guidance ahead of the January 2027 public preview.",
+      "headline": "SharePoint and OneDrive .agent-based agents stop working after March 2027",
+      "overview": "December’s most consequential change is a migration deadline: SharePoint and OneDrive agents that use the .agent file format stop working after March 2027. The period also highlights Purview’s priority-cleanup workflow for hard deletion, broader SharePoint denied-action reporting, centralized page templates through the Brand Center, and Site Builder with Copilot moving from preview to general availability.",
+      "adminImpact": "Inventory .agent-based agents and plan a move to Copilot Agent Builder, an upgraded agent, or a skill before the cutoff. For Purview cleanup, the workflow includes required eDiscovery approval; use the expanded daily reports to investigate denied actions, affected sites, users, and policies. To adopt organization-wide templates, activate the SharePoint Brand Center and review permissions. Site Builder uses existing site-creation settings and requires no new admin action.",
       "keyChanges": [
         {
-          "title": "SharePoint and OneDrive .agent files will stop working after March 2027",
-          "detail": "This is a retirement of the .agent format: affected agents must be moved to Copilot Agent Builder, upgraded, or converted to skills. New agent creation and management will integrate with the Copilot ecosystem, Plugin store, and Agent 365 governance tools.",
-          "product": "Agents and Copilot",
+          "title": "SharePoint and OneDrive agents face a March 2027 .agent cutoff",
+          "detail": "Agents using the .agent file format will stop working after March 2027. The stated migration paths are Copilot Agent Builder, upgrading the agents, or converting them to skills; new agent creation and management will connect with the Copilot ecosystem, Plugin store, and Agent 365 governance tools.",
+          "product": "SharePoint and OneDrive",
           "sourceId": "MC1511052"
         },
         {
-          "title": "Purview priority cleanup enables approved hard deletion across SharePoint and OneDrive",
-          "detail": "The priority cleanup workflow lets administrators hard-delete specific OneDrive and SharePoint content, overriding retention policies only with required eDiscovery approval. Rollout runs from mid-August 2026 through February 2027.",
+          "title": "Purview priority cleanup can hard-delete retained SharePoint and OneDrive content",
+          "detail": "The workflow allows admins to hard-delete specific OneDrive and SharePoint content while overriding retention policies, subject to required eDiscovery approval. Rollout runs from mid-August 2026 through February 2027.",
           "product": "Microsoft Purview Data Lifecycle Management",
           "sourceId": "MC1261587"
         },
         {
-          "title": "SharePoint expands access-denied reporting beyond Restricted Access Control",
-          "detail": "SharePoint Advanced Management reports now identify denied actions, affected sites, users, and policies across multiple security policies. Reports are available through the SharePoint admin center or PowerShell, update daily, cover 28 days, and roll out from December 2026 through February 2027.",
-          "product": "SharePoint Advanced Management",
+          "title": "SharePoint expands access-denied reporting across security policies",
+          "detail": "Reporting extends beyond Restricted Access Control to multiple security policies. In the SharePoint admin center or PowerShell, admins can see denied actions, affected sites, users, and policies; reports update daily and span 28 days. Rollout runs from December 2026 through February 2027.",
+          "product": "SharePoint",
           "sourceId": "MC1577145"
         },
         {
-          "title": "Organization-wide page templates centralize reusable publishing in Brand Center",
-          "detail": "The new capability is managed through the Brand Center site, with published templates appearing in the Template Gallery for authors to customize. Worldwide availability is planned for January through February 2027; setup requires Brand Center activation and permission review.",
+          "title": "Organization-wide page templates centralize publishing through Brand Center",
+          "detail": "SharePoint will make centrally managed templates available worldwide from January through February 2027. Authors will see published templates in the Template Gallery, while setup requires Brand Center activation and permission review.",
           "product": "SharePoint Brand Center",
           "sourceId": "MC1577162"
         },
         {
-          "title": "Purview version trimming targets retained-data storage bloat",
-          "detail": "Microsoft Purview will support version trimming for retained OneDrive and SharePoint data, allowing storage reduction while maintaining compliance. Public preview is scheduled for January 2027, with general availability by March 2027.",
-          "product": "Microsoft Purview Data Lifecycle Management",
-          "sourceId": "MC1574655"
+          "title": "Site Builder with Copilot moves to SharePoint general availability",
+          "detail": "Users can describe their needs, review an AI-generated plan, and confirm site creation. Public preview began in mid-October 2026 and the rollout completes in late December 2026; existing site-creation settings continue to apply and no admin action is required.",
+          "product": "SharePoint Site Builder with Copilot",
+          "sourceId": "MC1588807"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-10T08:55:32.728Z",
+      "generatedAt": "2026-12-12T17:03:54.985Z",
       "usage": {
-        "inputTokens": 3389,
-        "outputTokens": 3225,
-        "costUsd": 0.004548
+        "inputTokens": 3516,
+        "outputTokens": 4569,
+        "costUsd": 0.006186
       }
     }
   },
   "version": 3,
-  "generatedAt": "2026-12-10T08:55:32.728Z",
+  "generatedAt": "2026-12-12T17:03:54.985Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
@@ -1083,18 +1111,24 @@
       "outputTokens": 5653,
       "requests": 3,
       "costUsd": 0.007937
+    },
+    "2026-12-12": {
+      "inputTokens": 5895,
+      "outputTokens": 6774,
+      "requests": 3,
+      "costUsd": 0.009308
     }
   },
   "lastRun": {
-    "inputTokens": 5766,
-    "outputTokens": 5653,
+    "inputTokens": 5895,
+    "outputTokens": 6774,
     "requests": 3,
-    "costUsd": 0.007937
+    "costUsd": 0.009308
   },
   "totalUsage": {
-    "inputTokens": 194812,
-    "outputTokens": 294866,
-    "requests": 81,
-    "costUsd": 0.392801
+    "inputTokens": 200707,
+    "outputTokens": 301640,
+    "requests": 84,
+    "costUsd": 0.402109
   }
 }
