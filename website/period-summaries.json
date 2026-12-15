@@ -617,6 +617,52 @@
         "outputTokens": 566,
         "costUsd": 0.000886
       }
+    },
+    "2026-12-15": {
+      "headline": "Preview access-denied report guidance specifies a 28-day window and daily generation limit",
+      "overview": "15 December was primarily a documentation-maintenance day: 359 of 360 recorded changes were updates, many involving metadata, headings, feedback links, or page structure. The meaningful content changes covered policy-blocked access reporting, SharePoint agent governance, nested security groups for restricted OneDrive access, classic admin-center transitions, and planned BCS retirement. No Message Center announcement or retirement deadline is supplied.",
+      "adminImpact": "Administrators can use the preview access-denied report in the SharePoint admin center or PowerShell if they have a SharePoint Advanced Management or Microsoft 365 Copilot license. The report covers 28 days and can be generated once every 24 hours. Teams managing agents should review Agent Registry visibility, access, distribution, retirement, and .agent-file permission guidance; administrators using restricted OneDrive access can include nested security groups. BCS users should track the planned retirement and Power Apps replacement direction. No immediate mandatory configuration change is stated.",
+      "keyChanges": [
+        {
+          "title": "Preview report maps blocked access to responsible policies",
+          "detail": "A new preview article describes a report that identifies SharePoint and OneDrive access denials, affected sites and users, and the responsible policies. Reports can run in the SharePoint admin center or PowerShell, cover 28 days, and be generated once every 24 hours. PowerShell also supports policy filtering and access to report history. A SharePoint Advanced Management or Microsoft 365 Copilot license is required.",
+          "product": "SharePoint",
+          "sourceId": "doc-2026-12-15-access-denied-report-for-sharepoint-policies-preview-sharepoint-in-microsoft-365-01"
+        },
+        {
+          "title": "Agent Registry guidance details visibility, distribution, and retirement controls",
+          "detail": "The access-management article now explains Agent Registry controls for agent visibility, access, distribution, and retirement, clarifies permissions for .agent files, and links to licensing and agent-upgrade guidance. Administrators managing SharePoint agents should review the governance guidance; no required setting change is stated.",
+          "product": "Agents and Copilot",
+          "sourceId": "doc-2026-12-15-manage-access-to-agents-in-sharepoint-sharepoint-in-microsoft-365-187"
+        },
+        {
+          "title": "Restricted OneDrive access guidance covers nested security groups",
+          "detail": "The updated guidance states that sharing a site and its content is allowed for nested security groups within restricted access control groups. Administrators managing access to a user's OneDrive content can therefore include nested security groups in that configuration.",
+          "product": "Advanced Management",
+          "sourceId": "doc-2026-12-15-restrict-access-to-a-user-s-onedrive-content-to-people-in-a-group-sharepoint-in-microsoft-365-226"
+        },
+        {
+          "title": "Classic admin-center transition guidance names read-only and retired pages",
+          "detail": "The updated preparation page lists examples of classic SharePoint admin center pages becoming read-only or retired and points administrators toward modern admin experiences. Review the list to identify procedures that may need to move.",
+          "product": "SharePoint",
+          "sourceId": "doc-2026-12-15-prepare-for-transitioning-classic-pages-in-sharepoint-admin-center-sharepoint-in-microsoft-365-322"
+        },
+        {
+          "title": "BCS retirement guidance identifies Power Apps as the replacement direction",
+          "detail": "The updated retirement article states that Microsoft plans to retire Business Connectivity Services in Microsoft 365 and is focusing on Microsoft Power Apps as its replacement technology. Administrators using BCS should track the planned change; no deadline or immediate configuration step is provided.",
+          "product": "SharePoint",
+          "sourceId": "doc-2026-12-15-business-connectivity-services-bcs-retirement-in-microsoft-365-sharepoint-in-microsoft-365-33"
+        }
+      ],
+      "generatedBy": "openai",
+      "model": "gpt-5.6-luna",
+      "reasoningEffort": "xhigh",
+      "generatedAt": "2026-12-15T02:45:21.080Z",
+      "usage": {
+        "inputTokens": 6483,
+        "outputTokens": 5191,
+        "costUsd": 0.007526
+      }
     }
   },
   "weeks": {
@@ -883,6 +929,52 @@
         "outputTokens": 1639,
         "costUsd": 0.002236
       }
+    },
+    "2026-12-14": {
+      "headline": "Access-denied report guidance defines SharePoint’s 28-day window and daily run limit",
+      "overview": "The week was primarily a documentation-maintenance cycle: 359 of 360 entries were updates, with one new item and no Message Center items. Most changes normalized metadata, titles, or page structure. The substantive exceptions covered policy-denial reporting, SharePoint agent governance, nested security groups in restricted OneDrive access, and planned retirement paths for BCS and Secure Store Service.",
+      "adminImpact": "Using the access-denied report requires a SharePoint Advanced Management or Microsoft 365 Copilot license; PowerShell adds policy filtering and report-history access. Agent administrators should review Agent Registry controls. OneDrive restriction administrators can include nested security groups. Administrators dependent on BCS or Secure Store Service should account for the documented replacement paths, although neither retirement page supplies a deadline or immediate mandatory change.",
+      "keyChanges": [
+        {
+          "title": "Access-denied report guidance defines its scope and cadence",
+          "detail": "The newly listed report guidance describes a report identifying SharePoint and OneDrive access denials, affected sites and users, and responsible policies. It covers 28 days, can run in the SharePoint admin center or PowerShell, and can be generated once every 24 hours. PowerShell supports policy filtering and report-history access, and use requires a SharePoint Advanced Management or Microsoft 365 Copilot license.",
+          "product": "SharePoint",
+          "sourceId": "doc-2026-12-15-access-denied-report-for-sharepoint-policies-preview-sharepoint-in-microsoft-365-01"
+        },
+        {
+          "title": "Agent Registry guidance spells out SharePoint agent governance controls",
+          "detail": "The updated access article explains Agent Registry controls for agent visibility, access, distribution, and retirement; clarifies permissions for .agent files; and links to licensing and agent-upgrade guidance. Administrators managing SharePoint agents should use the revised governance guidance.",
+          "product": "Agents and Copilot",
+          "sourceId": "doc-2026-12-15-manage-access-to-agents-in-sharepoint-sharepoint-in-microsoft-365-187"
+        },
+        {
+          "title": "Restricted OneDrive access guidance explicitly includes nested security groups",
+          "detail": "The updated guidance states that sharing a site and its content is allowed for nested security groups within restricted access control groups. Administrators can include nested security groups when managing access to users’ OneDrive content.",
+          "product": "Advanced Management",
+          "sourceId": "doc-2026-12-15-restrict-access-to-a-user-s-onedrive-content-to-people-in-a-group-sharepoint-in-microsoft-365-226"
+        },
+        {
+          "title": "BCS retirement guidance identifies Power Apps as the replacement",
+          "detail": "The updated Business Connectivity Services page says Microsoft plans to retire BCS in Microsoft 365 and is focusing on Microsoft Power Apps as the replacement technology. The page provides no retirement deadline or required configuration change.",
+          "product": "SharePoint",
+          "sourceId": "doc-2026-12-15-business-connectivity-services-bcs-retirement-in-microsoft-365-sharepoint-in-microsoft-365-33"
+        },
+        {
+          "title": "Secure Store Service retirement guidance points to Azure Key Vault",
+          "detail": "The updated Secure Store Service page documents Microsoft’s plan to retire SSS in Microsoft 365 and identifies Azure Key Vault as its replacement. It states no immediate action or deadline.",
+          "product": "SharePoint",
+          "sourceId": "doc-2026-12-15-secure-store-service-sss-retirement-in-microsoft-365-sharepoint-in-microsoft-365-284"
+        }
+      ],
+      "generatedBy": "openai",
+      "model": "gpt-5.6-luna",
+      "reasoningEffort": "xhigh",
+      "generatedAt": "2026-12-15T02:45:21.080Z",
+      "usage": {
+        "inputTokens": 11034,
+        "outputTokens": 6407,
+        "costUsd": 0.009895
+      }
     }
   },
   "months": {
@@ -933,71 +1025,59 @@
       }
     },
     "2026-12": {
-      "headline": "SharePoint and OneDrive .agent-based agents stop working after March 2027",
-      "overview": "December’s most consequential change is a migration deadline: SharePoint and OneDrive agents that use the .agent file format stop working after March 2027. The period also highlights Purview’s priority-cleanup workflow for hard deletion, broader SharePoint denied-action reporting, centralized page templates through the Brand Center, and Site Builder with Copilot moving from preview to general availability.",
-      "adminImpact": "Inventory .agent-based agents and plan a move to Copilot Agent Builder, an upgraded agent, or a skill before the cutoff. For Purview cleanup, the workflow includes required eDiscovery approval; use the expanded daily reports to investigate denied actions, affected sites, users, and policies. To adopt organization-wide templates, activate the SharePoint Brand Center and review permissions. Site Builder uses existing site-creation settings and requires no new admin action.",
+      "headline": "SharePoint and OneDrive .agent files face a March 2027 migration deadline",
+      "overview": "The clearest administrator deadline is the post-March 2027 shutdown of `.agent`-format SharePoint and OneDrive agents; Purview also adds a controlled hard-delete workflow that can override retention with eDiscovery approval. SharePoint broadened policy-denial reporting, rolled out a single-link sharing model, and moved Copilot Site Builder from preview toward general availability. December was otherwise documentation-heavy: 362 of 379 entries were updates, many limited to metadata, titles, or page structure.",
+      "adminImpact": "Inventory `.agent`-based agents and plan migration to Copilot Agent Builder, an upgraded agent, or a skill before the cutoff. Any Purview priority-cleanup process must include the required eDiscovery approval. Licensed administrators can use the 28-day access-denied report once every 24 hours; PowerShell adds policy filtering and report-history access. Review site-level default link audiences because the new sharing model has no tenant-wide setting. Site Builder inherits existing site-creation settings and requires no rollout action.",
       "keyChanges": [
         {
-          "title": "SharePoint and OneDrive agents face a March 2027 .agent cutoff",
-          "detail": "Agents using the .agent file format will stop working after March 2027. The stated migration paths are Copilot Agent Builder, upgrading the agents, or converting them to skills; new agent creation and management will connect with the Copilot ecosystem, Plugin store, and Agent 365 governance tools.",
-          "product": "SharePoint and OneDrive",
+          "title": "March 2027 cutoff for SharePoint and OneDrive .agent agents",
+          "detail": "Microsoft says SharePoint and OneDrive agents that use the `.agent` format will stop working after March 2027. Administrators must move users to Copilot Agent Builder, upgrade the agents, or convert them to skills; future agent creation and management will integrate with the Copilot ecosystem, Plugin store, and Agent 365 governance tools.",
+          "product": "Agents and Copilot",
           "sourceId": "MC1511052"
         },
         {
-          "title": "Purview priority cleanup can hard-delete retained SharePoint and OneDrive content",
-          "detail": "The workflow allows admins to hard-delete specific OneDrive and SharePoint content while overriding retention policies, subject to required eDiscovery approval. Rollout runs from mid-August 2026 through February 2027.",
-          "product": "Microsoft Purview Data Lifecycle Management",
+          "title": "Purview adds an approval-gated hard-delete path",
+          "detail": "The priority cleanup workflow lets administrators hard-delete specific OneDrive and SharePoint content while overriding retention policies, but only with required eDiscovery approval. The rollout runs from mid-August 2026 through February 2027, making the approval step central to any use of the workflow.",
+          "product": "SharePoint",
           "sourceId": "MC1261587"
         },
         {
-          "title": "SharePoint expands access-denied reporting across security policies",
-          "detail": "Reporting extends beyond Restricted Access Control to multiple security policies. In the SharePoint admin center or PowerShell, admins can see denied actions, affected sites, users, and policies; reports update daily and span 28 days. Rollout runs from December 2026 through February 2027.",
+          "title": "Access-denied reporting expands beyond Restricted Access Control",
+          "detail": "The preview report identifies denied SharePoint and OneDrive actions, affected sites and users, and the policies responsible. It runs in the SharePoint admin center or PowerShell, covers 28 days, and can be generated once every 24 hours; it requires a SharePoint Advanced Management or Microsoft 365 Copilot license, while PowerShell adds policy filtering and report-history access.",
           "product": "SharePoint",
-          "sourceId": "MC1577145"
+          "sourceId": "doc-2026-12-15-access-denied-report-for-sharepoint-policies-preview-sharepoint-in-microsoft-365-01"
         },
         {
-          "title": "Organization-wide page templates centralize publishing through Brand Center",
-          "detail": "SharePoint will make centrally managed templates available worldwide from January through February 2027. Authors will see published templates in the Template Gallery, while setup requires Brand Center activation and permission review.",
-          "product": "SharePoint Brand Center",
-          "sourceId": "MC1577162"
+          "title": "One hero link becomes the new file-and-folder sharing model",
+          "detail": "Microsoft 365's third-generation sharing experience uses a single “hero link” per file or folder for access control and updates across SharePoint and OneDrive. Global rollout runs from October through December 2026; administrators can set the default link audience per site, but there is no tenant-wide setting.",
+          "product": "Sharing and permissions",
+          "sourceId": "MC1454378"
         },
         {
-          "title": "Site Builder with Copilot moves to SharePoint general availability",
-          "detail": "Users can describe their needs, review an AI-generated plan, and confirm site creation. Public preview began in mid-October 2026 and the rollout completes in late December 2026; existing site-creation settings continue to apply and no admin action is required.",
-          "product": "SharePoint Site Builder with Copilot",
+          "title": "Copilot Site Builder moves from preview to general availability",
+          "detail": "SharePoint Site Builder lets users describe what they need and confirm an AI-generated site plan. Public preview began in mid-October 2026 and general availability completes in late December; existing site-creation settings continue to apply, and no administrator action is required.",
+          "product": "SharePoint",
           "sourceId": "MC1588807"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-12T17:03:54.985Z",
+      "generatedAt": "2026-12-15T02:45:21.080Z",
       "usage": {
-        "inputTokens": 3516,
-        "outputTokens": 4569,
-        "costUsd": 0.006186
+        "inputTokens": 6675,
+        "outputTokens": 5052,
+        "costUsd": 0.007397
       }
     }
   },
   "version": 3,
-  "generatedAt": "2026-12-12T17:03:54.985Z",
+  "generatedAt": "2026-12-15T02:45:21.080Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
   },
   "usageByDay": {
-    "2026-11-07": {
-      "inputTokens": 3292,
-      "outputTokens": 3868,
-      "requests": 3,
-      "costUsd": 0.0053
-    },
-    "2026-11-09": {
-      "inputTokens": 3296,
-      "outputTokens": 3370,
-      "requests": 3,
-      "costUsd": 0.004703
-    },
     "2026-11-10": {
       "inputTokens": 8303,
       "outputTokens": 13730,
@@ -1117,18 +1197,24 @@
       "outputTokens": 6774,
       "requests": 3,
       "costUsd": 0.009308
+    },
+    "2026-12-15": {
+      "inputTokens": 24192,
+      "outputTokens": 16650,
+      "requests": 3,
+      "costUsd": 0.024818
     }
   },
   "lastRun": {
-    "inputTokens": 5895,
-    "outputTokens": 6774,
+    "inputTokens": 24192,
+    "outputTokens": 16650,
     "requests": 3,
-    "costUsd": 0.009308
+    "costUsd": 0.024818
   },
   "totalUsage": {
-    "inputTokens": 200707,
-    "outputTokens": 301640,
-    "requests": 84,
-    "costUsd": 0.402109
+    "inputTokens": 224899,
+    "outputTokens": 318290,
+    "requests": 87,
+    "costUsd": 0.426927
   }
 }
