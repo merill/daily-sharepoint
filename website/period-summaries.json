@@ -657,6 +657,28 @@
         "outputTokens": 2720,
         "costUsd": 0.004542
       }
+    },
+    "2026-12-16": {
+      "headline": "SharePoint Lists refresh reorganizes navigation, views, filters, and everyday actions",
+      "overview": "Microsoft is refreshing the SharePoint Lists user experience, with rollout beginning in mid-December 2026 and completing by January 2027. The update focuses on navigation, view and filter visibility, and common actions.",
+      "adminImpact": "No action is required. Administrators should expect users to see the refreshed experience as the rollout progresses.",
+      "keyChanges": [
+        {
+          "title": "SharePoint Lists receives a reorganized user interface",
+          "detail": "The refresh introduces a reorganized command bar and clearer breadcrumb navigation, while improving the visibility of views and filters and the ease of common actions. Rollout begins in mid-December 2026 and completes by January 2027.",
+          "product": "SharePoint",
+          "sourceId": "MC1530610"
+        }
+      ],
+      "generatedBy": "openai",
+      "model": "gpt-5.6-luna",
+      "reasoningEffort": "xhigh",
+      "generatedAt": "2026-12-16T02:28:07.738Z",
+      "usage": {
+        "inputTokens": 1033,
+        "outputTokens": 465,
+        "costUsd": 0.000765
+      }
     }
   },
   "weeks": {
@@ -925,49 +947,49 @@
       }
     },
     "2026-12-14": {
-      "headline": "SharePoint sets 2027 classic publishing cutoff and 2028 read-only deadline",
-      "overview": "The most consequential update sets SharePoint’s staged retirement path for classic publishing: creation of classic publishing sites and pages is disabled starting March 1, 2027, existing classic user-created pages become read-only by October 1, 2028, and custom scripting will be disabled. A new preview report provides policy-level visibility into denied SharePoint and OneDrive actions. The period is otherwise largely mechanical, with most supplied updates normalizing Learn metadata, headings, schemas, or feedback links.",
-      "adminImpact": "Assess usage of classic publishing sites, classic pages, and custom scripting, then plan phased modernization against the stated milestones. Administrators investigating policy blocks should verify the licensing requirement for the preview report. Agent administrators should review the updated access and billing prerequisites, while OneDrive governance teams can now account for nested security groups in restricted access control groups. The metadata-only edits do not state a tenant configuration change.",
+      "headline": "Classic SharePoint publishing gets a 2027 cutoff; access reports and agent guidance sharpen",
+      "overview": "The period is dominated by Learn metadata, schema, title, and feedback-link normalization, but several updates carry substantive administrator implications. Microsoft set a staged modernization path for classic SharePoint publishing, a new Learn page documented a preview access-denied report, agent setup guidance added explicit access and licensing prerequisites, restricted OneDrive guidance addressed nested security groups, and Message Center announced OneDrive storage for newly created Copilot Pages and Notebooks.",
+      "adminImpact": "Inventory classic publishing sites, classic user-created pages, and custom scripting, then plan phased modernization against the March 1, 2027 creation cutoff and October 1, 2028 read-only milestone. Licensed administrators can use the access-denied report in the SharePoint admin center or PowerShell; reports cover 28 days, can be generated once every 24 hours, and PowerShell supports policy filtering and report history. Agent administrators should review access, plugin, and licensing guidance. Existing OneDrive governance controls apply to newly created Copilot Pages and Notebooks, while the notice says no user action is required. Administrators using restricted OneDrive access can include nested security groups within restricted access control groups.",
       "keyChanges": [
         {
-          "title": "Classic publishing and custom scripting receive a staged retirement path",
-          "detail": "The Message Center update sets March 1, 2027 as the start of disabling creation of classic publishing sites and pages, and October 1, 2028 as the date by which existing classic user-created pages become read-only. It also says custom scripting will be disabled and recommends assessing usage and planning phased modernization.",
+          "title": "Classic publishing sites and pages receive staged retirement dates",
+          "detail": "Microsoft says SharePoint Online will disable creation of classic publishing sites and pages starting March 1, 2027, make existing classic user-created pages read-only by October 1, 2028, and disable custom scripting. Organizations are directed to assess usage and plan phased modernization.",
           "product": "SharePoint",
           "sourceId": "MC1464926"
         },
         {
-          "title": "Preview reporting exposes policy-blocked SharePoint and OneDrive actions",
-          "detail": "The new Access denied report for SharePoint policies (preview) identifies denied actions, affected sites and users, and the policies responsible. It can run in the SharePoint admin center or PowerShell, covers 28 days, and can be generated once every 24 hours. The documented license requirement is SharePoint Advanced Management or Microsoft 365 Copilot; PowerShell also supports policy filtering and report-history access.",
+          "title": "SharePoint policy access-denied reporting is documented as a preview",
+          "detail": "A new page describes a report identifying SharePoint and OneDrive access denials, affected sites and users, and the policies responsible. Reports can run in the SharePoint admin center or PowerShell, cover 28 days, and can be generated once every 24 hours. A SharePoint Advanced Management or Microsoft 365 Copilot license is required; PowerShell also supports policy filtering and report history.",
           "product": "SharePoint",
           "sourceId": "doc-2026-12-15-access-denied-report-for-sharepoint-policies-preview-sharepoint-in-microsoft-365-01"
         },
         {
-          "title": "Agent setup guidance now lists access and pay-as-you-go prerequisites",
-          "detail": "The updated SharePoint agent setup guidance lists user access to agents and plugins as a requirement for creating agents. It clarifies Copilot and pay-as-you-go availability and links pay-as-you-go setup to the Microsoft Copilot capabilities and licensing model. Administrators configuring agents should review both access settings and billing guidance.",
+          "title": "Agent creation guidance adds explicit access and licensing prerequisites",
+          "detail": "The updated SharePoint agents article now lists user access to agents and plugins as a requirement for creating agents, clarifies Copilot and pay-as-you-go availability, and links pay-as-you-go setup to the Microsoft Copilot capabilities and licensing model.",
           "product": "Agents and Copilot",
           "sourceId": "doc-2026-12-15-get-started-with-agents-in-sharepoint-sharepoint-in-microsoft-365-121"
         },
         {
-          "title": "Nested security groups are covered in restricted OneDrive access guidance",
-          "detail": "The updated guidance states that sharing a site and its content is allowed for nested security groups within restricted access control groups. Administrators managing access to users’ OneDrive content can therefore include nested security groups in that configuration.",
+          "title": "Restricted OneDrive access guidance explicitly includes nested security groups",
+          "detail": "The updated guidance states that sharing a site and its content is allowed for nested security groups within restricted access control groups. This expands the documented scope for administrators managing restricted access to users’ OneDrive content.",
           "product": "Advanced Management",
           "sourceId": "doc-2026-12-15-restrict-access-to-a-user-s-onedrive-content-to-people-in-a-group-sharepoint-in-microsoft-365-226"
         },
         {
-          "title": "BCS retirement guidance points administrators toward Power Apps",
-          "detail": "The updated Business Connectivity Services article states that Microsoft plans to retire BCS in Microsoft 365 and is focusing on Microsoft Power Apps as the replacement technology. It supplies no retirement deadline or immediate configuration requirement, but BCS users should account for the planned direction in future planning.",
+          "title": "New Copilot Pages and Notebooks use OneDrive for Business storage",
+          "detail": "Message Center says that, starting in mid-October 2026, newly created Microsoft 365 Copilot Pages and Notebooks will be stored in OneDrive for Business. Existing governance, compliance, data protection, retention, and lifecycle controls therefore apply; existing Copilot content remains unchanged.",
           "product": "SharePoint",
-          "sourceId": "doc-2026-12-15-business-connectivity-services-bcs-retirement-in-microsoft-365-sharepoint-in-microsoft-365-33"
+          "sourceId": "MC1449182"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-15T20:33:07.766Z",
+      "generatedAt": "2026-12-16T02:28:07.738Z",
       "usage": {
-        "inputTokens": 10944,
-        "outputTokens": 6716,
-        "costUsd": 0.010248
+        "inputTokens": 10925,
+        "outputTokens": 8141,
+        "costUsd": 0.011954
       }
     }
   },
@@ -1019,65 +1041,59 @@
       }
     },
     "2026-12": {
-      "headline": "SharePoint sets March 2027 classic publishing cutoff as .agent agents retire",
-      "overview": "SharePoint’s modernization deadlines dominate December: creation of classic publishing sites and pages ends March 1, 2027; .agent-format agents in SharePoint and OneDrive stop working after March 2027; existing classic user-created pages become read-only by October 1, 2028, and custom scripting will be disabled. Microsoft is also rolling out Purview priority cleanup for hard deletion of selected SharePoint and OneDrive content, subject to eDiscovery approval, while the new file-and-folder sharing model uses one hero link and per-site default audiences. Many of the supplied Learn updates were otherwise routine metadata, schema, and heading maintenance; the clearest substantive documentation addition is a preview access-denied report with 28-day coverage and a 24-hour generation limit.",
-      "adminImpact": "Assess classic publishing sites, pages, and custom scripting, then plan phased modernization against the 2027 and 2028 milestones. Inventory .agent agents and move them to Copilot Agent Builder, upgrade them, or convert them to skills ahead of the March 2027 cutoff. Purview cleanup processes must include the required eDiscovery approval. Administrators investigating denied actions need SharePoint Advanced Management or Microsoft 365 Copilot licensing; the report runs from the SharePoint admin center or PowerShell once every 24 hours and covers 28 days. Sharing link defaults can be set per site, not tenant-wide.",
+      "headline": "SharePoint and OneDrive agents face March 2027 cutoff as classic publishing winds down",
+      "overview": "December’s consequential changes are a March 2027 failure deadline for .agent-based SharePoint and OneDrive agents and a staged retirement of classic SharePoint publishing. Microsoft also introduced approval-gated Purview hard deletion, preview policy-denial reporting, and a sharing model built around one hero link per file or folder with site-level audience defaults. Much of the remaining Learn activity normalized metadata, schema, titles, and feedback links in existing guidance.",
+      "adminImpact": "Inventory .agent-based agents, classic publishing sites and pages, and custom scripting, then plan migration to modern alternatives against the stated deadlines. Any Purview priority-cleanup use must include the required eDiscovery approval. For access-denied reporting, verify the required SharePoint Advanced Management or Microsoft 365 Copilot license and plan investigations around the 28-day window and once-per-24-hours generation limit. Review per-site sharing defaults because the supplied notice provides no tenant-wide audience setting.",
       "keyChanges": [
         {
-          "title": "Classic publishing creation ends March 1, 2027",
-          "detail": "Microsoft will disable creation of classic publishing sites and pages in SharePoint Online starting March 1, 2027. Existing classic user-created pages become read-only by October 1, 2028, and custom scripting will be disabled. Microsoft recommends assessing usage and planning phased modernization.",
-          "product": "SharePoint",
-          "sourceId": "MC1464926"
-        },
-        {
-          "title": "The .agent format gets a March 2027 cutoff",
-          "detail": "SharePoint and OneDrive agents that use the .agent file format will stop working after March 2027. Users must transition to Copilot Agent Builder, upgrade the agents, or convert them to skills; agent creation and management will move into the broader Copilot and Agent 365 governance ecosystem.",
-          "product": "SharePoint and OneDrive agents",
+          "title": "SharePoint and OneDrive .agent agents stop working after March 2027",
+          "detail": "Agents using the .agent format will stop working after March 2027. Microsoft identifies Copilot Agent Builder, agent upgrades, and conversion to skills as transition paths, while new agent creation and management move into the broader Copilot, Plugin store, and Agent 365 governance model.",
+          "product": "Agents and Copilot",
           "sourceId": "MC1511052"
         },
         {
-          "title": "Purview adds a priority workflow for hard deletion",
-          "detail": "The new Data Lifecycle Management workflow lets administrators hard-delete specific OneDrive and SharePoint content while overriding retention policies, but only with required eDiscovery approval. Rollout runs from mid-August 2026 through February 2027.",
-          "product": "Microsoft Purview; SharePoint and OneDrive",
+          "title": "Classic publishing creation ends in 2027, with pages becoming read-only later",
+          "detail": "Starting March 1, 2027, SharePoint Online will disable creation of classic publishing sites and pages. Existing classic user-created pages become read-only by October 1, 2028, and custom scripting will be disabled; Microsoft is directing organizations toward phased modernization.",
+          "product": "SharePoint Online",
+          "sourceId": "MC1464926"
+        },
+        {
+          "title": "Purview priority cleanup adds approval-gated hard deletion",
+          "detail": "Microsoft Purview Data Lifecycle Management’s priority cleanup workflow lets administrators hard-delete specific OneDrive and SharePoint content while overriding retention policies, subject to required eDiscovery approval. The rollout runs from mid-August 2026 through February 2027.",
+          "product": "Microsoft Purview Data Lifecycle Management",
           "sourceId": "MC1261587"
         },
         {
-          "title": "File and folder sharing moves to a single hero link",
-          "detail": "The third-generation sharing experience is rolling out globally through December 2026 across SharePoint, OneDrive, and Microsoft 365. Each file or folder uses one hero link, while administrators can set default link audiences per site; there is no tenant-wide setting.",
-          "product": "SharePoint and OneDrive sharing",
-          "sourceId": "MC1454378"
-        },
-        {
-          "title": "A preview report exposes policy-blocked SharePoint and OneDrive actions",
-          "detail": "The access-denied report identifies denied actions, affected sites and users, and the responsible policies across a 28-day period. It can be generated in the SharePoint admin center or PowerShell once every 24 hours, requires a SharePoint Advanced Management or Microsoft 365 Copilot license, and supports PowerShell policy filtering and report history.",
+          "title": "Preview access-denied reports expose policy-blocked SharePoint and OneDrive activity",
+          "detail": "The report identifies denied actions, affected sites and users, and the policies responsible. Administrators can run it in the SharePoint admin center or PowerShell; it covers 28 days, can be generated once every 24 hours, requires a SharePoint Advanced Management or Microsoft 365 Copilot license, and supports policy filtering and report history through PowerShell.",
           "product": "SharePoint Advanced Management",
           "sourceId": "doc-2026-12-15-access-denied-report-for-sharepoint-policies-preview-sharepoint-in-microsoft-365-01"
+        },
+        {
+          "title": "New sharing model gives each file or folder one hero link",
+          "detail": "Microsoft 365’s third-generation sharing experience uses a single hero link per file or folder during its October-to-December 2026 global rollout. Administrators can set default link audiences per site, but the notice provides no tenant-wide audience setting.",
+          "product": "Sharing and permissions",
+          "sourceId": "MC1454378"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-15T20:33:07.766Z",
+      "generatedAt": "2026-12-16T02:28:07.738Z",
       "usage": {
-        "inputTokens": 6640,
-        "outputTokens": 6004,
-        "costUsd": 0.008533
+        "inputTokens": 6665,
+        "outputTokens": 8179,
+        "costUsd": 0.011148
       }
     }
   },
   "version": 3,
-  "generatedAt": "2026-12-15T20:33:07.766Z",
+  "generatedAt": "2026-12-16T02:28:07.738Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
   },
   "usageByDay": {
-    "2026-11-10": {
-      "inputTokens": 8303,
-      "outputTokens": 13730,
-      "requests": 6,
-      "costUsd": 0.018137
-    },
     "2026-11-11": {
       "inputTokens": 5039,
       "outputTokens": 10886,
@@ -1197,18 +1213,24 @@
       "outputTokens": 32090,
       "requests": 6,
       "costUsd": 0.04814
+    },
+    "2026-12-16": {
+      "inputTokens": 18623,
+      "outputTokens": 16785,
+      "requests": 3,
+      "costUsd": 0.023867
     }
   },
   "lastRun": {
-    "inputTokens": 23972,
-    "outputTokens": 15440,
+    "inputTokens": 18623,
+    "outputTokens": 16785,
     "requests": 3,
-    "costUsd": 0.023322
+    "costUsd": 0.023867
   },
   "totalUsage": {
-    "inputTokens": 248871,
-    "outputTokens": 333730,
-    "requests": 90,
-    "costUsd": 0.450249
+    "inputTokens": 267494,
+    "outputTokens": 350515,
+    "requests": 93,
+    "costUsd": 0.474116
   }
 }
