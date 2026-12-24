@@ -819,6 +819,28 @@
         "outputTokens": 445,
         "costUsd": 0.000742
       }
+    },
+    "2026-12-24": {
+      "headline": "Sensitive By Default temporarily blocks guest access during Purview DLP evaluation",
+      "overview": "Updated guidance for Sensitive By Default says new SharePoint and OneDrive files are temporarily blocked from guest access until Microsoft Purview DLP evaluates them, including files in locations without DLP coverage. Covered locations then follow applicable DLP actions, while the temporary block is removed after evaluation for uncovered locations.",
+      "adminImpact": "To check new files for sensitive content before guest access, administrators must include all SharePoint sites and OneDrive accounts in their DLP policies.",
+      "keyChanges": [
+        {
+          "title": "Sensitive By Default adds temporary protection during DLP evaluation",
+          "detail": "New files are blocked from guest access while evaluation is pending. After evaluation, files in covered locations follow applicable DLP actions; files in uncovered locations have the temporary block removed.",
+          "product": "Sharing and permissions",
+          "sourceId": "doc-2026-12-24-sensitive-by-default-01"
+        }
+      ],
+      "generatedBy": "openai",
+      "model": "gpt-5.6-luna",
+      "reasoningEffort": "xhigh",
+      "generatedAt": "2026-12-24T02:30:48.900Z",
+      "usage": {
+        "inputTokens": 1072,
+        "outputTokens": 662,
+        "costUsd": 0.001009
+      }
     }
   },
   "weeks": {
@@ -1133,43 +1155,49 @@
       }
     },
     "2026-12-21": {
-      "headline": "SharePoint AI workflows launch January 2027 as OneDrive Copilot adds file actions",
-      "overview": "The period’s consequential news is product-facing: SharePoint is scheduled to receive natural-language AI-powered workflows in January 2027, while Copilot in OneDrive Web is described as supporting file discovery, analysis, summaries, and content creation without opening files. Other notable changes were administrator guidance for the SharePoint app in Teams and version trimming, alongside a new OneDrive sync build listing and the removal of two Viva Connections guidance pages.",
-      "adminImpact": "Prepare billing, user communications, and internal guidance for SharePoint workflows that consume Copilot Credits. The supplied notices say existing permissions and compliance controls remain in effect, while OneDrive Copilot requires a Microsoft 365 Copilot license and respects existing permissions and governance. For operations, use the updated version-trimming guidance to plan potentially lengthy off-peak jobs and the current sync release information when checking client versions. Update SharePoint app in Teams guidance to direct users to the News tab; no configuration or migration is specified.",
+      "headline": "SharePoint announces AI-powered workflows ahead of January 2027 launch",
+      "overview": "The week’s most consequential update is SharePoint’s planned AI-powered workflow capability, which will let users build automated processes with natural-language instructions and AI content analysis while consuming Copilot Credits. OneDrive Web Copilot also offers licensed users broader file discovery and content tasks without opening files. Security guidance now details a temporary guest-access block while Purview DLP evaluates new files. Other changes were mainly documentation maintenance, including updated SharePoint app in Teams guidance, Filmstrip instructions, a new sync production version, and removed Viva Connections setup pages.",
+      "adminImpact": "Review Copilot Credits billing and prepare user and administrator communications before the January 2027 workflow launch. For Sensitive By Default coverage, ensure Purview DLP policies include all SharePoint sites and OneDrive accounts when files must be checked for sensitive content before guest access. Administrators can also use the clarified version-trimming guidance to plan long-running off-peak jobs and interpret what-if estimates.",
       "keyChanges": [
         {
-          "title": "SharePoint AI-powered workflows are scheduled for January 2027",
-          "detail": "The Message Center notice says users will be able to create and automate workflows with natural language and AI steps that analyze content. The workflows consume Copilot Credits, while existing permissions and compliance controls remain in effect.",
+          "title": "AI-powered workflows are scheduled for SharePoint in January 2027",
+          "detail": "Microsoft says users will be able to create and automate processes with natural-language instructions and AI steps that analyze content. The workflows consume Copilot Credits, while existing permissions and compliance controls remain in effect. Administrators should review billing and prepare user and documentation updates before the stated launch.",
           "product": "SharePoint",
           "sourceId": "MC1603746"
         },
         {
-          "title": "Copilot in OneDrive Web adds broader file capabilities",
-          "detail": "The notice describes Microsoft 365 Copilot license users finding, analyzing, summarizing, and creating content with natural language without opening files. It says the capability rolled out globally by October 2026 and includes tenant-level preview controls shared with SharePoint.",
+          "title": "OneDrive Web Copilot expands file work without opening files",
+          "detail": "For users with a Microsoft 365 Copilot license, Copilot in OneDrive Web can find, analyze, summarize, and create content through natural-language requests without opening files. The notice says the capability respects existing permissions and governance, had rolled out globally by October 2026, and shares tenant-level preview controls with SharePoint.",
           "product": "OneDrive",
           "sourceId": "MC1459130"
         },
         {
-          "title": "SharePoint app in Teams guidance centers News Reader on the News tab",
-          "detail": "The updated article now describes News Reader as the default news experience in the SharePoint app in Teams, accessed through its News tab. It also documents customization through News web parts and new layouts, and adds updated Copilot, Viva Engage, and support links; no configuration change or migration is specified.",
-          "product": "Sites and intranet",
-          "sourceId": "doc-2026-12-22-the-news-reader-within-the-sharepoint-app-in-teams-sharepoint-in-microsoft-365-02"
+          "title": "Sensitive By Default guidance details temporary guest-access holds",
+          "detail": "The updated guidance says new SharePoint and OneDrive files are temporarily blocked from guest access until Microsoft Purview DLP evaluates them, including files in locations without DLP coverage. Covered locations then follow applicable DLP actions; uncovered locations lose the temporary block after evaluation. DLP policies must include all SharePoint sites and OneDrive accounts to check new files for sensitive content before guest access.",
+          "product": "Sharing and permissions",
+          "sourceId": "doc-2026-12-24-sensitive-by-default-01"
         },
         {
-          "title": "Version-trimming guidance removes the license prerequisite",
-          "detail": "The updated article states that trimming existing versions for sites, libraries, and OneDrive is available to everyone without a license. It also says jobs run during off-peak periods and may take a long time, with clarified what-if guidance and sample PowerShell output to help administrators estimate and interpret operations.",
+          "title": "Version-trimming guidance clarifies licensing and job timing",
+          "detail": "The article now states that site, library, and OneDrive version trimming is available to everyone without a license. It also says jobs run during off-peak periods and may take a long time, while adding what-if guidance and sample PowerShell output for interpreting current-tenant-policy estimates.",
           "product": "Content and versions",
           "sourceId": "doc-2026-12-22-trim-existing-versions-sharepoint-in-microsoft-365-06"
+        },
+        {
+          "title": "News Reader guidance identifies the default SharePoint app experience in Teams",
+          "detail": "The updated article describes News Reader as the default news experience in the SharePoint app in Teams, accessed through the News tab. It adds customization guidance for News web parts and new layouts, and directs administrators toward updated Copilot, Viva Engage, and support resources; no configuration change or migration is specified.",
+          "product": "Sites and intranet",
+          "sourceId": "doc-2026-12-22-the-news-reader-within-the-sharepoint-app-in-teams-sharepoint-in-microsoft-365-02"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-23T08:30:27.581Z",
+      "generatedAt": "2026-12-24T02:30:48.900Z",
       "usage": {
-        "inputTokens": 2050,
-        "outputTokens": 3708,
-        "costUsd": 0.00486
+        "inputTokens": 2205,
+        "outputTokens": 3328,
+        "costUsd": 0.004435
       }
     }
   },
@@ -1221,65 +1249,59 @@
       }
     },
     "2026-12": {
-      "headline": "SharePoint sets 2027 deadlines for classic publishing and .agent migrations",
-      "overview": "December’s most consequential changes were deadline-driven. SharePoint Online will restrict classic publishing creation from March 1, 2027, while existing classic pages and custom scripting face further modernization requirements; SharePoint and OneDrive .agent-based agents will stop working after March 2027. Purview also expanded governance controls with approval-gated hard deletion and broader access-denied reporting, while AI-powered SharePoint workflows are scheduled for January 2027.",
-      "adminImpact": "Inventory classic publishing sites, pages, custom scripting, and .agent-based agents against the stated deadlines, then plan modernization or migration. Include required eDiscovery approval in any Purview priority-cleanup process. For access-denied reporting, confirm the required SharePoint Advanced Management or Microsoft 365 Copilot license and use the SharePoint admin center or PowerShell. Before AI-powered workflows launch, review Copilot Credit billing and update user guidance.",
+      "headline": "SharePoint and OneDrive set March 2027 deadlines for classic publishing and .agent files",
+      "overview": "Two modernization deadlines dominate December: SharePoint will stop creating classic publishing sites and pages on March 1, 2027, make existing classic user-created pages read-only by October 1, 2028, and disable custom scripting; SharePoint and OneDrive .agent files will stop working after March 2027. Governance changes are arriving alongside them: Purview’s priority-cleanup workflow can hard-delete selected content while overriding retention policies, subject to eDiscovery approval, and a preview access-denied report covers policy-blocked SharePoint and OneDrive actions. SharePoint also announced AI-powered workflows for January 2027, with Copilot Credit consumption.",
+      "adminImpact": "Inventory classic publishing sites, classic pages, custom scripts, and .agent-based agents now. Plan migration to modern SharePoint experiences and move agents to Copilot Agent Builder, upgrade them, or convert them to skills before the March 2027 cutoff. For Purview cleanup, build the required eDiscovery approval into the deletion process. Administrators with SharePoint Advanced Management or Microsoft 365 Copilot licensing can use the access-denied report in the SharePoint admin center or PowerShell. Review Copilot Credits billing and user guidance ahead of the workflow launch.",
       "keyChanges": [
         {
-          "title": "Classic publishing sites, pages, and custom scripting face staged restrictions",
-          "detail": "SharePoint Online will disable creation of classic publishing sites and pages starting March 1, 2027. Existing classic user-created pages will become read-only by October 1, 2028, and custom scripting will be disabled. Microsoft recommends assessing usage and planning phased modernization.",
-          "product": "SharePoint Online",
+          "title": "Classic publishing creation and custom scripting face a phased retirement",
+          "detail": "SharePoint Online will disable creation of classic publishing sites and pages starting March 1, 2027. Existing classic user-created pages become read-only by October 1, 2028, and custom scripting will be disabled. Microsoft recommends assessing usage and planning modernization.",
+          "product": "SharePoint",
           "sourceId": "MC1464926"
         },
         {
-          "title": ".agent-based SharePoint and OneDrive agents stop working after March 2027",
-          "detail": "Agents using the .agent file format will stop working after March 2027. Users must transition to Microsoft Copilot Agent Builder, upgrade the agents, or convert them to skills. New agent management will integrate with the Copilot ecosystem, Plugin store, and Agent 365 governance tools.",
+          "title": "SharePoint and OneDrive .agent files stop working after March 2027",
+          "detail": "Agents using the .agent file format will stop working after March 2027. Microsoft directs users to transition to Copilot Agent Builder, upgrade agents, or convert them to skills; new agent management is moving into the Copilot ecosystem, Plugin store, and Agent 365 governance tools.",
           "product": "SharePoint and OneDrive",
           "sourceId": "MC1511052"
         },
         {
-          "title": "Purview priority cleanup enables approval-gated hard deletion",
-          "detail": "Microsoft Purview Data Lifecycle Management’s priority cleanup workflow lets administrators hard-delete specific OneDrive and SharePoint content while overriding retention policies, subject to required eDiscovery approval. The rollout runs from mid-August 2026 through February 2027.",
-          "product": "Microsoft Purview Data Lifecycle Management",
+          "title": "Purview rolls out approval-gated hard deletion for priority cleanup",
+          "detail": "The priority cleanup workflow lets administrators hard-delete specific OneDrive and SharePoint content while overriding retention policies, but requires eDiscovery approval. The rollout runs from mid-August 2026 through February 2027.",
+          "product": "Microsoft Purview, SharePoint and OneDrive",
           "sourceId": "MC1261587"
         },
         {
-          "title": "Access-denied reporting brings cross-policy visibility to SharePoint and OneDrive",
-          "detail": "The preview report identifies SharePoint and OneDrive access denials, affected sites and users, and the responsible policies. It runs in the SharePoint admin center or PowerShell, covers the previous 28 days, and can be generated once every 24 hours. The capability requires a SharePoint Advanced Management or Microsoft 365 Copilot license; PowerShell supports policy filtering and report-history access.",
+          "title": "Access-denied reporting expands to policy-blocked actions",
+          "detail": "The preview report identifies SharePoint and OneDrive access denials, affected sites and users, and the responsible policies. It runs in the SharePoint admin center or PowerShell, covers 28 days, can be generated once every 24 hours, and requires a SharePoint Advanced Management or Microsoft 365 Copilot license. PowerShell supports policy filtering and report-history access.",
           "product": "SharePoint Advanced Management",
           "sourceId": "doc-2026-12-15-access-denied-report-for-sharepoint-policies-preview-sharepoint-in-microsoft-365-01"
         },
         {
           "title": "AI-powered SharePoint workflows are scheduled for January 2027",
-          "detail": "Users will be able to create and automate workflows with natural-language instructions and AI steps that analyze content. The workflows consume Copilot Credits, while existing permissions and compliance controls remain in effect. Administrators should review billing, inform users, and update internal documentation.",
-          "product": "SharePoint workflows",
+          "detail": "The announced capability will let users create and automate processes with natural-language instructions and AI steps that analyze content. It will consume Copilot Credits at launch; existing permissions and compliance controls remain in effect, and administrators are advised to review billing and update user guidance.",
+          "product": "SharePoint",
           "sourceId": "MC1603746"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-23T08:30:27.581Z",
+      "generatedAt": "2026-12-24T02:30:48.900Z",
       "usage": {
-        "inputTokens": 6838,
-        "outputTokens": 3762,
-        "costUsd": 0.005882
+        "inputTokens": 6830,
+        "outputTokens": 6477,
+        "costUsd": 0.009138
       }
     }
   },
   "version": 3,
-  "generatedAt": "2026-12-23T08:30:27.581Z",
+  "generatedAt": "2026-12-24T02:30:48.900Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
   },
   "usageByDay": {
-    "2026-11-18": {
-      "inputTokens": 21481,
-      "outputTokens": 33710,
-      "requests": 6,
-      "costUsd": 0.044748
-    },
     "2026-11-19": {
       "inputTokens": 22768,
       "outputTokens": 32569,
@@ -1387,18 +1409,24 @@
       "outputTokens": 7915,
       "requests": 3,
       "costUsd": 0.011484
+    },
+    "2026-12-24": {
+      "inputTokens": 10107,
+      "outputTokens": 10467,
+      "requests": 3,
+      "costUsd": 0.014582
     }
   },
   "lastRun": {
-    "inputTokens": 9928,
-    "outputTokens": 7915,
+    "inputTokens": 10107,
+    "outputTokens": 10467,
     "requests": 3,
-    "costUsd": 0.011484
+    "costUsd": 0.014582
   },
   "totalUsage": {
-    "inputTokens": 327677,
-    "outputTokens": 410681,
-    "requests": 111,
-    "costUsd": 0.558352
+    "inputTokens": 337784,
+    "outputTokens": 421148,
+    "requests": 114,
+    "costUsd": 0.572934
   }
 }

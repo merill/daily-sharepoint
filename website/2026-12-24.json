@@ -1,0 +1,61 @@
+{
+  "newFiles": [],
+  "modifiedFiles": [
+    {
+      "filename": "SharePoint/SharePointOnline/sensitive-by-default.md",
+      "status": "modified",
+      "additions": 9,
+      "deletions": 5,
+      "changes": 14,
+      "patch": "diff --git a/SharePoint/SharePointOnline/sensitive-by-default.md b/SharePoint/SharePointOnline/sensitive-by-default.md\nindex 46e7b83..da705f8 100644\n--- a/SharePoint/SharePointOnline/sensitive-by-default.md\n+++ b/SharePoint/SharePointOnline/sensitive-by-default.md\n@@ -10,7 +10,7 @@ breadcrumb_path: /sharepoint/breadcrumb/toc.json\n feedback_system: Standard\n feedback_product_url: https://feedbackportal.microsoft.com/feedback/forum/06735c62-321c-ec11-b6e7-0022481f8472\n recommendations: true\n-ms.date: 2025-02-24T00:00:00Z\n+ms.date: 2026-12-22T00:00:00Z\n ms.reviewer: samust\n ms.author: deniseb\n author: denisebmsft\n@@ -65,13 +65,17 @@ This feature doesn't block access to a file if:\n \r\n This feature applies to newly added files in SharePoint and OneDrive. It doesn't block sharing if an existing file is changed.\r\n \r\n-## DLP rules are required for content to be shared with guests\r\n+## How DLP policy coverage affects guest access\r\n \r\n-When this feature is enabled, any content that isn't explicitly checked in a DLP policy is blocked from being externally accessed. In other words, for content to be shareable externally, it must be in a location that's covered by a DLP policy and the policies for that location must determine, after content has been crawled and identified, that the file doesn't match any rules that would prevent it from being shared. This helps prevent users from leaking sensitive files by placing them in a location not covered by DLP policies.\r\n+When **sensitive by default** is on, guests can't access any new file in SharePoint or OneDrive until Microsoft Purview DLP evaluates it. This includes sites and OneDrive accounts that no DLP policy covers. What happens next depends on whether a DLP policy covers the file's location:\r\n \r\n-If you want to operate under the principle that only locations explicitly checked by DLP can be shared externally, no further action is necessary.\r\n+- **If a DLP policy covers the location:**\r\n+    - If no DLP rule restricts sharing the content with guest users, guests can access the file once DLP evaluation completes.\r\n+    - If a DLP rule restricts guest access, the file will continue to be blocked for guest users.\r\n+    - If other DLP rules match the file event, their respective actions will be applied.\r\n+- **If no DLP policy covers the location:** The temporary block is removed once DLP evaluation completes for that file event.\r\n \r\n-If you want to enable external sharing in locations not currently covered by DLP policies, you can create a DLP rule that includes all SharePoint and OneDrive locations that contain at least one rule with the \"content contains\" condition (for any content), and that doesn't perform any action (such as limiting or blocking the content), trigger any alerts, or generates any notifications or reports. This policy must be moved to the top of the list and not have the *stop processing more rules* option set, so it's only effective for content that doesn't match any other DLP rule. As a result of such a rule, any file in any location that doesn't match other DLP rules will be allowed for external sharing.\r\n+Sensitive by default only covers the time between when a new file is added and when DLP evaluation completes. It doesn't replace DLP coverage. To have new files checked for sensitive content before guests can access them, include all SharePoint sites and OneDrive accounts in your DLP policies.\r\n \r\n For information about how to create a DLP rule, see [Learn how to create and turn on a DLP policy](/en-us/microsoft-365/compliance/create-test-tune-dlp-policy).\r\n \r\n",
+      "baseCommitSha": "9c81d20297eb54345380c86a49f63d2cf8c8f3cf",
+      "commitSha": "729252a0cdb0084a11e34f1848a47a47ca641d07",
+      "commitMessage": "Mirror Learn: 1 changed",
+      "commitAuthor": "github-actions[bot]",
+      "commitDate": "2026-12-23 22:46:23 +0000",
+      "githubUrl": "https://github.com/merill/sharepoint-docs-mirror/blob/main/SharePoint/SharePointOnline/sensitive-by-default.md",
+      "publicDocsUrl": "https://learn.microsoft.com/en-us/sharepoint/sensitive-by-default",
+      "eventId": "sharepoint-docs:729252a0cdb0084a11e34f1848a47a47ca641d07:modified:SharePoint/SharePointOnline/sensitive-by-default.md",
+      "firstSeenAt": "2026-12-24T02:30:39.040Z",
+      "englishSummary": {
+        "category": "Doc update",
+        "headline": "Sensitive by default guidance clarifies guest access and DLP coverage",
+        "summary": "New SharePoint and OneDrive files are temporarily blocked from guest access until Microsoft Purview DLP evaluates them, including files in locations without DLP coverage. Covered locations then follow applicable DLP actions; uncovered locations have the temporary block removed after evaluation.",
+        "adminImpact": "Administrators should understand that sensitive by default provides temporary protection. To check new files for sensitive content before guest access, DLP policies must include all SharePoint sites and OneDrive accounts.",
+        "actionRequired": false,
+        "generatedBy": "openai",
+        "model": "gpt-5.6-luna"
+      }
+    }
+  ],
+  "deletedFiles": [],
+  "messageCenterItems": [],
+  "summary": {
+    "totalCommits": 1,
+    "totalFiles": 1,
+    "authors": [
+      "github-actions[bot]"
+    ]
+  },
+  "englishSummary": {
+    "overview": "Today's report includes 0 new, 1 updated, and 0 removed SharePoint Online and OneDrive documentation files across 1 documentation area.",
+    "groups": [
+      {
+        "category": "Doc update",
+        "title": "SharePoint Online",
+        "summary": "New SharePoint and OneDrive files are temporarily blocked from guest access until Microsoft Purview DLP evaluates them, including files in locations without DLP coverage. Covered locations then follow applicable DLP actions; uncovered locations have the temporary block removed after evaluation.",
+        "sourceFiles": [
+          "SharePoint/SharePointOnline/sensitive-by-default.md"
+        ]
+      }
+    ],
+    "highlights": [
+      {
+        "category": "Doc update",
+        "headline": "SharePoint Online",
+        "detail": "New SharePoint and OneDrive files are temporarily blocked from guest access until Microsoft Purview DLP evaluates them, including files in locations without DLP coverage. Covered locations then follow applicable DLP actions; uncovered locations have the temporary block removed after evaluation."
+      }
+    ],
+    "generatedBy": "fallback"
+  }
+}
