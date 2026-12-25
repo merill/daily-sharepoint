@@ -821,13 +821,19 @@
       }
     },
     "2026-12-24": {
-      "headline": "Sensitive By Default temporarily blocks guest access during Purview DLP evaluation",
-      "overview": "Updated guidance for Sensitive By Default says new SharePoint and OneDrive files are temporarily blocked from guest access until Microsoft Purview DLP evaluates them, including files in locations without DLP coverage. Covered locations then follow applicable DLP actions, while the temporary block is removed after evaluation for uncovered locations.",
-      "adminImpact": "To check new files for sensitive content before guest access, administrators must include all SharePoint sites and OneDrive accounts in their DLP policies.",
+      "headline": "Classic SharePoint admin pages begin retiring while Sensitive By Default protects new guest files",
+      "overview": "The period brings a phased change to classic pages in the SharePoint admin center and updated guidance on how Sensitive By Default handles guest access to new files. Classic pages in the Tenant Admin site collection will become read-only or be retired from late December 2026 through February 2027; the updated guidance explains that new SharePoint and OneDrive files are temporarily blocked from guest access while Microsoft Purview DLP evaluates them.",
+      "adminImpact": "Admins should monitor in-app banners, use read-only classic pages only for reference, move to modern admin experiences when pages retire, and update internal procedures. To have DLP check new files for sensitive content before guest access, policies must cover all SharePoint sites and OneDrive accounts; files in uncovered locations lose the temporary block after evaluation.",
       "keyChanges": [
         {
-          "title": "Sensitive By Default adds temporary protection during DLP evaluation",
-          "detail": "New files are blocked from guest access while evaluation is pending. After evaluation, files in covered locations follow applicable DLP actions; files in uncovered locations have the temporary block removed.",
+          "title": "Classic Tenant Admin pages move to read-only or retirement",
+          "detail": "Classic pages in the Tenant Admin site collection of the SharePoint admin center will become read-only or be retired in phases from late December 2026 through February 2027. Microsoft directs admins to use in-app banners to identify affected pages, rely on read-only pages for reference, switch to modern admin for retired pages, and update documentation.",
+          "product": "SharePoint",
+          "sourceId": "MC1605702"
+        },
+        {
+          "title": "Sensitive By Default guidance details temporary guest-access blocking",
+          "detail": "New SharePoint and OneDrive files are temporarily blocked from guest access until Microsoft Purview DLP evaluates them, including files in locations without DLP coverage. Covered locations then follow applicable DLP actions; in uncovered locations, the temporary block is removed after evaluation.",
           "product": "Sharing and permissions",
           "sourceId": "doc-2026-12-24-sensitive-by-default-01"
         }
@@ -835,11 +841,11 @@
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-24T02:30:48.900Z",
+      "generatedAt": "2026-12-25T02:31:01.705Z",
       "usage": {
-        "inputTokens": 1072,
-        "outputTokens": 662,
-        "costUsd": 0.001009
+        "inputTokens": 1210,
+        "outputTokens": 1332,
+        "costUsd": 0.00184
       }
     }
   },
@@ -1155,49 +1161,49 @@
       }
     },
     "2026-12-21": {
-      "headline": "SharePoint announces AI-powered workflows ahead of January 2027 launch",
-      "overview": "The week’s most consequential update is SharePoint’s planned AI-powered workflow capability, which will let users build automated processes with natural-language instructions and AI content analysis while consuming Copilot Credits. OneDrive Web Copilot also offers licensed users broader file discovery and content tasks without opening files. Security guidance now details a temporary guest-access block while Purview DLP evaluates new files. Other changes were mainly documentation maintenance, including updated SharePoint app in Teams guidance, Filmstrip instructions, a new sync production version, and removed Viva Connections setup pages.",
-      "adminImpact": "Review Copilot Credits billing and prepare user and administrator communications before the January 2027 workflow launch. For Sensitive By Default coverage, ensure Purview DLP policies include all SharePoint sites and OneDrive accounts when files must be checked for sensitive content before guest access. Administrators can also use the clarified version-trimming guidance to plan long-running off-peak jobs and interpret what-if estimates.",
+      "headline": "Classic SharePoint Tenant Admin pages become read-only or retire as AI workflows launch",
+      "overview": "The period’s most consequential changes affect SharePoint administration and AI governance. Classic pages in the SharePoint admin center’s Tenant Admin site collection will become read-only or be retired from late December 2026 through February 2027, while SharePoint AI-powered workflows are planned for January 2027 and will consume Copilot Credits. OneDrive Copilot capabilities and Sensitive By Default guidance also add important governance and access details.",
+      "adminImpact": "Check in-app banners and update procedures that rely on classic Tenant Admin pages; use modern admin pages when the corresponding classic pages retire. Before AI workflow rollout, review Copilot billing and user communications. If new files must be checked for sensitive content before guest access, ensure Purview DLP policies cover all SharePoint sites and OneDrive accounts. Version-trimming jobs can run without a license requirement, but administrators should allow for off-peak scheduling and potentially long execution times.",
       "keyChanges": [
         {
-          "title": "AI-powered workflows are scheduled for SharePoint in January 2027",
-          "detail": "Microsoft says users will be able to create and automate processes with natural-language instructions and AI steps that analyze content. The workflows consume Copilot Credits, while existing permissions and compliance controls remain in effect. Administrators should review billing and prepare user and documentation updates before the stated launch.",
+          "title": "Classic Tenant Admin pages are becoming read-only or retiring",
+          "detail": "Microsoft says classic pages in the Tenant Admin (TA) site collection of the SharePoint admin center will become read-only or be retired from late December 2026 through February 2027. Administrators should follow in-app banners, use read-only pages for reference, switch to modern admin for retired pages, and update internal documentation.",
+          "product": "SharePoint",
+          "sourceId": "MC1605702"
+        },
+        {
+          "title": "AI-powered SharePoint workflows will consume Copilot Credits",
+          "detail": "The planned January 2027 rollout lets users create and automate workflows with natural language and AI steps that analyze content. The notice says these workflows consume Copilot Credits, while existing permissions and compliance controls remain in effect.",
           "product": "SharePoint",
           "sourceId": "MC1603746"
         },
         {
-          "title": "OneDrive Web Copilot expands file work without opening files",
-          "detail": "For users with a Microsoft 365 Copilot license, Copilot in OneDrive Web can find, analyze, summarize, and create content through natural-language requests without opening files. The notice says the capability respects existing permissions and governance, had rolled out globally by October 2026, and shares tenant-level preview controls with SharePoint.",
-          "product": "OneDrive",
-          "sourceId": "MC1459130"
-        },
-        {
-          "title": "Sensitive By Default guidance details temporary guest-access holds",
-          "detail": "The updated guidance says new SharePoint and OneDrive files are temporarily blocked from guest access until Microsoft Purview DLP evaluates them, including files in locations without DLP coverage. Covered locations then follow applicable DLP actions; uncovered locations lose the temporary block after evaluation. DLP policies must include all SharePoint sites and OneDrive accounts to check new files for sensitive content before guest access.",
+          "title": "Sensitive By Default guidance details temporary guest blocking",
+          "detail": "Updated guidance states that new SharePoint and OneDrive files are temporarily blocked from guest access while Microsoft Purview DLP evaluates them, including files in locations without DLP coverage. Covered locations follow applicable DLP actions; in uncovered locations, the temporary block is removed after evaluation.",
           "product": "Sharing and permissions",
           "sourceId": "doc-2026-12-24-sensitive-by-default-01"
         },
         {
-          "title": "Version-trimming guidance clarifies licensing and job timing",
-          "detail": "The article now states that site, library, and OneDrive version trimming is available to everyone without a license. It also says jobs run during off-peak periods and may take a long time, while adding what-if guidance and sample PowerShell output for interpreting current-tenant-policy estimates.",
-          "product": "Content and versions",
-          "sourceId": "doc-2026-12-22-trim-existing-versions-sharepoint-in-microsoft-365-06"
+          "title": "OneDrive Copilot adds file actions without opening files",
+          "detail": "For users with a Microsoft 365 Copilot license, Copilot in OneDrive Web can find, analyze, summarize, and create content through natural language without opening files. The capability rolled out globally by October 2026, respects existing permissions and governance, and uses tenant-level preview controls shared with SharePoint.",
+          "product": "OneDrive",
+          "sourceId": "MC1459130"
         },
         {
-          "title": "News Reader guidance identifies the default SharePoint app experience in Teams",
-          "detail": "The updated article describes News Reader as the default news experience in the SharePoint app in Teams, accessed through the News tab. It adds customization guidance for News web parts and new layouts, and directs administrators toward updated Copilot, Viva Engage, and support resources; no configuration change or migration is specified.",
-          "product": "Sites and intranet",
-          "sourceId": "doc-2026-12-22-the-news-reader-within-the-sharepoint-app-in-teams-sharepoint-in-microsoft-365-02"
+          "title": "Version-trimming guidance states that no license is required",
+          "detail": "Updated guidance says site, library, and OneDrive version trimming is available to everyone without a license. It also explains that jobs run during off-peak periods, may take a long time, and adds what-if guidance and sample PowerShell output for estimating impact.",
+          "product": "Content and versions",
+          "sourceId": "doc-2026-12-22-trim-existing-versions-sharepoint-in-microsoft-365-06"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-24T02:30:48.900Z",
+      "generatedAt": "2026-12-25T02:31:01.705Z",
       "usage": {
-        "inputTokens": 2205,
-        "outputTokens": 3328,
-        "costUsd": 0.004435
+        "inputTokens": 2334,
+        "outputTokens": 3252,
+        "costUsd": 0.004369
       }
     }
   },
@@ -1249,37 +1255,37 @@
       }
     },
     "2026-12": {
-      "headline": "SharePoint and OneDrive set March 2027 deadlines for classic publishing and .agent files",
-      "overview": "Two modernization deadlines dominate December: SharePoint will stop creating classic publishing sites and pages on March 1, 2027, make existing classic user-created pages read-only by October 1, 2028, and disable custom scripting; SharePoint and OneDrive .agent files will stop working after March 2027. Governance changes are arriving alongside them: Purview’s priority-cleanup workflow can hard-delete selected content while overriding retention policies, subject to eDiscovery approval, and a preview access-denied report covers policy-blocked SharePoint and OneDrive actions. SharePoint also announced AI-powered workflows for January 2027, with Copilot Credit consumption.",
-      "adminImpact": "Inventory classic publishing sites, classic pages, custom scripts, and .agent-based agents now. Plan migration to modern SharePoint experiences and move agents to Copilot Agent Builder, upgrade them, or convert them to skills before the March 2027 cutoff. For Purview cleanup, build the required eDiscovery approval into the deletion process. Administrators with SharePoint Advanced Management or Microsoft 365 Copilot licensing can use the access-denied report in the SharePoint admin center or PowerShell. Review Copilot Credits billing and user guidance ahead of the workflow launch.",
+      "headline": "SharePoint sets 2027 deadlines for classic pages and .agent agents",
+      "overview": "December’s highest-impact changes are deadline-driven: SharePoint Online will stop creating classic publishing sites and pages on March 1, 2027, existing classic user-created pages become read-only by October 1, 2028, and .agent-based SharePoint and OneDrive agents stop working after March 2027. Microsoft Purview is also rolling out a retention-overriding hard-delete workflow, while SharePoint expands access-denied reporting and prepares AI-powered workflows that consume Copilot Credits. Other updates were largely administrative-page transitions, sync-release notes, and routine documentation maintenance.",
+      "adminImpact": "Inventory classic publishing sites, pages, and custom scripting, and plan modernization against the stated deadlines. Identify .agent-based agents and transition them to Copilot Agent Builder, upgraded agents, or skills before the March 2027 cutoff. Route Purview hard-delete requests through required eDiscovery approval and use expanded access-denied reports to investigate blocked actions. Before AI-powered workflows launch, review Copilot Credits billing and update user guidance. Also update procedures as classic Tenant Admin pages become read-only or retire from late December 2026 through February 2027.",
       "keyChanges": [
         {
-          "title": "Classic publishing creation and custom scripting face a phased retirement",
-          "detail": "SharePoint Online will disable creation of classic publishing sites and pages starting March 1, 2027. Existing classic user-created pages become read-only by October 1, 2028, and custom scripting will be disabled. Microsoft recommends assessing usage and planning modernization.",
+          "title": "Classic publishing sites and pages face phased retirement",
+          "detail": "SharePoint Online will disable creation of classic publishing sites and pages starting March 1, 2027. Existing classic user-created pages will become read-only by October 1, 2028, and custom scripting will be disabled. Organizations should assess affected sites, pages, and scripts and plan phased modernization.",
           "product": "SharePoint",
           "sourceId": "MC1464926"
         },
         {
-          "title": "SharePoint and OneDrive .agent files stop working after March 2027",
-          "detail": "Agents using the .agent file format will stop working after March 2027. Microsoft directs users to transition to Copilot Agent Builder, upgrade agents, or convert them to skills; new agent management is moving into the Copilot ecosystem, Plugin store, and Agent 365 governance tools.",
-          "product": "SharePoint and OneDrive",
+          "title": ".agent-based SharePoint and OneDrive agents face a March 2027 cutoff",
+          "detail": "Agents using the .agent file format will stop working after March 2027. Microsoft directs users toward Copilot Agent Builder, agent upgrades, or conversion to skills, with future agent management integrated into the Copilot ecosystem, Plugin store, and Agent 365 governance tools.",
+          "product": "Agents and Copilot",
           "sourceId": "MC1511052"
         },
         {
-          "title": "Purview rolls out approval-gated hard deletion for priority cleanup",
-          "detail": "The priority cleanup workflow lets administrators hard-delete specific OneDrive and SharePoint content while overriding retention policies, but requires eDiscovery approval. The rollout runs from mid-August 2026 through February 2027.",
-          "product": "Microsoft Purview, SharePoint and OneDrive",
+          "title": "Purview enables hard deletion despite retention policies",
+          "detail": "The Microsoft Purview priority cleanup workflow allows administrators to hard-delete specific OneDrive and SharePoint content while overriding retention policies, but requires eDiscovery approval. The rollout runs from mid-August 2026 through February 2027.",
+          "product": "SharePoint and OneDrive",
           "sourceId": "MC1261587"
         },
         {
-          "title": "Access-denied reporting expands to policy-blocked actions",
-          "detail": "The preview report identifies SharePoint and OneDrive access denials, affected sites and users, and the responsible policies. It runs in the SharePoint admin center or PowerShell, covers 28 days, can be generated once every 24 hours, and requires a SharePoint Advanced Management or Microsoft 365 Copilot license. PowerShell supports policy filtering and report-history access.",
+          "title": "Access-denied reporting broadens beyond Restricted Access Control",
+          "detail": "SharePoint Advanced Management is expanding access-denied reporting across security policies. Reports identify denied actions, affected sites and users, and responsible policies; they update daily, cover 28 days, and are available through the SharePoint admin center or PowerShell during the December 2026-to-February 2027 rollout.",
           "product": "SharePoint Advanced Management",
-          "sourceId": "doc-2026-12-15-access-denied-report-for-sharepoint-policies-preview-sharepoint-in-microsoft-365-01"
+          "sourceId": "MC1577145"
         },
         {
-          "title": "AI-powered SharePoint workflows are scheduled for January 2027",
-          "detail": "The announced capability will let users create and automate processes with natural-language instructions and AI steps that analyze content. It will consume Copilot Credits at launch; existing permissions and compliance controls remain in effect, and administrators are advised to review billing and update user guidance.",
+          "title": "AI-powered SharePoint workflows are scheduled for January",
+          "detail": "SharePoint is scheduled to let users create and automate workflows with natural-language prompts and AI steps that analyze content. The workflows will consume Copilot Credits, while existing permissions and compliance controls remain in effect.",
           "product": "SharePoint",
           "sourceId": "MC1603746"
         }
@@ -1287,27 +1293,21 @@
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-24T02:30:48.900Z",
+      "generatedAt": "2026-12-25T02:31:01.705Z",
       "usage": {
-        "inputTokens": 6830,
-        "outputTokens": 6477,
-        "costUsd": 0.009138
+        "inputTokens": 6791,
+        "outputTokens": 7410,
+        "costUsd": 0.01025
       }
     }
   },
   "version": 3,
-  "generatedAt": "2026-12-24T02:30:48.900Z",
+  "generatedAt": "2026-12-25T02:31:01.705Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
   },
   "usageByDay": {
-    "2026-11-19": {
-      "inputTokens": 22768,
-      "outputTokens": 32569,
-      "requests": 6,
-      "costUsd": 0.043637
-    },
     "2026-11-20": {
       "inputTokens": 13783,
       "outputTokens": 15953,
@@ -1415,18 +1415,24 @@
       "outputTokens": 10467,
       "requests": 3,
       "costUsd": 0.014582
+    },
+    "2026-12-25": {
+      "inputTokens": 10335,
+      "outputTokens": 11994,
+      "requests": 3,
+      "costUsd": 0.01646
     }
   },
   "lastRun": {
-    "inputTokens": 10107,
-    "outputTokens": 10467,
+    "inputTokens": 10335,
+    "outputTokens": 11994,
     "requests": 3,
-    "costUsd": 0.014582
+    "costUsd": 0.01646
   },
   "totalUsage": {
-    "inputTokens": 337784,
-    "outputTokens": 421148,
-    "requests": 114,
-    "costUsd": 0.572934
+    "inputTokens": 348119,
+    "outputTokens": 433142,
+    "requests": 117,
+    "costUsd": 0.589394
   }
 }
