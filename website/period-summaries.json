@@ -871,13 +871,19 @@
       }
     },
     "2026-12-30": {
-      "headline": "SharePoint Knowledge Base Frontier preview targets February 2027 rollout with AI-enhanced topic pages",
-      "overview": "A Microsoft 365 Message Center notice describes SharePoint Knowledge Base as a Frontier preview whose rollout begins in February 2027. It organizes scattered information into structured, AI-enhanced topic pages and supports manual and AI-assisted creation, updates, and Q&A. Licensing and billing vary by task, with compliance and governance controls integrated.",
-      "adminImpact": "Administrators should account for the February 2027 rollout and task-dependent licensing and billing when assessing the capability. The notice identifies integrated compliance and governance controls but provides no configuration steps.",
+      "headline": "SharePoint mobile redesign reaches iOS; Frontier Knowledge Base preview starts in February",
+      "overview": "Two SharePoint announcements define the period: the redesigned iOS and Android mobile experience, with iOS complete and Android finishing by January 2027, and SharePoint Knowledge Base entering Frontier preview from February 2027.",
+      "adminImpact": "The mobile update requires no administrator action and raises no compliance concerns according to the announcement. Administrators evaluating Knowledge Base should account for task-dependent licensing and billing while using its integrated compliance and governance controls.",
       "keyChanges": [
         {
+          "title": "New SharePoint mobile experience",
+          "detail": "The iOS and Android app now provides a personalized Discover home, improved site browsing, file previews, refreshed news, search, dark mode, and better performance. The iOS rollout is complete; Android is scheduled to finish by January 2027. No admin action is required.",
+          "product": "SharePoint",
+          "sourceId": "MC1480870"
+        },
+        {
           "title": "SharePoint Knowledge Base enters Frontier preview",
-          "detail": "The preview organizes scattered information into structured, AI-enhanced topic pages. Users can create and update pages manually or with AI and use Q&A; licensing and billing vary by task. Rollout begins in February 2027, with compliance and governance controls integrated.",
+          "detail": "Beginning in February 2027, Knowledge Base will organize scattered information into structured, AI-enhanced topic pages, with manual and AI-assisted creation, updates, and Q&A. Licensing and billing vary by task, and compliance and governance controls are integrated.",
           "product": "SharePoint",
           "sourceId": "MC1610559"
         }
@@ -885,11 +891,11 @@
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-30T02:31:21.095Z",
+      "generatedAt": "2026-12-30T20:28:16.976Z",
       "usage": {
-        "inputTokens": 1033,
-        "outputTokens": 1541,
-        "costUsd": 0.002056
+        "inputTokens": 1150,
+        "outputTokens": 794,
+        "costUsd": 0.001183
       }
     }
   },
@@ -1251,13 +1257,19 @@
       }
     },
     "2026-12-28": {
-      "headline": "AI-enhanced SharePoint Knowledge Base targets February 2027 rollout",
-      "overview": "SharePoint Knowledge Base is in Frontier preview, helping organizations turn scattered information into structured, AI-enhanced topic pages. It supports manual and AI-assisted creation, updates, and Q&A, with rollout beginning in February 2027.",
-      "adminImpact": "Administrators should account for task-dependent licensing and billing when evaluating the planned rollout. Compliance and governance controls are integrated into the capability.",
+      "headline": "SharePoint mobile redesign reaches iOS as Knowledge Base preview rollout begins February",
+      "overview": "SharePoint’s mobile app now offers a personalized Discover home, improved browsing and previews, refreshed news and search, dark mode, and better performance. The iOS rollout is complete, while Android is expected to finish in January 2027. Separately, SharePoint Knowledge Base enters Frontier preview with AI-enhanced topic pages and a February 2027 rollout.",
+      "adminImpact": "The mobile update requires no administrator action and raises no compliance concerns. For Knowledge Base, licensing and billing vary by task; compliance and governance controls are integrated, but the notice specifies no immediate administrator action.",
       "keyChanges": [
         {
-          "title": "Knowledge Base enters Frontier preview",
-          "detail": "The capability organizes scattered organizational information into structured, AI-enhanced topic pages. Manual and AI-assisted creation and updates are supported, along with Q&A; licensing and billing vary by task. Rollout begins in February 2027, with compliance and governance controls integrated.",
+          "title": "Mobile app receives a broad iOS and Android experience refresh",
+          "detail": "The SharePoint mobile app adds a personalized Discover home, improved site browsing, file previews, refreshed news and search, dark mode, and better performance. The iOS rollout is complete; Android rollout finishes by January 2027. No admin action or compliance work is required.",
+          "product": "SharePoint",
+          "sourceId": "MC1480870"
+        },
+        {
+          "title": "Knowledge Base enters Frontier preview with AI-assisted topic management",
+          "detail": "SharePoint Knowledge Base organizes scattered information into structured, AI-enhanced topic pages. It supports manual and AI-assisted creation and updates, plus Q&A. Rollout begins in February 2027, with licensing and billing varying by task and compliance and governance controls integrated.",
           "product": "SharePoint",
           "sourceId": "MC1610559"
         }
@@ -1265,11 +1277,11 @@
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-30T02:31:21.095Z",
+      "generatedAt": "2026-12-30T20:28:16.976Z",
       "usage": {
-        "inputTokens": 835,
-        "outputTokens": 1168,
-        "costUsd": 0.001569
+        "inputTokens": 952,
+        "outputTokens": 1200,
+        "costUsd": 0.00163
       }
     }
   },
@@ -1321,54 +1333,54 @@
       }
     },
     "2026-12": {
-      "headline": "SharePoint .agent retirement and classic-page deadlines set a 2027 modernization clock",
-      "overview": "December’s most consequential SharePoint and OneDrive changes establish hard migration and governance deadlines. Agents using the .agent format stop working after March 2027, while SharePoint Online will end creation of classic publishing sites and pages on March 1, 2027, and make existing classic user-created pages read-only by October 1, 2028. Microsoft Purview adds approval-gated hard deletion, and SharePoint expands access-denied reporting across security policies. SharePoint AI-powered workflows are scheduled for January 2027 and will consume Copilot Credits; much of the remaining activity was feature rollout or documentation maintenance.",
-      "adminImpact": "Inventory .agent-based agents and classic publishing usage, including custom scripting, then plan modernization against the stated deadlines. For Purview priority cleanup, include required eDiscovery approval in hard-delete procedures. Administrators can use the expanded access-denied reports to investigate policy-blocked actions; the related guidance requires SharePoint Advanced Management or Microsoft 365 Copilot licensing, with PowerShell supporting policy filtering and report-history access. Review Copilot Credit billing and user communications before AI-powered workflows arrive. Separately, monitor banners for classic SharePoint admin-center pages moving to read-only or retirement status through February 2027, and move affected procedures to modern admin experiences.",
+      "headline": "SharePoint’s March 2027 deadlines target classic publishing and .agent-based agents",
+      "overview": "December set two concrete modernization deadlines: SharePoint Online will stop creating classic publishing sites and pages on March 1, 2027, while SharePoint and OneDrive agents using the .agent format will stop working after March 2027. The month also brought a Purview priority-cleanup workflow for approved hard deletion, broader access-denied reporting, and AI-powered SharePoint workflows scheduled for January 2027. Mobile, Lists, sync, and several documentation updates were lower-impact by comparison.",
+      "adminImpact": "Prioritize inventories of classic publishing sites, classic pages, custom scripting, and .agent-based agents, then plan the documented modernization paths against the March 2027 and later classic-page deadlines. If using Purview priority cleanup, build the required eDiscovery approval into the hard-delete process. For access-denied reporting, use the SharePoint admin center or PowerShell to investigate blocked actions; reports update daily and cover 28 days. Before AI-powered workflows arrive, review Copilot Credit billing and prepare user guidance; existing permissions and compliance controls remain in effect.",
       "keyChanges": [
         {
-          "title": "The .agent format gets a March 2027 cutoff",
-          "detail": "SharePoint and OneDrive agents that use .agent files will stop working after March 2027. Microsoft directs users to Copilot Agent Builder, agent upgrades, or conversion to skills, with management moving into the Copilot ecosystem, Plugin store, and Agent 365 governance tools.",
-          "product": "SharePoint and OneDrive agents",
-          "sourceId": "MC1511052"
-        },
-        {
-          "title": "Classic publishing creation ends March 1, 2027",
-          "detail": "SharePoint Online will disable creation of classic publishing sites and pages beginning March 1, 2027. Existing classic user-created pages become read-only by October 1, 2028, and custom scripting will be disabled, requiring organizations to assess usage and plan phased modernization.",
-          "product": "Classic publishing sites, pages, and custom scripting",
+          "title": "Classic publishing creation and custom scripting move toward retirement",
+          "detail": "SharePoint Online will disable creation of classic publishing sites and pages starting March 1, 2027. Existing classic user-created pages will become read-only by October 1, 2028, and custom scripting will be disabled. Microsoft is directing organizations toward phased modernization.",
+          "product": "SharePoint",
           "sourceId": "MC1464926"
         },
         {
-          "title": "Purview adds approval-gated priority hard deletion",
-          "detail": "Microsoft Purview Data Lifecycle Management introduces a priority cleanup workflow for hard-deleting selected OneDrive and SharePoint content while overriding retention policies. The operation requires eDiscovery approval, with rollout continuing from mid-August 2026 through February 2027.",
-          "product": "Microsoft Purview Data Lifecycle Management",
+          "title": "SharePoint and OneDrive .agent files get a March 2027 cutoff",
+          "detail": "Agents using the .agent file format will stop working after March 2027. Microsoft points users to Copilot Agent Builder, agent upgrades, or conversion to skills, while new agent management connects with the Copilot ecosystem, Plugin store, and Agent 365 governance tools.",
+          "product": "Agents and Copilot",
+          "sourceId": "MC1511052"
+        },
+        {
+          "title": "Purview priority cleanup enables approved hard deletion",
+          "detail": "Microsoft Purview Data Lifecycle Management introduces a priority cleanup workflow that can hard-delete specific OneDrive and SharePoint content while overriding retention policies, subject to required eDiscovery approval. Rollout runs from mid-August 2026 to February 2027.",
+          "product": "Purview Data Lifecycle Management",
           "sourceId": "MC1261587"
         },
         {
           "title": "Access-denied reporting expands across SharePoint security policies",
-          "detail": "SharePoint Advanced Management is expanding access-denied reporting beyond Restricted Access Control. Reports from the SharePoint admin center or PowerShell identify denied actions, affected sites and users, and responsible policies; they update daily and cover 28 days during the December 2026-to-February 2027 rollout.",
+          "detail": "SharePoint Advanced Management is expanding access-denied reporting beyond Restricted Access Control. Admin center and PowerShell reports identify denied actions, affected sites and users, and responsible policies; they update daily, cover 28 days, and roll out from December 2026 through February 2027.",
           "product": "SharePoint Advanced Management",
           "sourceId": "MC1577145"
         },
         {
-          "title": "AI-powered workflows bring Copilot Credit consumption in January",
-          "detail": "SharePoint AI-powered workflows are scheduled to launch in January 2027, allowing users to create and automate processes with natural language and AI steps that analyze content. The workflows consume Copilot Credits while existing permissions and compliance controls remain in effect.",
-          "product": "SharePoint AI-powered workflows",
+          "title": "AI-powered SharePoint workflows are scheduled for January",
+          "detail": "SharePoint will let users create and automate workflows with natural-language instructions and AI steps that analyze content, with launch planned for January 2027. The workflows consume Copilot Credits, while existing permissions and compliance controls remain in effect.",
+          "product": "SharePoint",
           "sourceId": "MC1603746"
         }
       ],
       "generatedBy": "openai",
       "model": "gpt-5.6-luna",
       "reasoningEffort": "xhigh",
-      "generatedAt": "2026-12-30T02:31:21.095Z",
+      "generatedAt": "2026-12-30T20:28:16.976Z",
       "usage": {
-        "inputTokens": 6922,
-        "outputTokens": 4868,
-        "costUsd": 0.007226
+        "inputTokens": 6954,
+        "outputTokens": 6875,
+        "costUsd": 0.009641
       }
     }
   },
   "version": 3,
-  "generatedAt": "2026-12-30T02:31:21.095Z",
+  "generatedAt": "2026-12-30T20:28:16.976Z",
   "generator": {
     "model": "gpt-5.6-luna",
     "reasoningEffort": "xhigh"
@@ -1477,22 +1489,22 @@
       "costUsd": 0.031713
     },
     "2026-12-30": {
-      "inputTokens": 8790,
-      "outputTokens": 7577,
-      "requests": 3,
-      "costUsd": 0.01085
+      "inputTokens": 17846,
+      "outputTokens": 16446,
+      "requests": 6,
+      "costUsd": 0.023304
     }
   },
   "lastRun": {
-    "inputTokens": 8790,
-    "outputTokens": 7577,
+    "inputTokens": 9056,
+    "outputTokens": 8869,
     "requests": 3,
-    "costUsd": 0.01085
+    "costUsd": 0.012454
   },
   "totalUsage": {
-    "inputTokens": 367136,
-    "outputTokens": 451725,
-    "requests": 123,
-    "costUsd": 0.615497
+    "inputTokens": 376192,
+    "outputTokens": 460594,
+    "requests": 126,
+    "costUsd": 0.627951
   }
 }
